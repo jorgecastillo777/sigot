@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.pgdata/
+staticfiles/
+media/
+media_test/
+htmlcov/
+.coverage
+coverage.xml
+reportes/
+.env
+.env.*
+!.env.example

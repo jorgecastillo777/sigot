@@ -1,0 +1,16 @@
+name: Reporte de error
+description: Algo no funciona como se esperaba
+labels: ["bug"]
+body:
+  - type: textarea
+    id: pasos
+    attributes: { label: Pasos para reproducirlo, placeholder: "1. Ir a … 2. Pulsar … 3. Ver el error" }
+    validations: { required: true }
+  - type: textarea
+    id: esperado
+    attributes: { label: Resultado esperado y resultado obtenido }
+    validations: { required: true }
+  - type: dropdown
+    id: entorno
+    attributes: { label: Entorno, options: ["Local (Docker Compose)", "Local (Windows)", "Producción (Render)"] }
+    validations: { required: true }

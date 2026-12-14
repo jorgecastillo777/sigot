@@ -1,0 +1,19 @@
+name: Tarea técnica
+description: Trabajo técnico (sub-issue de una historia de usuario)
+labels: ["tarea"]
+body:
+  - type: input
+    id: historia
+    attributes: { label: Historia padre, placeholder: "#12" }
+  - type: textarea
+    id: descripcion
+    attributes: { label: Qué hay que hacer }
+    validations: { required: true }
+  - type: textarea
+    id: hecho
+    attributes:
+      label: Definición de hecho
+      value: |
+        - [ ] Código revisado en un pull request
+        - [ ] Linter y pruebas en verde en GitHub Actions
+        - [ ] Documentación actualizada si aplica

@@ -1,0 +1,23 @@
+# Linter de Python (Ruff). Ejecutar:  ruff check .   ·   corregir lo automático:  ruff check . --fix
+target-version = "py312"
+line-length = 120
+extend-exclude = [".venv", ".pgdata", "staticfiles", "media", "media_test", "*/migrations/*"]
+
+[lint]
+# E/W pycodestyle · F pyflakes (errores reales) · I orden de imports · B bugbear · UP sintaxis moderna
+# DJ reglas de Django · C4 comprensiones · SIM simplificaciones
+select = ["E", "W", "F", "I", "B", "UP", "DJ", "C4", "SIM"]
+ignore = [
+    "DJ001",  # null=True en CharField: los modelos del esquema turismo reflejan la BD de Supabase
+    "DJ008",  # __str__ obligatorio: no aplica a modelos no gestionados (managed=False)
+]
+
+[lint.per-file-ignores]
+"tests/**" = ["B011"]
+"apps/comun/management/commands/seed_demo.py" = ["E501"]  # textos de los datos de demostración
+
+[lint.isort]
+known-first-party = ["apps", "core"]
+
+[format]
+quote-style = "double"

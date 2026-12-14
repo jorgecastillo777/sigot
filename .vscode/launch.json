@@ -1,0 +1,53 @@
+{
+  // F5 en VS Code: elija la configuración en la pestaña «Ejecutar y depurar».
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "SIGOT completo (backend + frontend)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/iniciar.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "API Django (depurar con puntos de interrupción)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/backend/manage.py",
+      "args": ["runserver", "8000", "--noreload"],
+      "cwd": "${workspaceFolder}/backend",
+      "python": "${workspaceFolder}/backend/.venv/Scripts/python.exe",
+      "django": true,
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "Pruebas del backend (pytest)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "args": ["-q"],
+      "cwd": "${workspaceFolder}/backend",
+      "python": "${workspaceFolder}/backend/.venv/Scripts/python.exe",
+      "console": "integratedTerminal",
+      "justMyCode": false
+    },
+    {
+      "name": "Frontend React (Vite en Chrome)",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://localhost:5173",
+      "webRoot": "${workspaceFolder}/frontend/src",
+      "preLaunchTask": "Frontend: npm run dev"
+    }
+  ],
+  "compounds": [
+    {
+      "name": "Depurar todo (API + Frontend)",
+      "configurations": ["API Django (depurar con puntos de interrupción)", "Frontend React (Vite en Chrome)"],
+      "stopAll": true
+    }
+  ]
+}

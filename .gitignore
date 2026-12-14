@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+backend/.pgdata/
+backend/staticfiles/
+backend/media/
+backend/media_test/
+
+# Variables de entorno (contienen claves: nunca subirlas)
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+frontend/dist/
+
+# Editores y sistema
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# Configuración local del editor/IA (rutas propias de cada equipo)
+.claude/
+
+# Reportes de pruebas, cobertura y linters (los publica GitHub Actions como artefactos)
+reportes/
+backend/reportes/
+frontend/reportes/
+coverage/
+htmlcov/
+.coverage
+coverage.xml
+.ruff_cache/

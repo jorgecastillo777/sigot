@@ -1,0 +1,4 @@
+# Desarrollo local en Windows sin Docker
+-r requirements-ci.txt
+# PostgreSQL portátil para desarrollo y pruebas (si DATABASE_URL está vacío)
+pgserver==0.1.4

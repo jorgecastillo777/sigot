@@ -1,0 +1,67 @@
+# Entorno de DESARROLLO de SIGOT con Docker Compose (Linux o WSL).
+#   docker compose up --build          -> BD + API + frontend
+#   docker compose exec backend pytest -> pruebas dentro del contenedor
+# Frontend: http://localhost:5173 · API: http://localhost:8000/api/docs/ · PostgreSQL: localhost:5432
+name: sigot
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: sigot
+      POSTGRES_USER: sigot
+      POSTGRES_PASSWORD: sigot
+      TZ: America/Bogota
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sigot -d sigot"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  backend:
+    build:
+      context: ./backend
+      target: dev
+    environment:
+      DATABASE_URL: postgres://sigot:sigot@db:5432/sigot
+      DEBUG: "True"
+      SECRET_KEY: clave-solo-para-desarrollo
+      ALLOWED_HOSTS: localhost,127.0.0.1,backend
+      FRONTEND_URL: http://localhost:5173
+      CORS_ALLOWED_ORIGINS: http://localhost:5173,http://127.0.0.1:5173
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend:/app # recarga automática al editar el código
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8000/api/health/"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      start_period: 30s
+
+  frontend:
+    build:
+      context: ./frontend
+      target: dev
+    environment:
+      VITE_API_URL: http://localhost:8000/api/v1
+      VITE_USAR_POLLING: "true" # detecta cambios en carpetas montadas desde Windows/WSL
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules # conserva las dependencias instaladas en la imagen
+    depends_on:
+      backend:
+        condition: service_healthy
+
+volumes:
+  pgdata:

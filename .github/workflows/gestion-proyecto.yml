@@ -1,0 +1,134 @@
+# Crea la gestión del proyecto en GitHub a partir del backlog (.github/proyecto/backlog.json):
+#   etiquetas, sprints (milestones con fecha), épicas (issues) e historias de usuario (sub-issues).
+# Se ejecuta a mano: Actions > Gestión del proyecto > Run workflow. Es idempotente: no duplica nada.
+name: Gestión del proyecto
+
+on:
+  workflow_dispatch:
+    inputs:
+      fecha_inicio:
+        description: "Fecha de inicio del Sprint 0 (AAAA-MM-DD)"
+        required: true
+        default: "2026-08-03"
+      dias_sprint:
+        description: "Duración de cada sprint en días"
+        required: true
+        default: "14"
+      responsable:
+        description: "Usuario de GitHub a asignar en las historias (opcional)"
+        required: false
+        default: ""
+      cerrar_terminadas:
+        description: "Cerrar las historias que en el backlog están hechas (✅)"
+        type: boolean
+        default: true
+
+permissions:
+  issues: write
+  contents: read
+
+jobs:
+  crear:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/github-script@v7
+        env:
+          FECHA_INICIO: ${{ inputs.fecha_inicio }}
+          DIAS_SPRINT: ${{ inputs.dias_sprint }}
+          RESPONSABLE: ${{ inputs.responsable }}
+          CERRAR: ${{ inputs.cerrar_terminadas }}
+        with:
+          script: |
+            const fs = require("fs");
+            const datos = JSON.parse(fs.readFileSync(".github/proyecto/backlog.json", "utf8"));
+            const { owner, repo } = context.repo;
+            const pausa = (ms) => new Promise((r) => setTimeout(r, ms));
+            const resumen = { etiquetas: 0, sprints: 0, epicas: 0, historias: 0, cerradas: 0 };
+
+            // 1. Etiquetas
+            const etiquetas = await github.paginate(github.rest.issues.listLabelsForRepo, { owner, repo, per_page: 100 });
+            const nombres = new Set(etiquetas.map((e) => e.name));
+            for (const e of datos.etiquetas) {
+              if (nombres.has(e.name)) continue;
+              await github.rest.issues.createLabel({ owner, repo, ...e });
+              resumen.etiquetas++;
+            }
+
+            // 2. Sprints como milestones
+            const inicio = new Date(`${process.env.FECHA_INICIO}T00:00:00Z`);
+            const dias = Number(process.env.DIAS_SPRINT);
+            const hitos = await github.paginate(github.rest.issues.listMilestones, { owner, repo, state: "all", per_page: 100 });
+            const sprintId = {};
+            for (const s of datos.sprints) {
+              const existente = hitos.find((h) => h.title === s.titulo);
+              const fin = new Date(inicio.getTime() + ((s.numero + 1) * dias - 1) * 86400000);
+              const desde = new Date(inicio.getTime() + s.numero * dias * 86400000).toISOString().slice(0, 10);
+              if (existente) { sprintId[s.numero] = existente.number; continue; }
+              const { data } = await github.rest.issues.createMilestone({
+                owner, repo, title: s.titulo, due_on: fin.toISOString(),
+                description: `Objetivo: ${s.objetivo}\nInicio: ${desde} · Fin: ${fin.toISOString().slice(0, 10)}`,
+              });
+              sprintId[s.numero] = data.number;
+              resumen.sprints++;
+            }
+
+            // 3. Issues existentes (para no duplicar)
+            const issues = await github.paginate(github.rest.issues.listForRepo, { owner, repo, state: "all", per_page: 100 });
+            const porTitulo = new Map(issues.filter((i) => !i.pull_request).map((i) => [i.title, i]));
+            const asignados = process.env.RESPONSABLE ? [process.env.RESPONSABLE] : [];
+
+            async function crearIssue(titulo, cuerpo, etiquetasIssue, sprint) {
+              if (porTitulo.has(titulo)) return { issue: porTitulo.get(titulo), nuevo: false };
+              const { data } = await github.rest.issues.create({
+                owner, repo, title: titulo, body: cuerpo, labels: etiquetasIssue,
+                milestone: sprintId[sprint], assignees: asignados,
+              });
+              porTitulo.set(titulo, data);
+              await pausa(800); // evita el límite secundario de GitHub
+              return { issue: data, nuevo: true };
+            }
+
+            // 4. Épicas e historias (sub-issues)
+            for (const epica of datos.epicas) {
+              const tabla = epica.historias.map((h) => `| ${h.codigo} | ${h.titulo} | ${h.puntos} |`).join("\n");
+              const { issue: padre, nuevo } = await crearIssue(
+                `[ÉPICA ${epica.numero}] ${epica.titulo}`,
+                `## Épica ${epica.numero}: ${epica.titulo}\n\n| Historia | Descripción | Pts |\n|---|---|---|\n${tabla}\n\n` +
+                `Las historias están enlazadas como **sub-issues**. Fuente: \`docs/BACKLOG_FINAL_SIGOT.md\`.`,
+                ["epica", ...epica.etiquetas], epica.sprint,
+              );
+              if (nuevo) resumen.epicas++;
+              const hijos = nuevo ? [] : (await github.request("GET /repos/{owner}/{repo}/issues/{issue_number}/sub_issues",
+                { owner, repo, issue_number: padre.number, per_page: 100 })).data.map((i) => i.id);
+
+              for (const h of epica.historias) {
+                const { issue, nuevo: nueva } = await crearIssue(
+                  `${h.codigo} ${h.titulo}`,
+                  `### Historia de usuario\n${h.titulo}\n\n### Criterios de aceptación / evidencia\n${h.criterios}\n\n` +
+                  `| Prioridad | Puntos | Estado en el backlog |\n|---|---|---|\n| ${h.prioridad} | ${h.puntos} | ${h.estado} |\n\n` +
+                  `Épica: #${padre.number}`,
+                  ["historia de usuario", h.prioridad, ...epica.etiquetas], epica.sprint,
+                );
+                if (nueva) resumen.historias++;
+                if (!hijos.includes(issue.id)) {
+                  await github.request("POST /repos/{owner}/{repo}/issues/{issue_number}/sub_issues",
+                    { owner, repo, issue_number: padre.number, sub_issue_id: issue.id });
+                }
+                if (process.env.CERRAR === "true" && h.estado === "hecho" && issue.state === "open") {
+                  await github.rest.issues.update({ owner, repo, issue_number: issue.number, state: "closed", state_reason: "completed" });
+                  resumen.cerradas++;
+                }
+              }
+              const abiertas = epica.historias.some((h) => h.estado !== "hecho" && h.estado !== "descartado");
+              if (process.env.CERRAR === "true" && !abiertas && padre.state === "open") {
+                await github.rest.issues.update({ owner, repo, issue_number: padre.number, state: "closed", state_reason: "completed" });
+              }
+            }
+
+            await core.summary.addHeading("Gestión del proyecto creada")
+              .addTable([
+                [{ data: "Etiquetas", header: true }, { data: "Sprints", header: true }, { data: "Épicas", header: true },
+                 { data: "Historias", header: true }, { data: "Cerradas", header: true }],
+                [String(resumen.etiquetas), String(resumen.sprints), String(resumen.epicas), String(resumen.historias), String(resumen.cerradas)],
+              ]).write();

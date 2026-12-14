@@ -1,0 +1,34 @@
+name: Historia de usuario
+description: Nueva funcionalidad descrita desde el punto de vista del usuario
+title: "HU-XX.Y "
+labels: ["historia de usuario"]
+body:
+  - type: input
+    id: rol
+    attributes: { label: "Como…", placeholder: "operador turístico" }
+    validations: { required: true }
+  - type: input
+    id: quiero
+    attributes: { label: "Quiero…", placeholder: "diligenciar la ficha técnica del recorrido" }
+    validations: { required: true }
+  - type: input
+    id: para
+    attributes: { label: "Para…", placeholder: "publicarlo en el portafolio del Valle del Cauca" }
+    validations: { required: true }
+  - type: textarea
+    id: criterios
+    attributes:
+      label: Criterios de aceptación
+      value: |
+        - [ ] Dado … cuando … entonces …
+        - [ ] Validación en frontend y en la API
+        - [ ] Prueba automática (pytest o Vitest)
+    validations: { required: true }
+  - type: dropdown
+    id: prioridad
+    attributes: { label: Prioridad (MoSCoW), options: ["Must (alta)", "Should (media)", "Could (baja)"] }
+    validations: { required: true }
+  - type: dropdown
+    id: puntos
+    attributes: { label: Puntos de historia, options: ["1", "2", "3", "5", "8", "13"] }
+    validations: { required: true }

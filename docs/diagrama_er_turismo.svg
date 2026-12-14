@@ -1,0 +1,1308 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4250" height="1663" viewBox="0 0 4250 1663" font-family="Segoe UI, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="40" y="70" font-size="30" font-weight="700" fill="#0f172a">Modelo entidad-relación · Turismo de Naturaleza y Negocios Verdes - Madrevieja Videles</text>
+<text x="40" y="102" font-size="17" fill="#475569">Esquema "turismo" en Supabase (PostgreSQL) · 58 tablas · 309 atributos · 68 relaciones (claves foráneas) · generado desde la base de datos creada por el script</text>
+<path d="M1960.0,344.5 C1892.5,344.5 1877.5,200.5 1810.0,200.5" fill="none" stroke="#ea580c" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M1948.0,344.5 L1960.0,338.5 M1948.0,344.5 L1960.0,350.5 M1948.0,344.5 L1960.0,344.5" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1818.0,194.5 L1818.0,206.5" stroke="#ea580c" stroke-width="2"/>
+<path d="M1960.0,363.5 C1676.5,363.5 1613.5,200.5 1330.0,200.5" fill="none" stroke="#2563eb" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M1948.0,363.5 L1960.0,357.5 M1948.0,363.5 L1960.0,369.5 M1948.0,363.5 L1960.0,363.5" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M1338.0,194.5 L1338.0,206.5" stroke="#2563eb" stroke-width="2"/>
+<path d="M850.0,651.5 C917.5,651.5 932.5,200.5 1000.0,200.5" fill="none" stroke="#2563eb" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M862.0,651.5 L850.0,645.5 M862.0,651.5 L850.0,657.5 M862.0,651.5 L850.0,651.5" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M992.0,194.5 L992.0,206.5" stroke="#2563eb" stroke-width="2"/>
+<path d="M520.0,670.5 C452.5,670.5 437.5,689.5 370.0,689.5" fill="none" stroke="#64748b" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M508.0,670.5 L520.0,664.5 M508.0,670.5 L520.0,676.5 M508.0,670.5 L520.0,670.5" stroke="#64748b" stroke-width="1.6"/>
+<path d="M378.0,683.5 L378.0,695.5" stroke="#64748b" stroke-width="2"/>
+<path d="M850.0,219.5 C917.5,219.5 932.5,200.5 1000.0,200.5" fill="none" stroke="#2563eb" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M862.0,219.5 L850.0,213.5 M862.0,219.5 L850.0,225.5 M862.0,219.5 L850.0,219.5" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M992.0,194.5 L992.0,206.5" stroke="#2563eb" stroke-width="2"/>
+<path d="M520.0,238.5 C452.5,238.5 437.5,200.5 370.0,200.5" fill="none" stroke="#64748b" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M508.0,238.5 L520.0,232.5 M508.0,238.5 L520.0,244.5 M508.0,238.5 L520.0,238.5" stroke="#64748b" stroke-width="1.6"/>
+<path d="M378.0,194.5 L378.0,206.5" stroke="#64748b" stroke-width="2"/>
+<path d="M4210.0,382.5 C4284.6,382.5 4284.6,200.5 4210.0,200.5" fill="none" stroke="#64748b" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M4222.0,382.5 L4210.0,376.5 M4222.0,382.5 L4210.0,388.5 M4222.0,382.5 L4210.0,382.5" stroke="#64748b" stroke-width="1.6"/>
+<path d="M4218.0,194.5 L4218.0,206.5" stroke="#64748b" stroke-width="2"/>
+<path d="M370.0,1303.5 C443.0,1303.5 443.0,1140.5 370.0,1140.5" fill="none" stroke="#0d9488" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M382.0,1303.5 L370.0,1297.5 M382.0,1303.5 L370.0,1309.5 M382.0,1303.5 L370.0,1303.5" stroke="#0d9488" stroke-width="1.6"/>
+<path d="M378.0,1134.5 L378.0,1146.5" stroke="#0d9488" stroke-width="2"/>
+<path d="M1000.0,591.5 C932.5,591.5 917.5,939.5 850.0,939.5" fill="none" stroke="#7c3aed" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M988.0,591.5 L1000.0,585.5 M988.0,591.5 L1000.0,597.5 M988.0,591.5 L1000.0,591.5" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M858.0,933.5 L858.0,945.5" stroke="#7c3aed" stroke-width="2"/>
+<path d="M1330.0,610.5 C1422.8,610.5 1422.8,200.5 1330.0,200.5" fill="none" stroke="#2563eb" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M1342.0,610.5 L1330.0,604.5 M1342.0,610.5 L1330.0,616.5 M1342.0,610.5 L1330.0,610.5" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M1338.0,194.5 L1338.0,206.5" stroke="#2563eb" stroke-width="2"/>
+<path d="M1330.0,629.5 C1397.5,629.5 1412.5,200.5 1480.0,200.5" fill="none" stroke="#ea580c" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M1342.0,629.5 L1330.0,623.5 M1342.0,629.5 L1330.0,635.5 M1342.0,629.5 L1330.0,629.5" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1472.0,194.5 L1472.0,206.5" stroke="#ea580c" stroke-width="2"/>
+<path d="M1000.0,648.5 C716.5,648.5 653.5,852.5 370.0,852.5" fill="none" stroke="#64748b" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M988.0,648.5 L1000.0,642.5 M988.0,648.5 L1000.0,654.5 M988.0,648.5 L1000.0,648.5" stroke="#64748b" stroke-width="1.6"/>
+<path d="M378.0,846.5 L378.0,858.5" stroke="#64748b" stroke-width="2"/>
+<path d="M1000.0,686.5 C932.5,686.5 917.5,776.5 850.0,776.5" fill="none" stroke="#2563eb" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M988.0,686.5 L1000.0,680.5 M988.0,686.5 L1000.0,692.5 M988.0,686.5 L1000.0,686.5" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M858.0,770.5 L858.0,782.5" stroke="#2563eb" stroke-width="2"/>
+<path d="M1000.0,705.5 C932.5,705.5 917.5,776.5 850.0,776.5" fill="none" stroke="#2563eb" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M988.0,705.5 L1000.0,699.5 M988.0,705.5 L1000.0,711.5 M988.0,705.5 L1000.0,705.5" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M858.0,770.5 L858.0,782.5" stroke="#2563eb" stroke-width="2"/>
+<path d="M1000.0,762.5 C932.5,762.5 917.5,776.5 850.0,776.5" fill="none" stroke="#2563eb" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M988.0,762.5 L1000.0,756.5 M988.0,762.5 L1000.0,768.5 M988.0,762.5 L1000.0,762.5" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M858.0,770.5 L858.0,782.5" stroke="#2563eb" stroke-width="2"/>
+<path d="M1330.0,925.5 C1404.6,925.5 1404.6,1107.5 1330.0,1107.5" fill="none" stroke="#64748b" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M1342.0,925.5 L1330.0,919.5 M1342.0,925.5 L1330.0,931.5 M1342.0,925.5 L1330.0,925.5" stroke="#64748b" stroke-width="1.6"/>
+<path d="M1338.0,1101.5 L1338.0,1113.5" stroke="#64748b" stroke-width="2"/>
+<path d="M1000.0,944.5 C716.5,944.5 653.5,1140.5 370.0,1140.5" fill="none" stroke="#0d9488" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M988.0,944.5 L1000.0,938.5 M988.0,944.5 L1000.0,950.5 M988.0,944.5 L1000.0,944.5" stroke="#0d9488" stroke-width="1.6"/>
+<path d="M378.0,1134.5 L378.0,1146.5" stroke="#0d9488" stroke-width="2"/>
+<path d="M1960.0,632.5 C1892.5,632.5 1877.5,200.5 1810.0,200.5" fill="none" stroke="#ea580c" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M1948.0,632.5 L1960.0,626.5 M1948.0,632.5 L1960.0,638.5 M1948.0,632.5 L1960.0,632.5" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1818.0,194.5 L1818.0,206.5" stroke="#ea580c" stroke-width="2"/>
+<path d="M2290.0,651.5 C2357.5,651.5 2372.5,1181.5 2440.0,1181.5" fill="none" stroke="#64748b" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M2302.0,651.5 L2290.0,645.5 M2302.0,651.5 L2290.0,657.5 M2302.0,651.5 L2290.0,651.5" stroke="#64748b" stroke-width="1.6"/>
+<path d="M2432.0,1175.5 L2432.0,1187.5" stroke="#64748b" stroke-width="2"/>
+<path d="M1960.0,841.5 C1676.5,841.5 1613.5,200.5 1330.0,200.5" fill="none" stroke="#2563eb" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M1948.0,841.5 L1960.0,835.5 M1948.0,841.5 L1960.0,847.5 M1948.0,841.5 L1960.0,841.5" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M1338.0,194.5 L1338.0,206.5" stroke="#2563eb" stroke-width="2"/>
+<path d="M1960.0,488.5 C1892.5,488.5 1877.5,200.5 1810.0,200.5" fill="none" stroke="#ea580c" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M1948.0,488.5 L1960.0,482.5 M1948.0,488.5 L1960.0,494.5 M1948.0,488.5 L1960.0,488.5" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1818.0,194.5 L1818.0,206.5" stroke="#ea580c" stroke-width="2"/>
+<path d="M370.0,1159.5 C441.5,1159.5 441.5,1015.5 370.0,1015.5" fill="none" stroke="#0d9488" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M382.0,1159.5 L370.0,1153.5 M382.0,1159.5 L370.0,1165.5 M382.0,1159.5 L370.0,1159.5" stroke="#0d9488" stroke-width="1.6"/>
+<path d="M378.0,1009.5 L378.0,1021.5" stroke="#0d9488" stroke-width="2"/>
+<path d="M850.0,526.5 C917.5,526.5 932.5,200.5 1000.0,200.5" fill="none" stroke="#2563eb" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M862.0,526.5 L850.0,520.5 M862.0,526.5 L850.0,532.5 M862.0,526.5 L850.0,526.5" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M992.0,194.5 L992.0,206.5" stroke="#2563eb" stroke-width="2"/>
+<path d="M520.0,545.5 C452.5,545.5 437.5,526.5 370.0,526.5" fill="none" stroke="#64748b" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M508.0,545.5 L520.0,539.5 M508.0,545.5 L520.0,551.5 M508.0,545.5 L520.0,545.5" stroke="#64748b" stroke-width="1.6"/>
+<path d="M378.0,520.5 L378.0,532.5" stroke="#64748b" stroke-width="2"/>
+<path d="M850.0,363.5 C917.5,363.5 932.5,200.5 1000.0,200.5" fill="none" stroke="#2563eb" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M862.0,363.5 L850.0,357.5 M862.0,363.5 L850.0,369.5 M862.0,363.5 L850.0,363.5" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M992.0,194.5 L992.0,206.5" stroke="#2563eb" stroke-width="2"/>
+<path d="M520.0,382.5 C452.5,382.5 437.5,363.5 370.0,363.5" fill="none" stroke="#64748b" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M508.0,382.5 L520.0,376.5 M508.0,382.5 L520.0,388.5 M508.0,382.5 L520.0,382.5" stroke="#64748b" stroke-width="1.6"/>
+<path d="M378.0,357.5 L378.0,369.5" stroke="#64748b" stroke-width="2"/>
+<path d="M1000.0,257.5 C932.5,257.5 917.5,776.5 850.0,776.5" fill="none" stroke="#2563eb" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M988.0,257.5 L1000.0,251.5 M988.0,257.5 L1000.0,263.5 M988.0,257.5 L1000.0,257.5" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M858.0,770.5 L858.0,782.5" stroke="#2563eb" stroke-width="2"/>
+<path d="M1000.0,295.5 C716.5,295.5 653.5,1140.5 370.0,1140.5" fill="none" stroke="#0d9488" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M988.0,295.5 L1000.0,289.5 M988.0,295.5 L1000.0,301.5 M988.0,295.5 L1000.0,295.5" stroke="#0d9488" stroke-width="1.6"/>
+<path d="M378.0,1134.5 L378.0,1146.5" stroke="#0d9488" stroke-width="2"/>
+<path d="M1000.0,314.5 C716.5,314.5 653.5,1284.5 370.0,1284.5" fill="none" stroke="#0d9488" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M988.0,314.5 L1000.0,308.5 M988.0,314.5 L1000.0,320.5 M988.0,314.5 L1000.0,314.5" stroke="#0d9488" stroke-width="1.6"/>
+<path d="M378.0,1278.5 L378.0,1290.5" stroke="#0d9488" stroke-width="2"/>
+<path d="M1000.0,333.5 C716.5,333.5 653.5,1409.5 370.0,1409.5" fill="none" stroke="#0d9488" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M988.0,333.5 L1000.0,327.5 M988.0,333.5 L1000.0,339.5 M988.0,333.5 L1000.0,333.5" stroke="#0d9488" stroke-width="1.6"/>
+<path d="M378.0,1403.5 L378.0,1415.5" stroke="#0d9488" stroke-width="2"/>
+<path d="M1810.0,257.5 C1877.5,257.5 1892.5,1148.5 1960.0,1148.5" fill="none" stroke="#64748b" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M1822.0,257.5 L1810.0,251.5 M1822.0,257.5 L1810.0,263.5 M1822.0,257.5 L1810.0,257.5" stroke="#64748b" stroke-width="1.6"/>
+<path d="M1952.0,1142.5 L1952.0,1154.5" stroke="#64748b" stroke-width="2"/>
+<path d="M1810.0,276.5 C1877.5,276.5 1892.5,1311.5 1960.0,1311.5" fill="none" stroke="#64748b" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M1822.0,276.5 L1810.0,270.5 M1822.0,276.5 L1810.0,282.5 M1822.0,276.5 L1810.0,276.5" stroke="#64748b" stroke-width="1.6"/>
+<path d="M1952.0,1305.5 L1952.0,1317.5" stroke="#64748b" stroke-width="2"/>
+<path d="M1480.0,295.5 C1412.5,295.5 1397.5,200.5 1330.0,200.5" fill="none" stroke="#2563eb" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M1468.0,295.5 L1480.0,289.5 M1468.0,295.5 L1480.0,301.5 M1468.0,295.5 L1480.0,295.5" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M1338.0,194.5 L1338.0,206.5" stroke="#2563eb" stroke-width="2"/>
+<path d="M3400.0,757.5 C2684.5,757.5 2525.5,200.5 1810.0,200.5" fill="none" stroke="#ea580c" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M3388.0,757.5 L3400.0,751.5 M3388.0,757.5 L3400.0,763.5 M3388.0,757.5 L3400.0,757.5" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1818.0,194.5 L1818.0,206.5" stroke="#ea580c" stroke-width="2"/>
+<path d="M3730.0,776.5 C3797.5,776.5 3812.5,1053.5 3880.0,1053.5" fill="none" stroke="#64748b" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M3742.0,776.5 L3730.0,770.5 M3742.0,776.5 L3730.0,782.5 M3742.0,776.5 L3730.0,776.5" stroke="#64748b" stroke-width="1.6"/>
+<path d="M3872.0,1047.5 L3872.0,1059.5" stroke="#64748b" stroke-width="2"/>
+<path d="M1810.0,659.5 C1906.7,659.5 1906.7,200.5 1810.0,200.5" fill="none" stroke="#ea580c" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M1822.0,659.5 L1810.0,653.5 M1822.0,659.5 L1810.0,665.5 M1822.0,659.5 L1810.0,659.5" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1818.0,194.5 L1818.0,206.5" stroke="#ea580c" stroke-width="2"/>
+<path d="M1810.0,773.5 C2093.5,773.5 2156.5,1018.5 2440.0,1018.5" fill="none" stroke="#64748b" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M1822.0,773.5 L1810.0,767.5 M1822.0,773.5 L1810.0,779.5 M1822.0,773.5 L1810.0,773.5" stroke="#64748b" stroke-width="1.6"/>
+<path d="M2432.0,1012.5 L2432.0,1024.5" stroke="#64748b" stroke-width="2"/>
+<path d="M1810.0,1031.5 C1936.5,1031.5 1936.5,200.5 1810.0,200.5" fill="none" stroke="#ea580c" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M1822.0,1031.5 L1810.0,1025.5 M1822.0,1031.5 L1810.0,1037.5 M1822.0,1031.5 L1810.0,1031.5" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1818.0,194.5 L1818.0,206.5" stroke="#ea580c" stroke-width="2"/>
+<path d="M2440.0,200.5 C2156.5,200.5 2093.5,200.5 1810.0,200.5" fill="none" stroke="#ea580c" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M2428.0,200.5 L2440.0,194.5 M2428.0,200.5 L2440.0,206.5 M2428.0,200.5 L2440.0,200.5" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1818.0,194.5 L1818.0,206.5" stroke="#ea580c" stroke-width="2"/>
+<path d="M2770.0,219.5 C2837.5,219.5 2852.5,200.5 2920.0,200.5" fill="none" stroke="#64748b" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M2782.0,219.5 L2770.0,213.5 M2782.0,219.5 L2770.0,225.5 M2782.0,219.5 L2770.0,219.5" stroke="#64748b" stroke-width="1.6"/>
+<path d="M2912.0,194.5 L2912.0,206.5" stroke="#64748b" stroke-width="2"/>
+<path d="M3400.0,632.5 C2684.5,632.5 2525.5,200.5 1810.0,200.5" fill="none" stroke="#ea580c" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M3388.0,632.5 L3400.0,626.5 M3388.0,632.5 L3400.0,638.5 M3388.0,632.5 L3400.0,632.5" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1818.0,194.5 L1818.0,206.5" stroke="#ea580c" stroke-width="2"/>
+<path d="M3400.0,651.5 C2468.5,651.5 2261.5,906.5 1330.0,906.5" fill="none" stroke="#dc2626" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M3388.0,651.5 L3400.0,645.5 M3388.0,651.5 L3400.0,657.5 M3388.0,651.5 L3400.0,651.5" stroke="#dc2626" stroke-width="1.6"/>
+<path d="M1338.0,900.5 L1338.0,912.5" stroke="#dc2626" stroke-width="2"/>
+<path d="M2440.0,893.5 C2156.5,893.5 2093.5,200.5 1810.0,200.5" fill="none" stroke="#ea580c" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M2428.0,893.5 L2440.0,887.5 M2428.0,893.5 L2440.0,899.5 M2428.0,893.5 L2440.0,893.5" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1818.0,194.5 L1818.0,206.5" stroke="#ea580c" stroke-width="2"/>
+<path d="M2770.0,912.5 C2837.5,912.5 2852.5,1178.5 2920.0,1178.5" fill="none" stroke="#64748b" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M2782.0,912.5 L2770.0,906.5 M2782.0,912.5 L2770.0,918.5 M2782.0,912.5 L2770.0,912.5" stroke="#64748b" stroke-width="1.6"/>
+<path d="M2912.0,1172.5 L2912.0,1184.5" stroke="#64748b" stroke-width="2"/>
+<path d="M2440.0,768.5 C2156.5,768.5 2093.5,200.5 1810.0,200.5" fill="none" stroke="#ea580c" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M2428.0,768.5 L2440.0,762.5 M2428.0,768.5 L2440.0,774.5 M2428.0,768.5 L2440.0,768.5" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1818.0,194.5 L1818.0,206.5" stroke="#ea580c" stroke-width="2"/>
+<path d="M2770.0,787.5 C2837.5,787.5 2852.5,1015.5 2920.0,1015.5" fill="none" stroke="#64748b" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M2782.0,787.5 L2770.0,781.5 M2782.0,787.5 L2770.0,793.5 M2782.0,787.5 L2770.0,787.5" stroke="#64748b" stroke-width="1.6"/>
+<path d="M2912.0,1009.5 L2912.0,1021.5" stroke="#64748b" stroke-width="2"/>
+<path d="M1960.0,200.5 C1892.5,200.5 1877.5,200.5 1810.0,200.5" fill="none" stroke="#ea580c" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M1948.0,200.5 L1960.0,194.5 M1948.0,200.5 L1960.0,206.5 M1948.0,200.5 L1960.0,200.5" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1818.0,194.5 L1818.0,206.5" stroke="#ea580c" stroke-width="2"/>
+<path d="M1960.0,219.5 C1676.5,219.5 1613.5,200.5 1330.0,200.5" fill="none" stroke="#2563eb" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M1948.0,219.5 L1960.0,213.5 M1948.0,219.5 L1960.0,225.5 M1948.0,219.5 L1960.0,219.5" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M1338.0,194.5 L1338.0,206.5" stroke="#2563eb" stroke-width="2"/>
+<path d="M2440.0,537.5 C2156.5,537.5 2093.5,200.5 1810.0,200.5" fill="none" stroke="#ea580c" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M2428.0,537.5 L2440.0,531.5 M2428.0,537.5 L2440.0,543.5 M2428.0,537.5 L2440.0,537.5" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1818.0,194.5 L1818.0,206.5" stroke="#ea580c" stroke-width="2"/>
+<path d="M2770.0,556.5 C2837.5,556.5 2852.5,689.5 2920.0,689.5" fill="none" stroke="#64748b" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M2782.0,556.5 L2770.0,550.5 M2782.0,556.5 L2770.0,562.5 M2782.0,556.5 L2770.0,556.5" stroke="#64748b" stroke-width="1.6"/>
+<path d="M2912.0,683.5 L2912.0,695.5" stroke="#64748b" stroke-width="2"/>
+<path d="M3400.0,363.5 C2684.5,363.5 2525.5,200.5 1810.0,200.5" fill="none" stroke="#ea580c" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M3388.0,363.5 L3400.0,357.5 M3388.0,363.5 L3400.0,369.5 M3388.0,363.5 L3400.0,363.5" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1818.0,194.5 L1818.0,206.5" stroke="#ea580c" stroke-width="2"/>
+<path d="M3730.0,382.5 C3797.5,382.5 3812.5,727.5 3880.0,727.5" fill="none" stroke="#64748b" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M3742.0,382.5 L3730.0,376.5 M3742.0,382.5 L3730.0,388.5 M3742.0,382.5 L3730.0,382.5" stroke="#64748b" stroke-width="1.6"/>
+<path d="M3872.0,721.5 L3872.0,733.5" stroke="#64748b" stroke-width="2"/>
+<path d="M3400.0,200.5 C2684.5,200.5 2525.5,200.5 1810.0,200.5" fill="none" stroke="#ea580c" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M3388.0,200.5 L3400.0,194.5 M3388.0,200.5 L3400.0,206.5 M3388.0,200.5 L3400.0,200.5" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1818.0,194.5 L1818.0,206.5" stroke="#ea580c" stroke-width="2"/>
+<path d="M3730.0,219.5 C3797.5,219.5 3812.5,363.5 3880.0,363.5" fill="none" stroke="#64748b" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M3742.0,219.5 L3730.0,213.5 M3742.0,219.5 L3730.0,225.5 M3742.0,219.5 L3730.0,219.5" stroke="#64748b" stroke-width="1.6"/>
+<path d="M3872.0,357.5 L3872.0,369.5" stroke="#64748b" stroke-width="2"/>
+<path d="M3730.0,238.5 C3797.5,238.5 3812.5,564.5 3880.0,564.5" fill="none" stroke="#64748b" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M3742.0,238.5 L3730.0,232.5 M3742.0,238.5 L3730.0,244.5 M3742.0,238.5 L3730.0,238.5" stroke="#64748b" stroke-width="1.6"/>
+<path d="M3872.0,558.5 L3872.0,570.5" stroke="#64748b" stroke-width="2"/>
+<path d="M2440.0,643.5 C2156.5,643.5 2093.5,200.5 1810.0,200.5" fill="none" stroke="#ea580c" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M2428.0,643.5 L2440.0,637.5 M2428.0,643.5 L2440.0,649.5 M2428.0,643.5 L2440.0,643.5" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1818.0,194.5 L1818.0,206.5" stroke="#ea580c" stroke-width="2"/>
+<path d="M2770.0,662.5 C2837.5,662.5 2852.5,852.5 2920.0,852.5" fill="none" stroke="#64748b" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M2782.0,662.5 L2770.0,656.5 M2782.0,662.5 L2770.0,668.5 M2782.0,662.5 L2770.0,662.5" stroke="#64748b" stroke-width="1.6"/>
+<path d="M2912.0,846.5 L2912.0,858.5" stroke="#64748b" stroke-width="2"/>
+<path d="M3400.0,488.5 C2684.5,488.5 2525.5,200.5 1810.0,200.5" fill="none" stroke="#ea580c" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M3388.0,488.5 L3400.0,482.5 M3388.0,488.5 L3400.0,494.5 M3388.0,488.5 L3400.0,488.5" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1818.0,194.5 L1818.0,206.5" stroke="#ea580c" stroke-width="2"/>
+<path d="M3730.0,507.5 C3797.5,507.5 3812.5,890.5 3880.0,890.5" fill="none" stroke="#64748b" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M3742.0,507.5 L3730.0,501.5 M3742.0,507.5 L3730.0,513.5 M3742.0,507.5 L3730.0,507.5" stroke="#64748b" stroke-width="1.6"/>
+<path d="M3872.0,884.5 L3872.0,896.5" stroke="#64748b" stroke-width="2"/>
+<path d="M2440.0,431.5 C2156.5,431.5 2093.5,200.5 1810.0,200.5" fill="none" stroke="#ea580c" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M2428.0,431.5 L2440.0,425.5 M2428.0,431.5 L2440.0,437.5 M2428.0,431.5 L2440.0,431.5" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1818.0,194.5 L1818.0,206.5" stroke="#ea580c" stroke-width="2"/>
+<path d="M2770.0,450.5 C2837.5,450.5 2852.5,526.5 2920.0,526.5" fill="none" stroke="#64748b" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M2782.0,450.5 L2770.0,444.5 M2782.0,450.5 L2770.0,456.5 M2782.0,450.5 L2770.0,450.5" stroke="#64748b" stroke-width="1.6"/>
+<path d="M2912.0,520.5 L2912.0,532.5" stroke="#64748b" stroke-width="2"/>
+<path d="M2440.0,325.5 C2156.5,325.5 2093.5,200.5 1810.0,200.5" fill="none" stroke="#ea580c" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M2428.0,325.5 L2440.0,319.5 M2428.0,325.5 L2440.0,331.5 M2428.0,325.5 L2440.0,325.5" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1818.0,194.5 L1818.0,206.5" stroke="#ea580c" stroke-width="2"/>
+<path d="M2770.0,344.5 C2837.5,344.5 2852.5,363.5 2920.0,363.5" fill="none" stroke="#64748b" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M2782.0,344.5 L2770.0,338.5 M2782.0,344.5 L2770.0,350.5 M2782.0,344.5 L2770.0,344.5" stroke="#64748b" stroke-width="1.6"/>
+<path d="M2912.0,357.5 L2912.0,369.5" stroke="#64748b" stroke-width="2"/>
+<path d="M1810.0,458.5 C1890.6,458.5 1890.6,200.5 1810.0,200.5" fill="none" stroke="#ea580c" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M1822.0,458.5 L1810.0,452.5 M1822.0,458.5 L1810.0,464.5 M1822.0,458.5 L1810.0,458.5" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1818.0,194.5 L1818.0,206.5" stroke="#ea580c" stroke-width="2"/>
+<path d="M1960.0,947.5 C1892.5,947.5 1877.5,200.5 1810.0,200.5" fill="none" stroke="#ea580c" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M1948.0,947.5 L1960.0,941.5 M1948.0,947.5 L1960.0,953.5 M1948.0,947.5 L1960.0,947.5" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1818.0,194.5 L1818.0,206.5" stroke="#ea580c" stroke-width="2"/>
+<path d="M2290.0,966.5 C2357.5,966.5 2372.5,1344.5 2440.0,1344.5" fill="none" stroke="#64748b" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M2302.0,966.5 L2290.0,960.5 M2302.0,966.5 L2290.0,972.5 M2302.0,966.5 L2290.0,966.5" stroke="#64748b" stroke-width="1.6"/>
+<path d="M2432.0,1338.5 L2432.0,1350.5" stroke="#64748b" stroke-width="2"/>
+<path d="M370.0,1428.5 C453.0,1428.5 453.0,1140.5 370.0,1140.5" fill="none" stroke="#0d9488" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M382.0,1428.5 L370.0,1422.5 M382.0,1428.5 L370.0,1434.5 M382.0,1428.5 L370.0,1428.5" stroke="#0d9488" stroke-width="1.6"/>
+<path d="M378.0,1134.5 L378.0,1146.5" stroke="#0d9488" stroke-width="2"/>
+<path d="M370.0,1447.5 C443.0,1447.5 443.0,1284.5 370.0,1284.5" fill="none" stroke="#0d9488" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M382.0,1447.5 L370.0,1441.5 M382.0,1447.5 L370.0,1453.5 M382.0,1447.5 L370.0,1447.5" stroke="#0d9488" stroke-width="1.6"/>
+<path d="M378.0,1278.5 L378.0,1290.5" stroke="#0d9488" stroke-width="2"/>
+<g><title>cat_tipo_canal_contacto</title><rect x="40" y="160" width="330" height="129" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<path d="M40,166 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#64748b"/>
+<text x="50" y="179" font-size="14" font-weight="700" fill="#ffffff">cat_tipo_canal_contacto</text>
+<text x="48" y="204" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="86" y="204" font-size="12" font-weight="700" fill="#0f172a">id_tipo_canal_contacto</text>
+<text x="362" y="204" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="41" y="209" width="328" height="19" fill="#f8fafc"/>
+<text x="86" y="223" font-size="12" font-weight="700" fill="#0f172a">codigo</text>
+<text x="362" y="223" font-size="11" text-anchor="end" fill="#64748b">varchar(40)</text>
+<text x="86" y="242" font-size="12" font-weight="700" fill="#0f172a">nombre</text>
+<text x="362" y="242" font-size="11" text-anchor="end" fill="#64748b">varchar(150)</text>
+<rect x="41" y="247" width="328" height="19" fill="#f8fafc"/>
+<text x="86" y="261" font-size="12" font-weight="400" fill="#0f172a">descripcion</text>
+<text x="362" y="261" font-size="11" text-anchor="end" fill="#64748b">varchar(300)</text>
+<text x="86" y="280" font-size="12" font-weight="700" fill="#0f172a">esta_activo</text>
+<text x="362" y="280" font-size="11" text-anchor="end" fill="#64748b">boolean</text>
+</g>
+<g><title>cat_tipo_respaldo</title><rect x="40" y="323" width="330" height="129" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<path d="M40,329 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#64748b"/>
+<text x="50" y="342" font-size="14" font-weight="700" fill="#ffffff">cat_tipo_respaldo</text>
+<text x="48" y="367" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="86" y="367" font-size="12" font-weight="700" fill="#0f172a">id_tipo_respaldo</text>
+<text x="362" y="367" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="41" y="372" width="328" height="19" fill="#f8fafc"/>
+<text x="86" y="386" font-size="12" font-weight="700" fill="#0f172a">codigo</text>
+<text x="362" y="386" font-size="11" text-anchor="end" fill="#64748b">varchar(40)</text>
+<text x="86" y="405" font-size="12" font-weight="700" fill="#0f172a">nombre</text>
+<text x="362" y="405" font-size="11" text-anchor="end" fill="#64748b">varchar(150)</text>
+<rect x="41" y="410" width="328" height="19" fill="#f8fafc"/>
+<text x="86" y="424" font-size="12" font-weight="400" fill="#0f172a">descripcion</text>
+<text x="362" y="424" font-size="11" text-anchor="end" fill="#64748b">varchar(300)</text>
+<text x="86" y="443" font-size="12" font-weight="700" fill="#0f172a">esta_activo</text>
+<text x="362" y="443" font-size="11" text-anchor="end" fill="#64748b">boolean</text>
+</g>
+<g><title>cat_servicio_complementario</title><rect x="40" y="486" width="330" height="129" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<path d="M40,492 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#64748b"/>
+<text x="50" y="505" font-size="14" font-weight="700" fill="#ffffff">cat_servicio_complementario</text>
+<text x="48" y="530" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="86" y="530" font-size="12" font-weight="700" fill="#0f172a">id_servicio_complementario</text>
+<text x="362" y="530" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="41" y="535" width="328" height="19" fill="#f8fafc"/>
+<text x="86" y="549" font-size="12" font-weight="700" fill="#0f172a">codigo</text>
+<text x="362" y="549" font-size="11" text-anchor="end" fill="#64748b">varchar(40)</text>
+<text x="86" y="568" font-size="12" font-weight="700" fill="#0f172a">nombre</text>
+<text x="362" y="568" font-size="11" text-anchor="end" fill="#64748b">varchar(150)</text>
+<rect x="41" y="573" width="328" height="19" fill="#f8fafc"/>
+<text x="86" y="587" font-size="12" font-weight="400" fill="#0f172a">descripcion</text>
+<text x="362" y="587" font-size="11" text-anchor="end" fill="#64748b">varchar(300)</text>
+<text x="86" y="606" font-size="12" font-weight="700" fill="#0f172a">esta_activo</text>
+<text x="362" y="606" font-size="11" text-anchor="end" fill="#64748b">boolean</text>
+</g>
+<g><title>cat_tipo_foto</title><rect x="40" y="649" width="330" height="129" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<path d="M40,655 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#64748b"/>
+<text x="50" y="668" font-size="14" font-weight="700" fill="#ffffff">cat_tipo_foto</text>
+<text x="48" y="693" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="86" y="693" font-size="12" font-weight="700" fill="#0f172a">id_tipo_foto</text>
+<text x="362" y="693" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="41" y="698" width="328" height="19" fill="#f8fafc"/>
+<text x="86" y="712" font-size="12" font-weight="700" fill="#0f172a">codigo</text>
+<text x="362" y="712" font-size="11" text-anchor="end" fill="#64748b">varchar(40)</text>
+<text x="86" y="731" font-size="12" font-weight="700" fill="#0f172a">nombre</text>
+<text x="362" y="731" font-size="11" text-anchor="end" fill="#64748b">varchar(150)</text>
+<rect x="41" y="736" width="328" height="19" fill="#f8fafc"/>
+<text x="86" y="750" font-size="12" font-weight="400" fill="#0f172a">descripcion</text>
+<text x="362" y="750" font-size="11" text-anchor="end" fill="#64748b">varchar(300)</text>
+<text x="86" y="769" font-size="12" font-weight="700" fill="#0f172a">esta_activo</text>
+<text x="362" y="769" font-size="11" text-anchor="end" fill="#64748b">boolean</text>
+</g>
+<g><title>cat_estado_diligenciamiento</title><rect x="40" y="812" width="330" height="129" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<path d="M40,818 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#64748b"/>
+<text x="50" y="831" font-size="14" font-weight="700" fill="#ffffff">cat_estado_diligenciamiento</text>
+<text x="48" y="856" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="86" y="856" font-size="12" font-weight="700" fill="#0f172a">id_estado_diligenciamiento</text>
+<text x="362" y="856" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="41" y="861" width="328" height="19" fill="#f8fafc"/>
+<text x="86" y="875" font-size="12" font-weight="700" fill="#0f172a">codigo</text>
+<text x="362" y="875" font-size="11" text-anchor="end" fill="#64748b">varchar(40)</text>
+<text x="86" y="894" font-size="12" font-weight="700" fill="#0f172a">nombre</text>
+<text x="362" y="894" font-size="11" text-anchor="end" fill="#64748b">varchar(150)</text>
+<rect x="41" y="899" width="328" height="19" fill="#f8fafc"/>
+<text x="86" y="913" font-size="12" font-weight="400" fill="#0f172a">descripcion</text>
+<text x="362" y="913" font-size="11" text-anchor="end" fill="#64748b">varchar(300)</text>
+<text x="86" y="932" font-size="12" font-weight="700" fill="#0f172a">esta_activo</text>
+<text x="362" y="932" font-size="11" text-anchor="end" fill="#64748b">boolean</text>
+</g>
+<g><title>departamento</title><rect x="40" y="975" width="330" height="91" rx="6" fill="#ffffff" stroke="#0d9488" stroke-width="1.6"/>
+<path d="M40,981 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#0d9488"/>
+<text x="50" y="994" font-size="14" font-weight="700" fill="#ffffff">departamento</text>
+<text x="48" y="1019" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="86" y="1019" font-size="12" font-weight="700" fill="#0f172a">id_departamento</text>
+<text x="362" y="1019" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="41" y="1024" width="328" height="19" fill="#f8fafc"/>
+<text x="86" y="1038" font-size="12" font-weight="700" fill="#0f172a">codigo_dane</text>
+<text x="362" y="1038" font-size="11" text-anchor="end" fill="#64748b">varchar(2)</text>
+<text x="86" y="1057" font-size="12" font-weight="700" fill="#0f172a">nombre</text>
+<text x="362" y="1057" font-size="11" text-anchor="end" fill="#64748b">varchar(80)</text>
+</g>
+<g><title>municipio</title><rect x="40" y="1100" width="330" height="110" rx="6" fill="#ffffff" stroke="#0d9488" stroke-width="1.6"/>
+<path d="M40,1106 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#0d9488"/>
+<text x="50" y="1119" font-size="14" font-weight="700" fill="#ffffff">municipio</text>
+<text x="48" y="1144" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="86" y="1144" font-size="12" font-weight="700" fill="#0f172a">id_municipio</text>
+<text x="362" y="1144" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="41" y="1149" width="328" height="19" fill="#f8fafc"/>
+<text x="48" y="1163" font-size="10" font-weight="700" fill="#2563eb">FK</text>
+<text x="86" y="1163" font-size="12" font-weight="700" fill="#0f172a">id_departamento</text>
+<text x="362" y="1163" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<text x="86" y="1182" font-size="12" font-weight="700" fill="#0f172a">codigo_dane</text>
+<text x="362" y="1182" font-size="11" text-anchor="end" fill="#64748b">varchar(5)</text>
+<rect x="41" y="1187" width="328" height="19" fill="#f8fafc"/>
+<text x="86" y="1201" font-size="12" font-weight="700" fill="#0f172a">nombre</text>
+<text x="362" y="1201" font-size="11" text-anchor="end" fill="#64748b">varchar(80)</text>
+</g>
+<g><title>corregimiento</title><rect x="40" y="1244" width="330" height="91" rx="6" fill="#ffffff" stroke="#0d9488" stroke-width="1.6"/>
+<path d="M40,1250 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#0d9488"/>
+<text x="50" y="1263" font-size="14" font-weight="700" fill="#ffffff">corregimiento</text>
+<text x="48" y="1288" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="86" y="1288" font-size="12" font-weight="700" fill="#0f172a">id_corregimiento</text>
+<text x="362" y="1288" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="41" y="1293" width="328" height="19" fill="#f8fafc"/>
+<text x="48" y="1307" font-size="10" font-weight="700" fill="#2563eb">FK</text>
+<text x="86" y="1307" font-size="12" font-weight="700" fill="#0f172a">id_municipio</text>
+<text x="362" y="1307" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<text x="86" y="1326" font-size="12" font-weight="700" fill="#0f172a">nombre</text>
+<text x="362" y="1326" font-size="11" text-anchor="end" fill="#64748b">varchar(80)</text>
+</g>
+<g><title>vereda</title><rect x="40" y="1369" width="330" height="110" rx="6" fill="#ffffff" stroke="#0d9488" stroke-width="1.6"/>
+<path d="M40,1375 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#0d9488"/>
+<text x="50" y="1388" font-size="14" font-weight="700" fill="#ffffff">vereda</text>
+<text x="48" y="1413" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="86" y="1413" font-size="12" font-weight="700" fill="#0f172a">id_vereda</text>
+<text x="362" y="1413" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="41" y="1418" width="328" height="19" fill="#f8fafc"/>
+<text x="48" y="1432" font-size="10" font-weight="700" fill="#2563eb">FK</text>
+<text x="86" y="1432" font-size="12" font-weight="700" fill="#0f172a">id_municipio</text>
+<text x="362" y="1432" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<text x="48" y="1451" font-size="10" font-weight="700" fill="#2563eb">FK</text>
+<text x="86" y="1451" font-size="12" font-weight="400" fill="#0f172a">id_corregimiento</text>
+<text x="362" y="1451" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="41" y="1456" width="328" height="19" fill="#f8fafc"/>
+<text x="86" y="1470" font-size="12" font-weight="700" fill="#0f172a">nombre</text>
+<text x="362" y="1470" font-size="11" text-anchor="end" fill="#64748b">varchar(80)</text>
+</g>
+<g><title>canal_contacto</title><rect x="520" y="160" width="330" height="129" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M520,166 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#2563eb"/>
+<text x="530" y="179" font-size="14" font-weight="700" fill="#ffffff">canal_contacto</text>
+<text x="528" y="204" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="566" y="204" font-size="12" font-weight="700" fill="#0f172a">id_canal_contacto</text>
+<text x="842" y="204" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="521" y="209" width="328" height="19" fill="#f8fafc"/>
+<text x="528" y="223" font-size="10" font-weight="700" fill="#2563eb">FK</text>
+<text x="566" y="223" font-size="12" font-weight="700" fill="#0f172a">id_prestador_turistico</text>
+<text x="842" y="223" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<text x="528" y="242" font-size="10" font-weight="700" fill="#2563eb">FK</text>
+<text x="566" y="242" font-size="12" font-weight="700" fill="#0f172a">id_tipo_canal_contacto</text>
+<text x="842" y="242" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="521" y="247" width="328" height="19" fill="#f8fafc"/>
+<text x="566" y="261" font-size="12" font-weight="700" fill="#0f172a">valor</text>
+<text x="842" y="261" font-size="11" text-anchor="end" fill="#64748b">varchar(200)</text>
+<text x="566" y="280" font-size="12" font-weight="700" fill="#0f172a">es_principal</text>
+<text x="842" y="280" font-size="11" text-anchor="end" fill="#64748b">boolean</text>
+</g>
+<g><title>prestador_respaldo</title><rect x="520" y="323" width="330" height="129" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M520,329 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#2563eb"/>
+<text x="530" y="342" font-size="14" font-weight="700" fill="#ffffff">prestador_respaldo</text>
+<text x="528" y="367" font-size="10" font-weight="700" fill="#b45309">PK FK</text>
+<text x="566" y="367" font-size="12" font-weight="700" fill="#0f172a">id_prestador_turistico</text>
+<text x="842" y="367" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="521" y="372" width="328" height="19" fill="#f8fafc"/>
+<text x="528" y="386" font-size="10" font-weight="700" fill="#b45309">PK FK</text>
+<text x="566" y="386" font-size="12" font-weight="700" fill="#0f172a">id_tipo_respaldo</text>
+<text x="842" y="386" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<text x="566" y="405" font-size="12" font-weight="700" fill="#0f172a">identificador</text>
+<text x="842" y="405" font-size="11" text-anchor="end" fill="#64748b">varchar(150)</text>
+<rect x="521" y="410" width="328" height="19" fill="#f8fafc"/>
+<text x="566" y="424" font-size="12" font-weight="400" fill="#0f172a">entidad_emisora</text>
+<text x="842" y="424" font-size="11" text-anchor="end" fill="#64748b">varchar(150)</text>
+<text x="566" y="443" font-size="12" font-weight="400" fill="#0f172a">fecha_vencimiento</text>
+<text x="842" y="443" font-size="11" text-anchor="end" fill="#64748b">date</text>
+</g>
+<g><title>oferta_complementaria</title><rect x="520" y="486" width="330" height="91" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M520,492 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#2563eb"/>
+<text x="530" y="505" font-size="14" font-weight="700" fill="#ffffff">oferta_complementaria</text>
+<text x="528" y="530" font-size="10" font-weight="700" fill="#b45309">PK FK</text>
+<text x="566" y="530" font-size="12" font-weight="700" fill="#0f172a">id_prestador_turistico</text>
+<text x="842" y="530" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="521" y="535" width="328" height="19" fill="#f8fafc"/>
+<text x="528" y="549" font-size="10" font-weight="700" fill="#b45309">PK FK</text>
+<text x="566" y="549" font-size="12" font-weight="700" fill="#0f172a">id_servicio_complementario</text>
+<text x="842" y="549" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<text x="566" y="568" font-size="12" font-weight="400" fill="#0f172a">detalle</text>
+<text x="842" y="568" font-size="11" text-anchor="end" fill="#64748b">varchar(250)</text>
+</g>
+<g><title>banco_fotografico</title><rect x="520" y="611" width="330" height="91" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M520,617 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#2563eb"/>
+<text x="530" y="630" font-size="14" font-weight="700" fill="#ffffff">banco_fotografico</text>
+<text x="528" y="655" font-size="10" font-weight="700" fill="#b45309">PK FK</text>
+<text x="566" y="655" font-size="12" font-weight="700" fill="#0f172a">id_prestador_turistico</text>
+<text x="842" y="655" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="521" y="660" width="328" height="19" fill="#f8fafc"/>
+<text x="528" y="674" font-size="10" font-weight="700" fill="#b45309">PK FK</text>
+<text x="566" y="674" font-size="12" font-weight="700" fill="#0f172a">id_tipo_foto</text>
+<text x="842" y="674" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<text x="566" y="693" font-size="12" font-weight="700" fill="#0f172a">cantidad_fotos</text>
+<text x="842" y="693" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+</g>
+<g><title>persona</title><rect x="520" y="736" width="330" height="129" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M520,742 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#2563eb"/>
+<text x="530" y="755" font-size="14" font-weight="700" fill="#ffffff">persona</text>
+<text x="528" y="780" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="566" y="780" font-size="12" font-weight="700" fill="#0f172a">id_persona</text>
+<text x="842" y="780" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="521" y="785" width="328" height="19" fill="#f8fafc"/>
+<text x="566" y="799" font-size="12" font-weight="700" fill="#0f172a">nombre_completo</text>
+<text x="842" y="799" font-size="11" text-anchor="end" fill="#64748b">varchar(150)</text>
+<text x="566" y="818" font-size="12" font-weight="400" fill="#0f172a">numero_documento</text>
+<text x="842" y="818" font-size="11" text-anchor="end" fill="#64748b">varchar(20)</text>
+<rect x="521" y="823" width="328" height="19" fill="#f8fafc"/>
+<text x="566" y="837" font-size="12" font-weight="700" fill="#0f172a">creado_en</text>
+<text x="842" y="837" font-size="11" text-anchor="end" fill="#64748b">timestamptz</text>
+<text x="566" y="856" font-size="12" font-weight="700" fill="#0f172a">actualizado_en</text>
+<text x="842" y="856" font-size="11" text-anchor="end" fill="#64748b">timestamptz</text>
+</g>
+<g><title>instrumento</title><rect x="520" y="899" width="330" height="129" rx="6" fill="#ffffff" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M520,905 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#7c3aed"/>
+<text x="530" y="918" font-size="14" font-weight="700" fill="#ffffff">instrumento</text>
+<text x="528" y="943" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="566" y="943" font-size="12" font-weight="700" fill="#0f172a">id_instrumento</text>
+<text x="842" y="943" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="521" y="948" width="328" height="19" fill="#f8fafc"/>
+<text x="566" y="962" font-size="12" font-weight="700" fill="#0f172a">codigo</text>
+<text x="842" y="962" font-size="11" text-anchor="end" fill="#64748b">varchar(30)</text>
+<text x="566" y="981" font-size="12" font-weight="700" fill="#0f172a">nombre</text>
+<text x="842" y="981" font-size="11" text-anchor="end" fill="#64748b">varchar(250)</text>
+<rect x="521" y="986" width="328" height="19" fill="#f8fafc"/>
+<text x="566" y="1000" font-size="12" font-weight="700" fill="#0f172a">version</text>
+<text x="842" y="1000" font-size="11" text-anchor="end" fill="#64748b">varchar(10)</text>
+<text x="566" y="1019" font-size="12" font-weight="700" fill="#0f172a">anio_vigencia</text>
+<text x="842" y="1019" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+</g>
+<g><title>prestador_turistico</title><rect x="1000" y="160" width="330" height="338" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M1000,166 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#2563eb"/>
+<text x="1010" y="179" font-size="14" font-weight="700" fill="#ffffff">prestador_turistico</text>
+<text x="1008" y="204" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="1046" y="204" font-size="12" font-weight="700" fill="#0f172a">id_prestador_turistico</text>
+<text x="1322" y="204" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="1001" y="209" width="328" height="19" fill="#f8fafc"/>
+<text x="1046" y="223" font-size="12" font-weight="400" fill="#0f172a">numero_registro</text>
+<text x="1322" y="223" font-size="11" text-anchor="end" fill="#64748b">varchar(30)</text>
+<text x="1046" y="242" font-size="12" font-weight="700" fill="#0f172a">nombre_comercial</text>
+<text x="1322" y="242" font-size="11" text-anchor="end" fill="#64748b">varchar(150)</text>
+<rect x="1001" y="247" width="328" height="19" fill="#f8fafc"/>
+<text x="1008" y="261" font-size="10" font-weight="700" fill="#2563eb">FK</text>
+<text x="1046" y="261" font-size="12" font-weight="700" fill="#0f172a">id_persona_representante</text>
+<text x="1322" y="261" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<text x="1046" y="280" font-size="12" font-weight="400" fill="#0f172a">cargo_representante</text>
+<text x="1322" y="280" font-size="11" text-anchor="end" fill="#64748b">varchar(100)</text>
+<rect x="1001" y="285" width="328" height="19" fill="#f8fafc"/>
+<text x="1008" y="299" font-size="10" font-weight="700" fill="#2563eb">FK</text>
+<text x="1046" y="299" font-size="12" font-weight="700" fill="#0f172a">id_municipio</text>
+<text x="1322" y="299" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<text x="1008" y="318" font-size="10" font-weight="700" fill="#2563eb">FK</text>
+<text x="1046" y="318" font-size="12" font-weight="400" fill="#0f172a">id_corregimiento</text>
+<text x="1322" y="318" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="1001" y="323" width="328" height="19" fill="#f8fafc"/>
+<text x="1008" y="337" font-size="10" font-weight="700" fill="#2563eb">FK</text>
+<text x="1046" y="337" font-size="12" font-weight="400" fill="#0f172a">id_vereda</text>
+<text x="1322" y="337" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<text x="1046" y="356" font-size="12" font-weight="400" fill="#0f172a">historia_emprendimiento</text>
+<text x="1322" y="356" font-size="11" text-anchor="end" fill="#64748b">varchar(600)</text>
+<rect x="1001" y="361" width="328" height="19" fill="#f8fafc"/>
+<text x="1046" y="375" font-size="12" font-weight="400" fill="#0f172a">propuesta_valor</text>
+<text x="1322" y="375" font-size="11" text-anchor="end" fill="#64748b">text</text>
+<text x="1046" y="394" font-size="12" font-weight="700" fill="#0f172a">tiene_logo_alta_resolucion</text>
+<text x="1322" y="394" font-size="11" text-anchor="end" fill="#64748b">boolean</text>
+<rect x="1001" y="399" width="328" height="19" fill="#f8fafc"/>
+<text x="1046" y="413" font-size="12" font-weight="400" fill="#0f172a">colores_marca</text>
+<text x="1322" y="413" font-size="11" text-anchor="end" fill="#64748b">varchar(200)</text>
+<text x="1046" y="432" font-size="12" font-weight="700" fill="#0f172a">autoriza_uso_imagen</text>
+<text x="1322" y="432" font-size="11" text-anchor="end" fill="#64748b">boolean</text>
+<rect x="1001" y="437" width="328" height="19" fill="#f8fafc"/>
+<text x="1046" y="451" font-size="12" font-weight="700" fill="#0f172a">esta_activo</text>
+<text x="1322" y="451" font-size="11" text-anchor="end" fill="#64748b">boolean</text>
+<text x="1046" y="470" font-size="12" font-weight="700" fill="#0f172a">creado_en</text>
+<text x="1322" y="470" font-size="11" text-anchor="end" fill="#64748b">timestamptz</text>
+<rect x="1001" y="475" width="328" height="19" fill="#f8fafc"/>
+<text x="1046" y="489" font-size="12" font-weight="700" fill="#0f172a">actualizado_en</text>
+<text x="1322" y="489" font-size="11" text-anchor="end" fill="#64748b">timestamptz</text>
+</g>
+<g><title>diligenciamiento</title><rect x="1000" y="532" width="330" height="300" rx="6" fill="#ffffff" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M1000,538 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#7c3aed"/>
+<text x="1010" y="551" font-size="14" font-weight="700" fill="#ffffff">diligenciamiento</text>
+<text x="1008" y="576" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="1046" y="576" font-size="12" font-weight="700" fill="#0f172a">id_diligenciamiento</text>
+<text x="1322" y="576" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="1001" y="581" width="328" height="19" fill="#f8fafc"/>
+<text x="1008" y="595" font-size="10" font-weight="700" fill="#2563eb">FK</text>
+<text x="1046" y="595" font-size="12" font-weight="700" fill="#0f172a">id_instrumento</text>
+<text x="1322" y="595" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<text x="1008" y="614" font-size="10" font-weight="700" fill="#2563eb">FK</text>
+<text x="1046" y="614" font-size="12" font-weight="700" fill="#0f172a">id_prestador_turistico</text>
+<text x="1322" y="614" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="1001" y="619" width="328" height="19" fill="#f8fafc"/>
+<text x="1008" y="633" font-size="10" font-weight="700" fill="#2563eb">FK</text>
+<text x="1046" y="633" font-size="12" font-weight="400" fill="#0f172a">id_recorrido</text>
+<text x="1322" y="633" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<text x="1008" y="652" font-size="10" font-weight="700" fill="#2563eb">FK</text>
+<text x="1046" y="652" font-size="12" font-weight="700" fill="#0f172a">id_estado_diligenciamiento</text>
+<text x="1322" y="652" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="1001" y="657" width="328" height="19" fill="#f8fafc"/>
+<text x="1046" y="671" font-size="12" font-weight="700" fill="#0f172a">fecha_diligenciamiento</text>
+<text x="1322" y="671" font-size="11" text-anchor="end" fill="#64748b">date</text>
+<text x="1008" y="690" font-size="10" font-weight="700" fill="#2563eb">FK</text>
+<text x="1046" y="690" font-size="12" font-weight="700" fill="#0f172a">id_persona_elabora</text>
+<text x="1322" y="690" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="1001" y="695" width="328" height="19" fill="#f8fafc"/>
+<text x="1008" y="709" font-size="10" font-weight="700" fill="#2563eb">FK</text>
+<text x="1046" y="709" font-size="12" font-weight="400" fill="#0f172a">id_persona_valida</text>
+<text x="1322" y="709" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<text x="1046" y="728" font-size="12" font-weight="400" fill="#0f172a">fecha_validacion</text>
+<text x="1322" y="728" font-size="11" text-anchor="end" fill="#64748b">date</text>
+<rect x="1001" y="733" width="328" height="19" fill="#f8fafc"/>
+<text x="1046" y="747" font-size="12" font-weight="700" fill="#0f172a">acepta_declaracion_veracidad</text>
+<text x="1322" y="747" font-size="11" text-anchor="end" fill="#64748b">boolean</text>
+<text x="1008" y="766" font-size="10" font-weight="700" fill="#2563eb">FK</text>
+<text x="1046" y="766" font-size="12" font-weight="400" fill="#0f172a">id_persona_firmante</text>
+<text x="1322" y="766" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="1001" y="771" width="328" height="19" fill="#f8fafc"/>
+<text x="1046" y="785" font-size="12" font-weight="400" fill="#0f172a">fecha_declaracion</text>
+<text x="1322" y="785" font-size="11" text-anchor="end" fill="#64748b">date</text>
+<text x="1046" y="804" font-size="12" font-weight="700" fill="#0f172a">creado_en</text>
+<text x="1322" y="804" font-size="11" text-anchor="end" fill="#64748b">timestamptz</text>
+<rect x="1001" y="809" width="328" height="19" fill="#f8fafc"/>
+<text x="1046" y="823" font-size="12" font-weight="700" fill="#0f172a">actualizado_en</text>
+<text x="1322" y="823" font-size="11" text-anchor="end" fill="#64748b">timestamptz</text>
+</g>
+<g><title>entidad_emergencia</title><rect x="1000" y="866" width="330" height="167" rx="6" fill="#ffffff" stroke="#dc2626" stroke-width="1.6"/>
+<path d="M1000,872 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#dc2626"/>
+<text x="1010" y="885" font-size="14" font-weight="700" fill="#ffffff">entidad_emergencia</text>
+<text x="1008" y="910" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="1046" y="910" font-size="12" font-weight="700" fill="#0f172a">id_entidad_emergencia</text>
+<text x="1322" y="910" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="1001" y="915" width="328" height="19" fill="#f8fafc"/>
+<text x="1008" y="929" font-size="10" font-weight="700" fill="#2563eb">FK</text>
+<text x="1046" y="929" font-size="12" font-weight="700" fill="#0f172a">id_tipo_entidad_emergencia</text>
+<text x="1322" y="929" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<text x="1008" y="948" font-size="10" font-weight="700" fill="#2563eb">FK</text>
+<text x="1046" y="948" font-size="12" font-weight="400" fill="#0f172a">id_municipio</text>
+<text x="1322" y="948" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="1001" y="953" width="328" height="19" fill="#f8fafc"/>
+<text x="1046" y="967" font-size="12" font-weight="700" fill="#0f172a">nombre</text>
+<text x="1322" y="967" font-size="11" text-anchor="end" fill="#64748b">varchar(150)</text>
+<text x="1046" y="986" font-size="12" font-weight="400" fill="#0f172a">telefono</text>
+<text x="1322" y="986" font-size="11" text-anchor="end" fill="#64748b">varchar(20)</text>
+<rect x="1001" y="991" width="328" height="19" fill="#f8fafc"/>
+<text x="1046" y="1005" font-size="12" font-weight="700" fill="#0f172a">creado_en</text>
+<text x="1322" y="1005" font-size="11" text-anchor="end" fill="#64748b">timestamptz</text>
+<text x="1046" y="1024" font-size="12" font-weight="700" fill="#0f172a">actualizado_en</text>
+<text x="1322" y="1024" font-size="11" text-anchor="end" fill="#64748b">timestamptz</text>
+</g>
+<g><title>cat_tipo_entidad_emergencia</title><rect x="1000" y="1067" width="330" height="129" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<path d="M1000,1073 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#64748b"/>
+<text x="1010" y="1086" font-size="14" font-weight="700" fill="#ffffff">cat_tipo_entidad_emergencia</text>
+<text x="1008" y="1111" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="1046" y="1111" font-size="12" font-weight="700" fill="#0f172a">id_tipo_entidad_emergencia</text>
+<text x="1322" y="1111" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="1001" y="1116" width="328" height="19" fill="#f8fafc"/>
+<text x="1046" y="1130" font-size="12" font-weight="700" fill="#0f172a">codigo</text>
+<text x="1322" y="1130" font-size="11" text-anchor="end" fill="#64748b">varchar(40)</text>
+<text x="1046" y="1149" font-size="12" font-weight="700" fill="#0f172a">nombre</text>
+<text x="1322" y="1149" font-size="11" text-anchor="end" fill="#64748b">varchar(150)</text>
+<rect x="1001" y="1154" width="328" height="19" fill="#f8fafc"/>
+<text x="1046" y="1168" font-size="12" font-weight="400" fill="#0f172a">descripcion</text>
+<text x="1322" y="1168" font-size="11" text-anchor="end" fill="#64748b">varchar(300)</text>
+<text x="1046" y="1187" font-size="12" font-weight="700" fill="#0f172a">esta_activo</text>
+<text x="1322" y="1187" font-size="11" text-anchor="end" fill="#64748b">boolean</text>
+</g>
+<g><title>recorrido</title><rect x="1480" y="160" width="330" height="224" rx="6" fill="#ffffff" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1480,166 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#ea580c"/>
+<text x="1490" y="179" font-size="14" font-weight="700" fill="#ffffff">recorrido</text>
+<text x="1488" y="204" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="1526" y="204" font-size="12" font-weight="700" fill="#0f172a">id_recorrido</text>
+<text x="1802" y="204" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="1481" y="209" width="328" height="19" fill="#f8fafc"/>
+<text x="1526" y="223" font-size="12" font-weight="700" fill="#0f172a">nombre_comercial</text>
+<text x="1802" y="223" font-size="11" text-anchor="end" fill="#64748b">varchar(150)</text>
+<text x="1526" y="242" font-size="12" font-weight="400" fill="#0f172a">eslogan</text>
+<text x="1802" y="242" font-size="11" text-anchor="end" fill="#64748b">varchar(250)</text>
+<rect x="1481" y="247" width="328" height="19" fill="#f8fafc"/>
+<text x="1488" y="261" font-size="10" font-weight="700" fill="#2563eb">FK</text>
+<text x="1526" y="261" font-size="12" font-weight="700" fill="#0f172a">id_modalidad_recorrido</text>
+<text x="1802" y="261" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<text x="1488" y="280" font-size="10" font-weight="700" fill="#2563eb">FK</text>
+<text x="1526" y="280" font-size="12" font-weight="700" fill="#0f172a">id_estado_recorrido</text>
+<text x="1802" y="280" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="1481" y="285" width="328" height="19" fill="#f8fafc"/>
+<text x="1488" y="299" font-size="10" font-weight="700" fill="#2563eb">FK</text>
+<text x="1526" y="299" font-size="12" font-weight="700" fill="#0f172a">id_prestador_lider</text>
+<text x="1802" y="299" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<text x="1526" y="318" font-size="12" font-weight="400" fill="#0f172a">descripcion_experiencia</text>
+<text x="1802" y="318" font-size="11" text-anchor="end" fill="#64748b">text</text>
+<rect x="1481" y="323" width="328" height="19" fill="#f8fafc"/>
+<text x="1526" y="337" font-size="12" font-weight="400" fill="#0f172a">relato_central</text>
+<text x="1802" y="337" font-size="11" text-anchor="end" fill="#64748b">text</text>
+<text x="1526" y="356" font-size="12" font-weight="700" fill="#0f172a">creado_en</text>
+<text x="1802" y="356" font-size="11" text-anchor="end" fill="#64748b">timestamptz</text>
+<rect x="1481" y="361" width="328" height="19" fill="#f8fafc"/>
+<text x="1526" y="375" font-size="12" font-weight="700" fill="#0f172a">actualizado_en</text>
+<text x="1802" y="375" font-size="11" text-anchor="end" fill="#64748b">timestamptz</text>
+</g>
+<g><title>recorrido_ubicacion</title><rect x="1480" y="418" width="330" height="167" rx="6" fill="#ffffff" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1480,424 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#ea580c"/>
+<text x="1490" y="437" font-size="14" font-weight="700" fill="#ffffff">recorrido_ubicacion</text>
+<text x="1488" y="462" font-size="10" font-weight="700" fill="#b45309">PK FK</text>
+<text x="1526" y="462" font-size="12" font-weight="700" fill="#0f172a">id_recorrido</text>
+<text x="1802" y="462" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="1481" y="467" width="328" height="19" fill="#f8fafc"/>
+<text x="1526" y="481" font-size="12" font-weight="700" fill="#0f172a">ecosistema_sector</text>
+<text x="1802" y="481" font-size="11" text-anchor="end" fill="#64748b">varchar(100)</text>
+<text x="1526" y="500" font-size="12" font-weight="400" fill="#0f172a">punto_encuentro</text>
+<text x="1802" y="500" font-size="11" text-anchor="end" fill="#64748b">varchar(250)</text>
+<rect x="1481" y="505" width="328" height="19" fill="#f8fafc"/>
+<text x="1526" y="519" font-size="12" font-weight="400" fill="#0f172a">punto_inicio</text>
+<text x="1802" y="519" font-size="11" text-anchor="end" fill="#64748b">varchar(200)</text>
+<text x="1526" y="538" font-size="12" font-weight="400" fill="#0f172a">punto_finalizacion</text>
+<text x="1802" y="538" font-size="11" text-anchor="end" fill="#64748b">varchar(200)</text>
+<rect x="1481" y="543" width="328" height="19" fill="#f8fafc"/>
+<text x="1526" y="557" font-size="12" font-weight="400" fill="#0f172a">latitud_inicio</text>
+<text x="1802" y="557" font-size="11" text-anchor="end" fill="#64748b">numeric(9,6)</text>
+<text x="1526" y="576" font-size="12" font-weight="400" fill="#0f172a">longitud_inicio</text>
+<text x="1802" y="576" font-size="11" text-anchor="end" fill="#64748b">numeric(9,6)</text>
+</g>
+<g><title>recorrido_caracterizacion</title><rect x="1480" y="619" width="330" height="338" rx="6" fill="#ffffff" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1480,625 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#ea580c"/>
+<text x="1490" y="638" font-size="14" font-weight="700" fill="#ffffff">recorrido_caracterizacion</text>
+<text x="1488" y="663" font-size="10" font-weight="700" fill="#b45309">PK FK</text>
+<text x="1526" y="663" font-size="12" font-weight="700" fill="#0f172a">id_recorrido</text>
+<text x="1802" y="663" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="1481" y="668" width="328" height="19" fill="#f8fafc"/>
+<text x="1526" y="682" font-size="12" font-weight="400" fill="#0f172a">duracion_minutos</text>
+<text x="1802" y="682" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<text x="1526" y="701" font-size="12" font-weight="400" fill="#0f172a">distancia_km</text>
+<text x="1802" y="701" font-size="11" text-anchor="end" fill="#64748b">numeric(6,2)</text>
+<rect x="1481" y="706" width="328" height="19" fill="#f8fafc"/>
+<text x="1526" y="720" font-size="12" font-weight="400" fill="#0f172a">altitud_minima_msnm</text>
+<text x="1802" y="720" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<text x="1526" y="739" font-size="12" font-weight="400" fill="#0f172a">altitud_maxima_msnm</text>
+<text x="1802" y="739" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="1481" y="744" width="328" height="19" fill="#f8fafc"/>
+<text x="1526" y="758" font-size="12" font-weight="400" fill="#0f172a">desnivel_m</text>
+<text x="1802" y="758" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<text x="1488" y="777" font-size="10" font-weight="700" fill="#2563eb">FK</text>
+<text x="1526" y="777" font-size="12" font-weight="400" fill="#0f172a">id_nivel_dificultad</text>
+<text x="1802" y="777" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="1481" y="782" width="328" height="19" fill="#f8fafc"/>
+<text x="1526" y="796" font-size="12" font-weight="400" fill="#0f172a">cantidad_minima_visitantes</text>
+<text x="1802" y="796" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<text x="1526" y="815" font-size="12" font-weight="400" fill="#0f172a">cantidad_maxima_visitantes</text>
+<text x="1802" y="815" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="1481" y="820" width="328" height="19" fill="#f8fafc"/>
+<text x="1526" y="834" font-size="12" font-weight="400" fill="#0f172a">visitantes_por_guia</text>
+<text x="1802" y="834" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<text x="1526" y="853" font-size="12" font-weight="400" fill="#0f172a">hora_inicio_recomendada</text>
+<text x="1802" y="853" font-size="11" text-anchor="end" fill="#64748b">time</text>
+<rect x="1481" y="858" width="328" height="19" fill="#f8fafc"/>
+<text x="1526" y="872" font-size="12" font-weight="400" fill="#0f172a">hora_fin_recomendada</text>
+<text x="1802" y="872" font-size="11" text-anchor="end" fill="#64748b">time</text>
+<text x="1526" y="891" font-size="12" font-weight="400" fill="#0f172a">edad_minima_anios</text>
+<text x="1802" y="891" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="1481" y="896" width="328" height="19" fill="#f8fafc"/>
+<text x="1526" y="910" font-size="12" font-weight="400" fill="#0f172a">restricciones_medicas</text>
+<text x="1802" y="910" font-size="11" text-anchor="end" fill="#64748b">text</text>
+<text x="1526" y="929" font-size="12" font-weight="400" fill="#0f172a">accesibilidad_universal</text>
+<text x="1802" y="929" font-size="11" text-anchor="end" fill="#64748b">text</text>
+<rect x="1481" y="934" width="328" height="19" fill="#f8fafc"/>
+<text x="1526" y="948" font-size="12" font-weight="400" fill="#0f172a">indumentaria_obligatoria</text>
+<text x="1802" y="948" font-size="11" text-anchor="end" fill="#64748b">text</text>
+</g>
+<g><title>recorrido_condicion_comercial</title><rect x="1480" y="991" width="330" height="186" rx="6" fill="#ffffff" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1480,997 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#ea580c"/>
+<text x="1490" y="1010" font-size="14" font-weight="700" fill="#ffffff">recorrido_condicion_comercial</text>
+<text x="1488" y="1035" font-size="10" font-weight="700" fill="#b45309">PK FK</text>
+<text x="1526" y="1035" font-size="12" font-weight="700" fill="#0f172a">id_recorrido</text>
+<text x="1802" y="1035" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="1481" y="1040" width="328" height="19" fill="#f8fafc"/>
+<text x="1526" y="1054" font-size="12" font-weight="400" fill="#0f172a">servicios_no_incluidos</text>
+<text x="1802" y="1054" font-size="11" text-anchor="end" fill="#64748b">text</text>
+<text x="1526" y="1073" font-size="12" font-weight="400" fill="#0f172a">recomendaciones_visitante</text>
+<text x="1802" y="1073" font-size="11" text-anchor="end" fill="#64748b">text</text>
+<rect x="1481" y="1078" width="328" height="19" fill="#f8fafc"/>
+<text x="1526" y="1092" font-size="12" font-weight="400" fill="#0f172a">porcentaje_anticipo</text>
+<text x="1802" y="1092" font-size="11" text-anchor="end" fill="#64748b">numeric(5,2)</text>
+<text x="1526" y="1111" font-size="12" font-weight="400" fill="#0f172a">dias_anticipacion_reserva</text>
+<text x="1802" y="1111" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="1481" y="1116" width="328" height="19" fill="#f8fafc"/>
+<text x="1526" y="1130" font-size="12" font-weight="700" fill="#0f172a">permite_reprogramacion_clima</text>
+<text x="1802" y="1130" font-size="11" text-anchor="end" fill="#64748b">boolean</text>
+<text x="1526" y="1149" font-size="12" font-weight="400" fill="#0f172a">porcentaje_comision_aliados</text>
+<text x="1802" y="1149" font-size="11" text-anchor="end" fill="#64748b">numeric(5,2)</text>
+<rect x="1481" y="1154" width="328" height="19" fill="#f8fafc"/>
+<text x="1526" y="1168" font-size="12" font-weight="400" fill="#0f172a">politica_reserva_cancelacion</text>
+<text x="1802" y="1168" font-size="11" text-anchor="end" fill="#64748b">text</text>
+</g>
+<g><title>recorrido_prestador_aliado</title><rect x="1960" y="160" width="330" height="91" rx="6" fill="#ffffff" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1960,166 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#ea580c"/>
+<text x="1970" y="179" font-size="14" font-weight="700" fill="#ffffff">recorrido_prestador_aliado</text>
+<text x="1968" y="204" font-size="10" font-weight="700" fill="#b45309">PK FK</text>
+<text x="2006" y="204" font-size="12" font-weight="700" fill="#0f172a">id_recorrido</text>
+<text x="2282" y="204" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="1961" y="209" width="328" height="19" fill="#f8fafc"/>
+<text x="1968" y="223" font-size="10" font-weight="700" fill="#b45309">PK FK</text>
+<text x="2006" y="223" font-size="12" font-weight="700" fill="#0f172a">id_prestador_turistico</text>
+<text x="2282" y="223" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<text x="2006" y="242" font-size="12" font-weight="400" fill="#0f172a">rol_servicio</text>
+<text x="2282" y="242" font-size="11" text-anchor="end" fill="#64748b">varchar(200)</text>
+</g>
+<g><title>articulacion_potencial</title><rect x="1960" y="285" width="330" height="110" rx="6" fill="#ffffff" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1960,291 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#ea580c"/>
+<text x="1970" y="304" font-size="14" font-weight="700" fill="#ffffff">articulacion_potencial</text>
+<text x="1968" y="329" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="2006" y="329" font-size="12" font-weight="700" fill="#0f172a">id_articulacion_potencial</text>
+<text x="2282" y="329" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="1961" y="334" width="328" height="19" fill="#f8fafc"/>
+<text x="1968" y="348" font-size="10" font-weight="700" fill="#2563eb">FK</text>
+<text x="2006" y="348" font-size="12" font-weight="700" fill="#0f172a">id_recorrido</text>
+<text x="2282" y="348" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<text x="1968" y="367" font-size="10" font-weight="700" fill="#2563eb">FK</text>
+<text x="2006" y="367" font-size="12" font-weight="400" fill="#0f172a">id_prestador_turistico</text>
+<text x="2282" y="367" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="1961" y="372" width="328" height="19" fill="#f8fafc"/>
+<text x="2006" y="386" font-size="12" font-weight="400" fill="#0f172a">descripcion</text>
+<text x="2282" y="386" font-size="11" text-anchor="end" fill="#64748b">varchar(300)</text>
+</g>
+<g><title>momento_destacado</title><rect x="1960" y="429" width="330" height="110" rx="6" fill="#ffffff" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1960,435 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#ea580c"/>
+<text x="1970" y="448" font-size="14" font-weight="700" fill="#ffffff">momento_destacado</text>
+<text x="1968" y="473" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="2006" y="473" font-size="12" font-weight="700" fill="#0f172a">id_momento_destacado</text>
+<text x="2282" y="473" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="1961" y="478" width="328" height="19" fill="#f8fafc"/>
+<text x="1968" y="492" font-size="10" font-weight="700" fill="#2563eb">FK</text>
+<text x="2006" y="492" font-size="12" font-weight="700" fill="#0f172a">id_recorrido</text>
+<text x="2282" y="492" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<text x="2006" y="511" font-size="12" font-weight="700" fill="#0f172a">numero_orden</text>
+<text x="2282" y="511" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="1961" y="516" width="328" height="19" fill="#f8fafc"/>
+<text x="2006" y="530" font-size="12" font-weight="700" fill="#0f172a">descripcion</text>
+<text x="2282" y="530" font-size="11" text-anchor="end" fill="#64748b">varchar(300)</text>
+</g>
+<g><title>estacion</title><rect x="1960" y="573" width="330" height="281" rx="6" fill="#ffffff" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1960,579 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#ea580c"/>
+<text x="1970" y="592" font-size="14" font-weight="700" fill="#ffffff">estacion</text>
+<text x="1968" y="617" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="2006" y="617" font-size="12" font-weight="700" fill="#0f172a">id_estacion</text>
+<text x="2282" y="617" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="1961" y="622" width="328" height="19" fill="#f8fafc"/>
+<text x="1968" y="636" font-size="10" font-weight="700" fill="#2563eb">FK</text>
+<text x="2006" y="636" font-size="12" font-weight="700" fill="#0f172a">id_recorrido</text>
+<text x="2282" y="636" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<text x="1968" y="655" font-size="10" font-weight="700" fill="#2563eb">FK</text>
+<text x="2006" y="655" font-size="12" font-weight="700" fill="#0f172a">id_tipo_estacion</text>
+<text x="2282" y="655" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="1961" y="660" width="328" height="19" fill="#f8fafc"/>
+<text x="2006" y="674" font-size="12" font-weight="700" fill="#0f172a">numero_orden</text>
+<text x="2282" y="674" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<text x="2006" y="693" font-size="12" font-weight="700" fill="#0f172a">nombre</text>
+<text x="2282" y="693" font-size="11" text-anchor="end" fill="#64748b">varchar(150)</text>
+<rect x="1961" y="698" width="328" height="19" fill="#f8fafc"/>
+<text x="2006" y="712" font-size="12" font-weight="400" fill="#0f172a">minuto_inicio</text>
+<text x="2282" y="712" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<text x="2006" y="731" font-size="12" font-weight="400" fill="#0f172a">minuto_fin</text>
+<text x="2282" y="731" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="1961" y="736" width="328" height="19" fill="#f8fafc"/>
+<text x="2006" y="750" font-size="12" font-weight="400" fill="#0f172a">sector_lugar</text>
+<text x="2282" y="750" font-size="11" text-anchor="end" fill="#64748b">varchar(150)</text>
+<text x="2006" y="769" font-size="12" font-weight="400" fill="#0f172a">recurso_focal</text>
+<text x="2282" y="769" font-size="11" text-anchor="end" fill="#64748b">varchar(300)</text>
+<rect x="1961" y="774" width="328" height="19" fill="#f8fafc"/>
+<text x="2006" y="788" font-size="12" font-weight="400" fill="#0f172a">tema_guion</text>
+<text x="2282" y="788" font-size="11" text-anchor="end" fill="#64748b">text</text>
+<text x="2006" y="807" font-size="12" font-weight="400" fill="#0f172a">tecnica_interpretativa</text>
+<text x="2282" y="807" font-size="11" text-anchor="end" fill="#64748b">text</text>
+<rect x="1961" y="812" width="328" height="19" fill="#f8fafc"/>
+<text x="2006" y="826" font-size="12" font-weight="400" fill="#0f172a">apoyo_didactico</text>
+<text x="2282" y="826" font-size="11" text-anchor="end" fill="#64748b">varchar(250)</text>
+<text x="1968" y="845" font-size="10" font-weight="700" fill="#2563eb">FK</text>
+<text x="2006" y="845" font-size="12" font-weight="400" fill="#0f172a">id_prestador_responsable</text>
+<text x="2282" y="845" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+</g>
+<g><title>tarifa</title><rect x="1960" y="888" width="330" height="186" rx="6" fill="#ffffff" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1960,894 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#ea580c"/>
+<text x="1970" y="907" font-size="14" font-weight="700" fill="#ffffff">tarifa</text>
+<text x="1968" y="932" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="2006" y="932" font-size="12" font-weight="700" fill="#0f172a">id_tarifa</text>
+<text x="2282" y="932" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="1961" y="937" width="328" height="19" fill="#f8fafc"/>
+<text x="1968" y="951" font-size="10" font-weight="700" fill="#2563eb">FK</text>
+<text x="2006" y="951" font-size="12" font-weight="700" fill="#0f172a">id_recorrido</text>
+<text x="2282" y="951" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<text x="1968" y="970" font-size="10" font-weight="700" fill="#2563eb">FK</text>
+<text x="2006" y="970" font-size="12" font-weight="700" fill="#0f172a">id_tipo_tarifa</text>
+<text x="2282" y="970" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="1961" y="975" width="328" height="19" fill="#f8fafc"/>
+<text x="2006" y="989" font-size="12" font-weight="400" fill="#0f172a">visitantes_desde</text>
+<text x="2282" y="989" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<text x="2006" y="1008" font-size="12" font-weight="400" fill="#0f172a">visitantes_hasta</text>
+<text x="2282" y="1008" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="1961" y="1013" width="328" height="19" fill="#f8fafc"/>
+<text x="2006" y="1027" font-size="12" font-weight="700" fill="#0f172a">valor_cop</text>
+<text x="2282" y="1027" font-size="11" text-anchor="end" fill="#64748b">numeric(12,2)</text>
+<text x="2006" y="1046" font-size="12" font-weight="700" fill="#0f172a">fecha_vigencia_desde</text>
+<text x="2282" y="1046" font-size="11" text-anchor="end" fill="#64748b">date</text>
+<rect x="1961" y="1051" width="328" height="19" fill="#f8fafc"/>
+<text x="2006" y="1065" font-size="12" font-weight="400" fill="#0f172a">fecha_vigencia_hasta</text>
+<text x="2282" y="1065" font-size="11" text-anchor="end" fill="#64748b">date</text>
+</g>
+<g><title>cat_modalidad_recorrido</title><rect x="1960" y="1108" width="330" height="129" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<path d="M1960,1114 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#64748b"/>
+<text x="1970" y="1127" font-size="14" font-weight="700" fill="#ffffff">cat_modalidad_recorrido</text>
+<text x="1968" y="1152" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="2006" y="1152" font-size="12" font-weight="700" fill="#0f172a">id_modalidad_recorrido</text>
+<text x="2282" y="1152" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="1961" y="1157" width="328" height="19" fill="#f8fafc"/>
+<text x="2006" y="1171" font-size="12" font-weight="700" fill="#0f172a">codigo</text>
+<text x="2282" y="1171" font-size="11" text-anchor="end" fill="#64748b">varchar(40)</text>
+<text x="2006" y="1190" font-size="12" font-weight="700" fill="#0f172a">nombre</text>
+<text x="2282" y="1190" font-size="11" text-anchor="end" fill="#64748b">varchar(150)</text>
+<rect x="1961" y="1195" width="328" height="19" fill="#f8fafc"/>
+<text x="2006" y="1209" font-size="12" font-weight="400" fill="#0f172a">descripcion</text>
+<text x="2282" y="1209" font-size="11" text-anchor="end" fill="#64748b">varchar(300)</text>
+<text x="2006" y="1228" font-size="12" font-weight="700" fill="#0f172a">esta_activo</text>
+<text x="2282" y="1228" font-size="11" text-anchor="end" fill="#64748b">boolean</text>
+</g>
+<g><title>cat_estado_recorrido</title><rect x="1960" y="1271" width="330" height="129" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<path d="M1960,1277 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#64748b"/>
+<text x="1970" y="1290" font-size="14" font-weight="700" fill="#ffffff">cat_estado_recorrido</text>
+<text x="1968" y="1315" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="2006" y="1315" font-size="12" font-weight="700" fill="#0f172a">id_estado_recorrido</text>
+<text x="2282" y="1315" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="1961" y="1320" width="328" height="19" fill="#f8fafc"/>
+<text x="2006" y="1334" font-size="12" font-weight="700" fill="#0f172a">codigo</text>
+<text x="2282" y="1334" font-size="11" text-anchor="end" fill="#64748b">varchar(40)</text>
+<text x="2006" y="1353" font-size="12" font-weight="700" fill="#0f172a">nombre</text>
+<text x="2282" y="1353" font-size="11" text-anchor="end" fill="#64748b">varchar(150)</text>
+<rect x="1961" y="1358" width="328" height="19" fill="#f8fafc"/>
+<text x="2006" y="1372" font-size="12" font-weight="400" fill="#0f172a">descripcion</text>
+<text x="2282" y="1372" font-size="11" text-anchor="end" fill="#64748b">varchar(300)</text>
+<text x="2006" y="1391" font-size="12" font-weight="700" fill="#0f172a">esta_activo</text>
+<text x="2282" y="1391" font-size="11" text-anchor="end" fill="#64748b">boolean</text>
+</g>
+<g><title>recorrido_eje_tematico</title><rect x="2440" y="160" width="330" height="91" rx="6" fill="#ffffff" stroke="#ca8a04" stroke-width="1.6"/>
+<path d="M2440,166 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#ca8a04"/>
+<text x="2450" y="179" font-size="14" font-weight="700" fill="#ffffff">recorrido_eje_tematico</text>
+<text x="2448" y="204" font-size="10" font-weight="700" fill="#b45309">PK FK</text>
+<text x="2486" y="204" font-size="12" font-weight="700" fill="#0f172a">id_recorrido</text>
+<text x="2762" y="204" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="2441" y="209" width="328" height="19" fill="#f8fafc"/>
+<text x="2448" y="223" font-size="10" font-weight="700" fill="#b45309">PK FK</text>
+<text x="2486" y="223" font-size="12" font-weight="700" fill="#0f172a">id_eje_tematico</text>
+<text x="2762" y="223" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<text x="2486" y="242" font-size="12" font-weight="400" fill="#0f172a">detalle</text>
+<text x="2762" y="242" font-size="11" text-anchor="end" fill="#64748b">varchar(150)</text>
+</g>
+<g><title>recorrido_tipo_acceso_vial</title><rect x="2440" y="285" width="330" height="72" rx="6" fill="#ffffff" stroke="#ca8a04" stroke-width="1.6"/>
+<path d="M2440,291 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#ca8a04"/>
+<text x="2450" y="304" font-size="14" font-weight="700" fill="#ffffff">recorrido_tipo_acceso_vial</text>
+<text x="2448" y="329" font-size="10" font-weight="700" fill="#b45309">PK FK</text>
+<text x="2486" y="329" font-size="12" font-weight="700" fill="#0f172a">id_recorrido</text>
+<text x="2762" y="329" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="2441" y="334" width="328" height="19" fill="#f8fafc"/>
+<text x="2448" y="348" font-size="10" font-weight="700" fill="#b45309">PK FK</text>
+<text x="2486" y="348" font-size="12" font-weight="700" fill="#0f172a">id_tipo_acceso_vial</text>
+<text x="2762" y="348" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+</g>
+<g><title>recorrido_temporada</title><rect x="2440" y="391" width="330" height="72" rx="6" fill="#ffffff" stroke="#ca8a04" stroke-width="1.6"/>
+<path d="M2440,397 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#ca8a04"/>
+<text x="2450" y="410" font-size="14" font-weight="700" fill="#ffffff">recorrido_temporada</text>
+<text x="2448" y="435" font-size="10" font-weight="700" fill="#b45309">PK FK</text>
+<text x="2486" y="435" font-size="12" font-weight="700" fill="#0f172a">id_recorrido</text>
+<text x="2762" y="435" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="2441" y="440" width="328" height="19" fill="#f8fafc"/>
+<text x="2448" y="454" font-size="10" font-weight="700" fill="#b45309">PK FK</text>
+<text x="2486" y="454" font-size="12" font-weight="700" fill="#0f172a">id_temporada</text>
+<text x="2762" y="454" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+</g>
+<g><title>recorrido_publico_objetivo</title><rect x="2440" y="497" width="330" height="72" rx="6" fill="#ffffff" stroke="#ca8a04" stroke-width="1.6"/>
+<path d="M2440,503 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#ca8a04"/>
+<text x="2450" y="516" font-size="14" font-weight="700" fill="#ffffff">recorrido_publico_objetivo</text>
+<text x="2448" y="541" font-size="10" font-weight="700" fill="#b45309">PK FK</text>
+<text x="2486" y="541" font-size="12" font-weight="700" fill="#0f172a">id_recorrido</text>
+<text x="2762" y="541" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="2441" y="546" width="328" height="19" fill="#f8fafc"/>
+<text x="2448" y="560" font-size="10" font-weight="700" fill="#b45309">PK FK</text>
+<text x="2486" y="560" font-size="12" font-weight="700" fill="#0f172a">id_publico_objetivo</text>
+<text x="2762" y="560" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+</g>
+<g><title>recorrido_servicio_incluido</title><rect x="2440" y="603" width="330" height="91" rx="6" fill="#ffffff" stroke="#ca8a04" stroke-width="1.6"/>
+<path d="M2440,609 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#ca8a04"/>
+<text x="2450" y="622" font-size="14" font-weight="700" fill="#ffffff">recorrido_servicio_incluido</text>
+<text x="2448" y="647" font-size="10" font-weight="700" fill="#b45309">PK FK</text>
+<text x="2486" y="647" font-size="12" font-weight="700" fill="#0f172a">id_recorrido</text>
+<text x="2762" y="647" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="2441" y="652" width="328" height="19" fill="#f8fafc"/>
+<text x="2448" y="666" font-size="10" font-weight="700" fill="#b45309">PK FK</text>
+<text x="2486" y="666" font-size="12" font-weight="700" fill="#0f172a">id_servicio_incluido</text>
+<text x="2762" y="666" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<text x="2486" y="685" font-size="12" font-weight="400" fill="#0f172a">detalle</text>
+<text x="2762" y="685" font-size="11" text-anchor="end" fill="#64748b">varchar(250)</text>
+</g>
+<g><title>recorrido_perfil_talento</title><rect x="2440" y="728" width="330" height="91" rx="6" fill="#ffffff" stroke="#ca8a04" stroke-width="1.6"/>
+<path d="M2440,734 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#ca8a04"/>
+<text x="2450" y="747" font-size="14" font-weight="700" fill="#ffffff">recorrido_perfil_talento</text>
+<text x="2448" y="772" font-size="10" font-weight="700" fill="#b45309">PK FK</text>
+<text x="2486" y="772" font-size="12" font-weight="700" fill="#0f172a">id_recorrido</text>
+<text x="2762" y="772" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="2441" y="777" width="328" height="19" fill="#f8fafc"/>
+<text x="2448" y="791" font-size="10" font-weight="700" fill="#b45309">PK FK</text>
+<text x="2486" y="791" font-size="12" font-weight="700" fill="#0f172a">id_perfil_talento_humano</text>
+<text x="2762" y="791" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<text x="2486" y="810" font-size="12" font-weight="700" fill="#0f172a">cantidad_personas</text>
+<text x="2762" y="810" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+</g>
+<g><title>recorrido_equipamiento</title><rect x="2440" y="853" width="330" height="91" rx="6" fill="#ffffff" stroke="#ca8a04" stroke-width="1.6"/>
+<path d="M2440,859 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#ca8a04"/>
+<text x="2450" y="872" font-size="14" font-weight="700" fill="#ffffff">recorrido_equipamiento</text>
+<text x="2448" y="897" font-size="10" font-weight="700" fill="#b45309">PK FK</text>
+<text x="2486" y="897" font-size="12" font-weight="700" fill="#0f172a">id_recorrido</text>
+<text x="2762" y="897" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="2441" y="902" width="328" height="19" fill="#f8fafc"/>
+<text x="2448" y="916" font-size="10" font-weight="700" fill="#b45309">PK FK</text>
+<text x="2486" y="916" font-size="12" font-weight="700" fill="#0f172a">id_equipamiento</text>
+<text x="2762" y="916" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<text x="2486" y="935" font-size="12" font-weight="400" fill="#0f172a">detalle</text>
+<text x="2762" y="935" font-size="11" text-anchor="end" fill="#64748b">varchar(200)</text>
+</g>
+<g><title>cat_nivel_dificultad</title><rect x="2440" y="978" width="330" height="129" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<path d="M2440,984 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#64748b"/>
+<text x="2450" y="997" font-size="14" font-weight="700" fill="#ffffff">cat_nivel_dificultad</text>
+<text x="2448" y="1022" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="2486" y="1022" font-size="12" font-weight="700" fill="#0f172a">id_nivel_dificultad</text>
+<text x="2762" y="1022" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="2441" y="1027" width="328" height="19" fill="#f8fafc"/>
+<text x="2486" y="1041" font-size="12" font-weight="700" fill="#0f172a">codigo</text>
+<text x="2762" y="1041" font-size="11" text-anchor="end" fill="#64748b">varchar(40)</text>
+<text x="2486" y="1060" font-size="12" font-weight="700" fill="#0f172a">nombre</text>
+<text x="2762" y="1060" font-size="11" text-anchor="end" fill="#64748b">varchar(150)</text>
+<rect x="2441" y="1065" width="328" height="19" fill="#f8fafc"/>
+<text x="2486" y="1079" font-size="12" font-weight="400" fill="#0f172a">descripcion</text>
+<text x="2762" y="1079" font-size="11" text-anchor="end" fill="#64748b">varchar(300)</text>
+<text x="2486" y="1098" font-size="12" font-weight="700" fill="#0f172a">esta_activo</text>
+<text x="2762" y="1098" font-size="11" text-anchor="end" fill="#64748b">boolean</text>
+</g>
+<g><title>cat_tipo_estacion</title><rect x="2440" y="1141" width="330" height="129" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<path d="M2440,1147 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#64748b"/>
+<text x="2450" y="1160" font-size="14" font-weight="700" fill="#ffffff">cat_tipo_estacion</text>
+<text x="2448" y="1185" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="2486" y="1185" font-size="12" font-weight="700" fill="#0f172a">id_tipo_estacion</text>
+<text x="2762" y="1185" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="2441" y="1190" width="328" height="19" fill="#f8fafc"/>
+<text x="2486" y="1204" font-size="12" font-weight="700" fill="#0f172a">codigo</text>
+<text x="2762" y="1204" font-size="11" text-anchor="end" fill="#64748b">varchar(40)</text>
+<text x="2486" y="1223" font-size="12" font-weight="700" fill="#0f172a">nombre</text>
+<text x="2762" y="1223" font-size="11" text-anchor="end" fill="#64748b">varchar(150)</text>
+<rect x="2441" y="1228" width="328" height="19" fill="#f8fafc"/>
+<text x="2486" y="1242" font-size="12" font-weight="400" fill="#0f172a">descripcion</text>
+<text x="2762" y="1242" font-size="11" text-anchor="end" fill="#64748b">varchar(300)</text>
+<text x="2486" y="1261" font-size="12" font-weight="700" fill="#0f172a">esta_activo</text>
+<text x="2762" y="1261" font-size="11" text-anchor="end" fill="#64748b">boolean</text>
+</g>
+<g><title>cat_tipo_tarifa</title><rect x="2440" y="1304" width="330" height="129" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<path d="M2440,1310 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#64748b"/>
+<text x="2450" y="1323" font-size="14" font-weight="700" fill="#ffffff">cat_tipo_tarifa</text>
+<text x="2448" y="1348" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="2486" y="1348" font-size="12" font-weight="700" fill="#0f172a">id_tipo_tarifa</text>
+<text x="2762" y="1348" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="2441" y="1353" width="328" height="19" fill="#f8fafc"/>
+<text x="2486" y="1367" font-size="12" font-weight="700" fill="#0f172a">codigo</text>
+<text x="2762" y="1367" font-size="11" text-anchor="end" fill="#64748b">varchar(40)</text>
+<text x="2486" y="1386" font-size="12" font-weight="700" fill="#0f172a">nombre</text>
+<text x="2762" y="1386" font-size="11" text-anchor="end" fill="#64748b">varchar(150)</text>
+<rect x="2441" y="1391" width="328" height="19" fill="#f8fafc"/>
+<text x="2486" y="1405" font-size="12" font-weight="400" fill="#0f172a">descripcion</text>
+<text x="2762" y="1405" font-size="11" text-anchor="end" fill="#64748b">varchar(300)</text>
+<text x="2486" y="1424" font-size="12" font-weight="700" fill="#0f172a">esta_activo</text>
+<text x="2762" y="1424" font-size="11" text-anchor="end" fill="#64748b">boolean</text>
+</g>
+<g><title>cat_eje_tematico</title><rect x="2920" y="160" width="330" height="129" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<path d="M2920,166 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#64748b"/>
+<text x="2930" y="179" font-size="14" font-weight="700" fill="#ffffff">cat_eje_tematico</text>
+<text x="2928" y="204" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="2966" y="204" font-size="12" font-weight="700" fill="#0f172a">id_eje_tematico</text>
+<text x="3242" y="204" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="2921" y="209" width="328" height="19" fill="#f8fafc"/>
+<text x="2966" y="223" font-size="12" font-weight="700" fill="#0f172a">codigo</text>
+<text x="3242" y="223" font-size="11" text-anchor="end" fill="#64748b">varchar(40)</text>
+<text x="2966" y="242" font-size="12" font-weight="700" fill="#0f172a">nombre</text>
+<text x="3242" y="242" font-size="11" text-anchor="end" fill="#64748b">varchar(150)</text>
+<rect x="2921" y="247" width="328" height="19" fill="#f8fafc"/>
+<text x="2966" y="261" font-size="12" font-weight="400" fill="#0f172a">descripcion</text>
+<text x="3242" y="261" font-size="11" text-anchor="end" fill="#64748b">varchar(300)</text>
+<text x="2966" y="280" font-size="12" font-weight="700" fill="#0f172a">esta_activo</text>
+<text x="3242" y="280" font-size="11" text-anchor="end" fill="#64748b">boolean</text>
+</g>
+<g><title>cat_tipo_acceso_vial</title><rect x="2920" y="323" width="330" height="129" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<path d="M2920,329 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#64748b"/>
+<text x="2930" y="342" font-size="14" font-weight="700" fill="#ffffff">cat_tipo_acceso_vial</text>
+<text x="2928" y="367" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="2966" y="367" font-size="12" font-weight="700" fill="#0f172a">id_tipo_acceso_vial</text>
+<text x="3242" y="367" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="2921" y="372" width="328" height="19" fill="#f8fafc"/>
+<text x="2966" y="386" font-size="12" font-weight="700" fill="#0f172a">codigo</text>
+<text x="3242" y="386" font-size="11" text-anchor="end" fill="#64748b">varchar(40)</text>
+<text x="2966" y="405" font-size="12" font-weight="700" fill="#0f172a">nombre</text>
+<text x="3242" y="405" font-size="11" text-anchor="end" fill="#64748b">varchar(150)</text>
+<rect x="2921" y="410" width="328" height="19" fill="#f8fafc"/>
+<text x="2966" y="424" font-size="12" font-weight="400" fill="#0f172a">descripcion</text>
+<text x="3242" y="424" font-size="11" text-anchor="end" fill="#64748b">varchar(300)</text>
+<text x="2966" y="443" font-size="12" font-weight="700" fill="#0f172a">esta_activo</text>
+<text x="3242" y="443" font-size="11" text-anchor="end" fill="#64748b">boolean</text>
+</g>
+<g><title>cat_temporada</title><rect x="2920" y="486" width="330" height="129" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<path d="M2920,492 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#64748b"/>
+<text x="2930" y="505" font-size="14" font-weight="700" fill="#ffffff">cat_temporada</text>
+<text x="2928" y="530" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="2966" y="530" font-size="12" font-weight="700" fill="#0f172a">id_temporada</text>
+<text x="3242" y="530" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="2921" y="535" width="328" height="19" fill="#f8fafc"/>
+<text x="2966" y="549" font-size="12" font-weight="700" fill="#0f172a">codigo</text>
+<text x="3242" y="549" font-size="11" text-anchor="end" fill="#64748b">varchar(40)</text>
+<text x="2966" y="568" font-size="12" font-weight="700" fill="#0f172a">nombre</text>
+<text x="3242" y="568" font-size="11" text-anchor="end" fill="#64748b">varchar(150)</text>
+<rect x="2921" y="573" width="328" height="19" fill="#f8fafc"/>
+<text x="2966" y="587" font-size="12" font-weight="400" fill="#0f172a">descripcion</text>
+<text x="3242" y="587" font-size="11" text-anchor="end" fill="#64748b">varchar(300)</text>
+<text x="2966" y="606" font-size="12" font-weight="700" fill="#0f172a">esta_activo</text>
+<text x="3242" y="606" font-size="11" text-anchor="end" fill="#64748b">boolean</text>
+</g>
+<g><title>cat_publico_objetivo</title><rect x="2920" y="649" width="330" height="129" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<path d="M2920,655 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#64748b"/>
+<text x="2930" y="668" font-size="14" font-weight="700" fill="#ffffff">cat_publico_objetivo</text>
+<text x="2928" y="693" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="2966" y="693" font-size="12" font-weight="700" fill="#0f172a">id_publico_objetivo</text>
+<text x="3242" y="693" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="2921" y="698" width="328" height="19" fill="#f8fafc"/>
+<text x="2966" y="712" font-size="12" font-weight="700" fill="#0f172a">codigo</text>
+<text x="3242" y="712" font-size="11" text-anchor="end" fill="#64748b">varchar(40)</text>
+<text x="2966" y="731" font-size="12" font-weight="700" fill="#0f172a">nombre</text>
+<text x="3242" y="731" font-size="11" text-anchor="end" fill="#64748b">varchar(150)</text>
+<rect x="2921" y="736" width="328" height="19" fill="#f8fafc"/>
+<text x="2966" y="750" font-size="12" font-weight="400" fill="#0f172a">descripcion</text>
+<text x="3242" y="750" font-size="11" text-anchor="end" fill="#64748b">varchar(300)</text>
+<text x="2966" y="769" font-size="12" font-weight="700" fill="#0f172a">esta_activo</text>
+<text x="3242" y="769" font-size="11" text-anchor="end" fill="#64748b">boolean</text>
+</g>
+<g><title>cat_servicio_incluido</title><rect x="2920" y="812" width="330" height="129" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<path d="M2920,818 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#64748b"/>
+<text x="2930" y="831" font-size="14" font-weight="700" fill="#ffffff">cat_servicio_incluido</text>
+<text x="2928" y="856" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="2966" y="856" font-size="12" font-weight="700" fill="#0f172a">id_servicio_incluido</text>
+<text x="3242" y="856" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="2921" y="861" width="328" height="19" fill="#f8fafc"/>
+<text x="2966" y="875" font-size="12" font-weight="700" fill="#0f172a">codigo</text>
+<text x="3242" y="875" font-size="11" text-anchor="end" fill="#64748b">varchar(40)</text>
+<text x="2966" y="894" font-size="12" font-weight="700" fill="#0f172a">nombre</text>
+<text x="3242" y="894" font-size="11" text-anchor="end" fill="#64748b">varchar(150)</text>
+<rect x="2921" y="899" width="328" height="19" fill="#f8fafc"/>
+<text x="2966" y="913" font-size="12" font-weight="400" fill="#0f172a">descripcion</text>
+<text x="3242" y="913" font-size="11" text-anchor="end" fill="#64748b">varchar(300)</text>
+<text x="2966" y="932" font-size="12" font-weight="700" fill="#0f172a">esta_activo</text>
+<text x="3242" y="932" font-size="11" text-anchor="end" fill="#64748b">boolean</text>
+</g>
+<g><title>cat_perfil_talento_humano</title><rect x="2920" y="975" width="330" height="129" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<path d="M2920,981 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#64748b"/>
+<text x="2930" y="994" font-size="14" font-weight="700" fill="#ffffff">cat_perfil_talento_humano</text>
+<text x="2928" y="1019" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="2966" y="1019" font-size="12" font-weight="700" fill="#0f172a">id_perfil_talento_humano</text>
+<text x="3242" y="1019" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="2921" y="1024" width="328" height="19" fill="#f8fafc"/>
+<text x="2966" y="1038" font-size="12" font-weight="700" fill="#0f172a">codigo</text>
+<text x="3242" y="1038" font-size="11" text-anchor="end" fill="#64748b">varchar(40)</text>
+<text x="2966" y="1057" font-size="12" font-weight="700" fill="#0f172a">nombre</text>
+<text x="3242" y="1057" font-size="11" text-anchor="end" fill="#64748b">varchar(150)</text>
+<rect x="2921" y="1062" width="328" height="19" fill="#f8fafc"/>
+<text x="2966" y="1076" font-size="12" font-weight="400" fill="#0f172a">descripcion</text>
+<text x="3242" y="1076" font-size="11" text-anchor="end" fill="#64748b">varchar(300)</text>
+<text x="2966" y="1095" font-size="12" font-weight="700" fill="#0f172a">esta_activo</text>
+<text x="3242" y="1095" font-size="11" text-anchor="end" fill="#64748b">boolean</text>
+</g>
+<g><title>cat_equipamiento</title><rect x="2920" y="1138" width="330" height="129" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<path d="M2920,1144 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#64748b"/>
+<text x="2930" y="1157" font-size="14" font-weight="700" fill="#ffffff">cat_equipamiento</text>
+<text x="2928" y="1182" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="2966" y="1182" font-size="12" font-weight="700" fill="#0f172a">id_equipamiento</text>
+<text x="3242" y="1182" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="2921" y="1187" width="328" height="19" fill="#f8fafc"/>
+<text x="2966" y="1201" font-size="12" font-weight="700" fill="#0f172a">codigo</text>
+<text x="3242" y="1201" font-size="11" text-anchor="end" fill="#64748b">varchar(40)</text>
+<text x="2966" y="1220" font-size="12" font-weight="700" fill="#0f172a">nombre</text>
+<text x="3242" y="1220" font-size="11" text-anchor="end" fill="#64748b">varchar(150)</text>
+<rect x="2921" y="1225" width="328" height="19" fill="#f8fafc"/>
+<text x="2966" y="1239" font-size="12" font-weight="400" fill="#0f172a">descripcion</text>
+<text x="3242" y="1239" font-size="11" text-anchor="end" fill="#64748b">varchar(300)</text>
+<text x="2966" y="1258" font-size="12" font-weight="700" fill="#0f172a">esta_activo</text>
+<text x="3242" y="1258" font-size="11" text-anchor="end" fill="#64748b">boolean</text>
+</g>
+<g><title>recorrido_riesgo</title><rect x="3400" y="160" width="330" height="129" rx="6" fill="#ffffff" stroke="#dc2626" stroke-width="1.6"/>
+<path d="M3400,166 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#dc2626"/>
+<text x="3410" y="179" font-size="14" font-weight="700" fill="#ffffff">recorrido_riesgo</text>
+<text x="3408" y="204" font-size="10" font-weight="700" fill="#b45309">PK FK</text>
+<text x="3446" y="204" font-size="12" font-weight="700" fill="#0f172a">id_recorrido</text>
+<text x="3722" y="204" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="3401" y="209" width="328" height="19" fill="#f8fafc"/>
+<text x="3408" y="223" font-size="10" font-weight="700" fill="#b45309">PK FK</text>
+<text x="3446" y="223" font-size="12" font-weight="700" fill="#0f172a">id_riesgo</text>
+<text x="3722" y="223" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<text x="3408" y="242" font-size="10" font-weight="700" fill="#2563eb">FK</text>
+<text x="3446" y="242" font-size="12" font-weight="700" fill="#0f172a">id_nivel_riesgo</text>
+<text x="3722" y="242" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="3401" y="247" width="328" height="19" fill="#f8fafc"/>
+<text x="3446" y="261" font-size="12" font-weight="400" fill="#0f172a">medidas_preventivas</text>
+<text x="3722" y="261" font-size="11" text-anchor="end" fill="#64748b">text</text>
+<text x="3446" y="280" font-size="12" font-weight="400" fill="#0f172a">protocolo_reaccion</text>
+<text x="3722" y="280" font-size="11" text-anchor="end" fill="#64748b">text</text>
+</g>
+<g><title>recorrido_requisito_legal</title><rect x="3400" y="323" width="330" height="91" rx="6" fill="#ffffff" stroke="#dc2626" stroke-width="1.6"/>
+<path d="M3400,329 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#dc2626"/>
+<text x="3410" y="342" font-size="14" font-weight="700" fill="#ffffff">recorrido_requisito_legal</text>
+<text x="3408" y="367" font-size="10" font-weight="700" fill="#b45309">PK FK</text>
+<text x="3446" y="367" font-size="12" font-weight="700" fill="#0f172a">id_recorrido</text>
+<text x="3722" y="367" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="3401" y="372" width="328" height="19" fill="#f8fafc"/>
+<text x="3408" y="386" font-size="10" font-weight="700" fill="#b45309">PK FK</text>
+<text x="3446" y="386" font-size="12" font-weight="700" fill="#0f172a">id_requisito_legal</text>
+<text x="3722" y="386" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<text x="3446" y="405" font-size="12" font-weight="700" fill="#0f172a">esta_cumplido</text>
+<text x="3722" y="405" font-size="11" text-anchor="end" fill="#64748b">boolean</text>
+</g>
+<g><title>recorrido_sostenibilidad</title><rect x="3400" y="448" width="330" height="110" rx="6" fill="#ffffff" stroke="#dc2626" stroke-width="1.6"/>
+<path d="M3400,454 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#dc2626"/>
+<text x="3410" y="467" font-size="14" font-weight="700" fill="#ffffff">recorrido_sostenibilidad</text>
+<text x="3408" y="492" font-size="10" font-weight="700" fill="#b45309">PK FK</text>
+<text x="3446" y="492" font-size="12" font-weight="700" fill="#0f172a">id_recorrido</text>
+<text x="3722" y="492" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="3401" y="497" width="328" height="19" fill="#f8fafc"/>
+<text x="3408" y="511" font-size="10" font-weight="700" fill="#b45309">PK FK</text>
+<text x="3446" y="511" font-size="12" font-weight="700" fill="#0f172a">id_criterio_sostenibilidad</text>
+<text x="3722" y="511" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<text x="3446" y="530" font-size="12" font-weight="700" fill="#0f172a">esta_cumplido</text>
+<text x="3722" y="530" font-size="11" text-anchor="end" fill="#64748b">boolean</text>
+<rect x="3401" y="535" width="328" height="19" fill="#f8fafc"/>
+<text x="3446" y="549" font-size="12" font-weight="400" fill="#0f172a">detalle</text>
+<text x="3722" y="549" font-size="11" text-anchor="end" fill="#64748b">varchar(300)</text>
+</g>
+<g><title>recorrido_entidad_emergencia</title><rect x="3400" y="592" width="330" height="91" rx="6" fill="#ffffff" stroke="#dc2626" stroke-width="1.6"/>
+<path d="M3400,598 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#dc2626"/>
+<text x="3410" y="611" font-size="14" font-weight="700" fill="#ffffff">recorrido_entidad_emergencia</text>
+<text x="3408" y="636" font-size="10" font-weight="700" fill="#b45309">PK FK</text>
+<text x="3446" y="636" font-size="12" font-weight="700" fill="#0f172a">id_recorrido</text>
+<text x="3722" y="636" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="3401" y="641" width="328" height="19" fill="#f8fafc"/>
+<text x="3408" y="655" font-size="10" font-weight="700" fill="#b45309">PK FK</text>
+<text x="3446" y="655" font-size="12" font-weight="700" fill="#0f172a">id_entidad_emergencia</text>
+<text x="3722" y="655" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<text x="3446" y="674" font-size="12" font-weight="400" fill="#0f172a">tiempo_traslado_minutos</text>
+<text x="3722" y="674" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+</g>
+<g><title>recorrido_alistamiento</title><rect x="3400" y="717" width="330" height="110" rx="6" fill="#ffffff" stroke="#dc2626" stroke-width="1.6"/>
+<path d="M3400,723 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#dc2626"/>
+<text x="3410" y="736" font-size="14" font-weight="700" fill="#ffffff">recorrido_alistamiento</text>
+<text x="3408" y="761" font-size="10" font-weight="700" fill="#b45309">PK FK</text>
+<text x="3446" y="761" font-size="12" font-weight="700" fill="#0f172a">id_recorrido</text>
+<text x="3722" y="761" font-size="11" text-anchor="end" fill="#64748b">integer</text>
+<rect x="3401" y="766" width="328" height="19" fill="#f8fafc"/>
+<text x="3408" y="780" font-size="10" font-weight="700" fill="#b45309">PK FK</text>
+<text x="3446" y="780" font-size="12" font-weight="700" fill="#0f172a">id_item_alistamiento</text>
+<text x="3722" y="780" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<text x="3446" y="799" font-size="12" font-weight="700" fill="#0f172a">esta_cumplido</text>
+<text x="3722" y="799" font-size="11" text-anchor="end" fill="#64748b">boolean</text>
+<rect x="3401" y="804" width="328" height="19" fill="#f8fafc"/>
+<text x="3446" y="818" font-size="12" font-weight="400" fill="#0f172a">fecha_cumplimiento</text>
+<text x="3722" y="818" font-size="11" text-anchor="end" fill="#64748b">date</text>
+</g>
+<g><title>cat_categoria_riesgo</title><rect x="3880" y="160" width="330" height="129" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<path d="M3880,166 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#64748b"/>
+<text x="3890" y="179" font-size="14" font-weight="700" fill="#ffffff">cat_categoria_riesgo</text>
+<text x="3888" y="204" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="3926" y="204" font-size="12" font-weight="700" fill="#0f172a">id_categoria_riesgo</text>
+<text x="4202" y="204" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="3881" y="209" width="328" height="19" fill="#f8fafc"/>
+<text x="3926" y="223" font-size="12" font-weight="700" fill="#0f172a">codigo</text>
+<text x="4202" y="223" font-size="11" text-anchor="end" fill="#64748b">varchar(40)</text>
+<text x="3926" y="242" font-size="12" font-weight="700" fill="#0f172a">nombre</text>
+<text x="4202" y="242" font-size="11" text-anchor="end" fill="#64748b">varchar(150)</text>
+<rect x="3881" y="247" width="328" height="19" fill="#f8fafc"/>
+<text x="3926" y="261" font-size="12" font-weight="400" fill="#0f172a">descripcion</text>
+<text x="4202" y="261" font-size="11" text-anchor="end" fill="#64748b">varchar(300)</text>
+<text x="3926" y="280" font-size="12" font-weight="700" fill="#0f172a">esta_activo</text>
+<text x="4202" y="280" font-size="11" text-anchor="end" fill="#64748b">boolean</text>
+</g>
+<g><title>cat_riesgo</title><rect x="3880" y="323" width="330" height="167" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<path d="M3880,329 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#64748b"/>
+<text x="3890" y="342" font-size="14" font-weight="700" fill="#ffffff">cat_riesgo</text>
+<text x="3888" y="367" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="3926" y="367" font-size="12" font-weight="700" fill="#0f172a">id_riesgo</text>
+<text x="4202" y="367" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="3881" y="372" width="328" height="19" fill="#f8fafc"/>
+<text x="3888" y="386" font-size="10" font-weight="700" fill="#2563eb">FK</text>
+<text x="3926" y="386" font-size="12" font-weight="700" fill="#0f172a">id_categoria_riesgo</text>
+<text x="4202" y="386" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<text x="3926" y="405" font-size="12" font-weight="700" fill="#0f172a">codigo</text>
+<text x="4202" y="405" font-size="11" text-anchor="end" fill="#64748b">varchar(40)</text>
+<rect x="3881" y="410" width="328" height="19" fill="#f8fafc"/>
+<text x="3926" y="424" font-size="12" font-weight="700" fill="#0f172a">nombre</text>
+<text x="4202" y="424" font-size="11" text-anchor="end" fill="#64748b">varchar(150)</text>
+<text x="3926" y="443" font-size="12" font-weight="400" fill="#0f172a">medida_preventiva_sugerida</text>
+<text x="4202" y="443" font-size="11" text-anchor="end" fill="#64748b">text</text>
+<rect x="3881" y="448" width="328" height="19" fill="#f8fafc"/>
+<text x="3926" y="462" font-size="12" font-weight="400" fill="#0f172a">protocolo_reaccion_sugerido</text>
+<text x="4202" y="462" font-size="11" text-anchor="end" fill="#64748b">text</text>
+<text x="3926" y="481" font-size="12" font-weight="700" fill="#0f172a">esta_activo</text>
+<text x="4202" y="481" font-size="11" text-anchor="end" fill="#64748b">boolean</text>
+</g>
+<g><title>cat_nivel_riesgo</title><rect x="3880" y="524" width="330" height="129" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<path d="M3880,530 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#64748b"/>
+<text x="3890" y="543" font-size="14" font-weight="700" fill="#ffffff">cat_nivel_riesgo</text>
+<text x="3888" y="568" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="3926" y="568" font-size="12" font-weight="700" fill="#0f172a">id_nivel_riesgo</text>
+<text x="4202" y="568" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="3881" y="573" width="328" height="19" fill="#f8fafc"/>
+<text x="3926" y="587" font-size="12" font-weight="700" fill="#0f172a">codigo</text>
+<text x="4202" y="587" font-size="11" text-anchor="end" fill="#64748b">varchar(40)</text>
+<text x="3926" y="606" font-size="12" font-weight="700" fill="#0f172a">nombre</text>
+<text x="4202" y="606" font-size="11" text-anchor="end" fill="#64748b">varchar(150)</text>
+<rect x="3881" y="611" width="328" height="19" fill="#f8fafc"/>
+<text x="3926" y="625" font-size="12" font-weight="400" fill="#0f172a">descripcion</text>
+<text x="4202" y="625" font-size="11" text-anchor="end" fill="#64748b">varchar(300)</text>
+<text x="3926" y="644" font-size="12" font-weight="700" fill="#0f172a">esta_activo</text>
+<text x="4202" y="644" font-size="11" text-anchor="end" fill="#64748b">boolean</text>
+</g>
+<g><title>cat_requisito_legal</title><rect x="3880" y="687" width="330" height="129" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<path d="M3880,693 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#64748b"/>
+<text x="3890" y="706" font-size="14" font-weight="700" fill="#ffffff">cat_requisito_legal</text>
+<text x="3888" y="731" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="3926" y="731" font-size="12" font-weight="700" fill="#0f172a">id_requisito_legal</text>
+<text x="4202" y="731" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="3881" y="736" width="328" height="19" fill="#f8fafc"/>
+<text x="3926" y="750" font-size="12" font-weight="700" fill="#0f172a">codigo</text>
+<text x="4202" y="750" font-size="11" text-anchor="end" fill="#64748b">varchar(40)</text>
+<text x="3926" y="769" font-size="12" font-weight="700" fill="#0f172a">nombre</text>
+<text x="4202" y="769" font-size="11" text-anchor="end" fill="#64748b">varchar(150)</text>
+<rect x="3881" y="774" width="328" height="19" fill="#f8fafc"/>
+<text x="3926" y="788" font-size="12" font-weight="400" fill="#0f172a">descripcion</text>
+<text x="4202" y="788" font-size="11" text-anchor="end" fill="#64748b">varchar(300)</text>
+<text x="3926" y="807" font-size="12" font-weight="700" fill="#0f172a">esta_activo</text>
+<text x="4202" y="807" font-size="11" text-anchor="end" fill="#64748b">boolean</text>
+</g>
+<g><title>cat_criterio_sostenibilidad</title><rect x="3880" y="850" width="330" height="129" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<path d="M3880,856 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#64748b"/>
+<text x="3890" y="869" font-size="14" font-weight="700" fill="#ffffff">cat_criterio_sostenibilidad</text>
+<text x="3888" y="894" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="3926" y="894" font-size="12" font-weight="700" fill="#0f172a">id_criterio_sostenibilidad</text>
+<text x="4202" y="894" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="3881" y="899" width="328" height="19" fill="#f8fafc"/>
+<text x="3926" y="913" font-size="12" font-weight="700" fill="#0f172a">codigo</text>
+<text x="4202" y="913" font-size="11" text-anchor="end" fill="#64748b">varchar(40)</text>
+<text x="3926" y="932" font-size="12" font-weight="700" fill="#0f172a">nombre</text>
+<text x="4202" y="932" font-size="11" text-anchor="end" fill="#64748b">varchar(150)</text>
+<rect x="3881" y="937" width="328" height="19" fill="#f8fafc"/>
+<text x="3926" y="951" font-size="12" font-weight="400" fill="#0f172a">descripcion</text>
+<text x="4202" y="951" font-size="11" text-anchor="end" fill="#64748b">varchar(300)</text>
+<text x="3926" y="970" font-size="12" font-weight="700" fill="#0f172a">esta_activo</text>
+<text x="4202" y="970" font-size="11" text-anchor="end" fill="#64748b">boolean</text>
+</g>
+<g><title>cat_item_alistamiento</title><rect x="3880" y="1013" width="330" height="129" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<path d="M3880,1019 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v22 h-330 z" fill="#64748b"/>
+<text x="3890" y="1032" font-size="14" font-weight="700" fill="#ffffff">cat_item_alistamiento</text>
+<text x="3888" y="1057" font-size="10" font-weight="700" fill="#b45309">PK</text>
+<text x="3926" y="1057" font-size="12" font-weight="700" fill="#0f172a">id_item_alistamiento</text>
+<text x="4202" y="1057" font-size="11" text-anchor="end" fill="#64748b">smallint</text>
+<rect x="3881" y="1062" width="328" height="19" fill="#f8fafc"/>
+<text x="3926" y="1076" font-size="12" font-weight="700" fill="#0f172a">codigo</text>
+<text x="4202" y="1076" font-size="11" text-anchor="end" fill="#64748b">varchar(40)</text>
+<text x="3926" y="1095" font-size="12" font-weight="700" fill="#0f172a">nombre</text>
+<text x="4202" y="1095" font-size="11" text-anchor="end" fill="#64748b">varchar(150)</text>
+<rect x="3881" y="1100" width="328" height="19" fill="#f8fafc"/>
+<text x="3926" y="1114" font-size="12" font-weight="400" fill="#0f172a">descripcion</text>
+<text x="4202" y="1114" font-size="11" text-anchor="end" fill="#64748b">varchar(300)</text>
+<text x="3926" y="1133" font-size="12" font-weight="700" fill="#0f172a">esta_activo</text>
+<text x="4202" y="1133" font-size="11" text-anchor="end" fill="#64748b">boolean</text>
+</g>
+<text x="40" y="1553" font-size="16" font-weight="700" fill="#0f172a">Convenciones</text>
+<text x="40" y="1579" font-size="13" fill="#334155"><tspan font-weight="700" fill="#b45309">PK</tspan> clave primaria · <tspan font-weight="700" fill="#2563eb">FK</tspan> clave foránea · <tspan font-weight="700">negrita</tspan> = obligatorio (NOT NULL) · línea: pata de gallo = lado "muchos", barra = lado "uno" (el color de la línea es el de la tabla referenciada)</text>
+<rect x="40" y="1597" width="16" height="16" rx="3" fill="#64748b"/><text x="62" y="1610" font-size="13" fill="#334155">Catálogos</text>
+<rect x="136.60000000000002" y="1597" width="16" height="16" rx="3" fill="#0d9488"/><text x="158.60000000000002" y="1610" font-size="13" fill="#334155">División territorial</text>
+<rect x="314.6" y="1597" width="16" height="16" rx="3" fill="#2563eb"/><text x="336.6" y="1610" font-size="13" fill="#334155">Personas y prestadores (PST)</text>
+<rect x="551.8000000000001" y="1597" width="16" height="16" rx="3" fill="#7c3aed"/><text x="573.8000000000001" y="1610" font-size="13" fill="#334155">Instrumentos</text>
+<rect x="670.6000000000001" y="1597" width="16" height="16" rx="3" fill="#ea580c"/><text x="692.6000000000001" y="1610" font-size="13" fill="#334155">Recorrido</text>
+<rect x="767.2000000000002" y="1597" width="16" height="16" rx="3" fill="#ca8a04"/><text x="789.2000000000002" y="1610" font-size="13" fill="#334155">Relaciones N:M del recorrido</text>
+<rect x="1004.4000000000002" y="1597" width="16" height="16" rx="3" fill="#dc2626"/><text x="1026.4" y="1610" font-size="13" fill="#334155">Riesgo, seguridad y sostenibilidad</text>
+</svg>

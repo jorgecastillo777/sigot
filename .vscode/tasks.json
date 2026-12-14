@@ -1,0 +1,64 @@
+{
+  // Ctrl+Shift+P → «Tasks: Run Task» para ejecutar cualquiera de estas tareas.
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Preparar proyecto (instalar todo y crear la base local)",
+      "type": "shell",
+      "command": "py -3.12 scripts/iniciar.py --preparar",
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Iniciar SIGOT (backend + frontend)",
+      "type": "shell",
+      "command": "py -3.12 scripts/iniciar.py",
+      "options": { "cwd": "${workspaceFolder}" },
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "Backend: runserver",
+      "type": "shell",
+      "command": "${workspaceFolder}/backend/.venv/Scripts/python.exe manage.py runserver",
+      "options": { "cwd": "${workspaceFolder}/backend" },
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "Frontend: npm run dev",
+      "type": "shell",
+      "command": "npm run dev",
+      "options": { "cwd": "${workspaceFolder}/frontend" },
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "vite",
+        "pattern": { "regexp": "^x^" },
+        "background": { "beginsPattern": "VITE", "endsPattern": "Local:" }
+      }
+    },
+    {
+      "label": "Backend: pruebas (pytest)",
+      "type": "shell",
+      "command": "py -3.12 scripts/iniciar.py --pruebas",
+      "options": { "cwd": "${workspaceFolder}" },
+      "group": { "kind": "test", "isDefault": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "Backend: migraciones y esquema turismo",
+      "type": "shell",
+      "command": "${workspaceFolder}/backend/.venv/Scripts/python.exe manage.py migrate; ${workspaceFolder}/backend/.venv/Scripts/python.exe manage.py cargar_esquema --si-falta",
+      "options": { "cwd": "${workspaceFolder}/backend" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Frontend: compilar (npm run build)",
+      "type": "shell",
+      "command": "npm run build",
+      "options": { "cwd": "${workspaceFolder}/frontend" },
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    }
+  ]
+}

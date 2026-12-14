@@ -1,0 +1,1156 @@
+{
+  "etiquetas": [
+    {
+      "name": "epica",
+      "color": "5319e7",
+      "description": "Agrupa historias de usuario de un módulo"
+    },
+    {
+      "name": "historia de usuario",
+      "color": "1d76db",
+      "description": "Requisito desde el punto de vista del usuario"
+    },
+    {
+      "name": "tarea",
+      "color": "c5def5",
+      "description": "Trabajo técnico dentro de una historia"
+    },
+    {
+      "name": "bug",
+      "color": "d73a4a",
+      "description": "Algo no funciona"
+    },
+    {
+      "name": "documentacion",
+      "color": "0075ca",
+      "description": "Documentación y actas"
+    },
+    {
+      "name": "scrum",
+      "color": "fbca04",
+      "description": "Ceremonias, actas y gestión del sprint"
+    },
+    {
+      "name": "prioridad: alta",
+      "color": "b60205",
+      "description": "MoSCoW: Must"
+    },
+    {
+      "name": "prioridad: media",
+      "color": "ff9f1c",
+      "description": "MoSCoW: Should"
+    },
+    {
+      "name": "prioridad: baja",
+      "color": "c2e0c6",
+      "description": "MoSCoW: Could / Won't"
+    },
+    {
+      "name": "area: backend",
+      "color": "0e8a16",
+      "description": "Django REST"
+    },
+    {
+      "name": "area: frontend",
+      "color": "1abc9c",
+      "description": "React + Vite"
+    },
+    {
+      "name": "area: base de datos",
+      "color": "006b75",
+      "description": "PostgreSQL / Supabase"
+    },
+    {
+      "name": "area: devops",
+      "color": "000000",
+      "description": "Docker, CI/CD, GHCR, Render"
+    },
+    {
+      "name": "area: calidad",
+      "color": "7057ff",
+      "description": "Pruebas y linters"
+    },
+    {
+      "name": "area: turismo",
+      "color": "2e7d32",
+      "description": "Turismo de naturaleza Valle del Cauca"
+    },
+    {
+      "name": "estado: bloqueado",
+      "color": "e99695",
+      "description": "Depende de algo externo (cuentas, accesos)"
+    }
+  ],
+  "sprints": [
+    {
+      "numero": 0,
+      "titulo": "Sprint 0 - Análisis, diseño e infraestructura",
+      "epicas": [
+        0,
+        13
+      ],
+      "objetivo": "Repositorio, entornos, modelo de datos en Supabase y base de calidad."
+    },
+    {
+      "numero": 1,
+      "titulo": "Sprint 1 - Usuarios, destinos y servicios",
+      "epicas": [
+        1,
+        2,
+        3
+      ],
+      "objetivo": "Registro, roles y permisos; catálogo de destinos del Valle del Cauca, hoteles y actividades."
+    },
+    {
+      "numero": 2,
+      "titulo": "Sprint 2 - Paquetes, ofertas e itinerarios",
+      "epicas": [
+        4,
+        5,
+        6
+      ],
+      "objetivo": "Paquetes con salidas, ofertas vigentes e itinerarios por día."
+    },
+    {
+      "numero": 3,
+      "titulo": "Sprint 3 - Reservas, pagos y seguros",
+      "epicas": [
+        7,
+        8
+      ],
+      "objetivo": "Reservas individuales y grupales, cotizaciones, pagos Wompi y seguros de viajero."
+    },
+    {
+      "numero": 4,
+      "titulo": "Sprint 4 - Capacitaciones, reportes y chatbot",
+      "epicas": [
+        9,
+        10,
+        11
+      ],
+      "objetivo": "Capacitaciones con asistencia, reportes PDF/Excel y asistente virtual."
+    },
+    {
+      "numero": 5,
+      "titulo": "Sprint 5 - Turismo de naturaleza e interfaz",
+      "epicas": [
+        14,
+        12
+      ],
+      "objetivo": "Módulo Madrevieja Videles, formularios FRM-POR-MV-02 y FT-TN-MV-01, y experiencia de usuario."
+    },
+    {
+      "numero": 6,
+      "titulo": "Sprint 6 - DevOps y despliegue",
+      "epicas": [
+        15
+      ],
+      "objetivo": "Docker Compose, linters, CI/CD con GitHub Actions, GHCR, producción en Render y gestión Scrum."
+    }
+  ],
+  "epicas": [
+    {
+      "numero": 0,
+      "titulo": "Infraestructura y despliegue",
+      "historias": [
+        {
+          "codigo": "HU-00.1",
+          "titulo": "Como equipo quiero un repositorio con backend y frontend separados",
+          "criterios": "`backend/` + `frontend/`, `.gitignore`, `README.md`, arranque local en un paso con `scripts/iniciar.py`",
+          "prioridad": "prioridad: alta",
+          "puntos": 2,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-00.2",
+          "titulo": "Como equipo quiero el proyecto configurado por entornos",
+          "criterios": "`python-decouple`; PostgreSQL en todos los entornos: Supabase por `DATABASE_URL` y `pgserver` en local",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-00.3",
+          "titulo": "Como evaluador quiero ver la app desplegada",
+          "criterios": "API en Render desde la imagen de GHCR y frontend como sitio estático de Render (`render.yaml`, health check `/api/health/`); base de datos PostgreSQL en Supabase (`DATABASE_URL`). Vercel queda como alternativa (`frontend/vercel.json`). **Falta (acción del equipo):** crear el Blueprint en Render. Ver HU-15.6",
+          "prioridad": "prioridad: alta",
+          "puntos": 5,
+          "estado": "pendiente"
+        },
+        {
+          "codigo": "HU-00.4",
+          "titulo": "Como equipo quiero despliegue continuo",
+          "criterios": "`.github/workflows/ci-cd.yml`: linter, pruebas, Docker, GHCR y despliegue en Render. **Falta:** subir el repositorio a GitHub para que se active. Ver HU-15.4",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "en-progreso"
+        },
+        {
+          "codigo": "HU-00.5",
+          "titulo": "Como desarrollador quiero documentación interactiva de la API",
+          "criterios": "Swagger `/api/docs/`, ReDoc `/api/redoc/`, esquema `/api/schema/`",
+          "prioridad": "prioridad: alta",
+          "puntos": 1,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-00.6",
+          "titulo": "Como evaluador quiero datos de prueba",
+          "criterios": "`seed_demo` (se ejecuta solo con BD vacía en `backend/scripts/build.sh`): admin, 2 operadores + 1 pendiente, 5 clientes, 10 destinos, 10 paquetes con salidas e itinerarios, hoteles, actividades, ofertas, seguros, reservas, cotizaciones, capacitaciones y FAQ",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-00.8",
+          "titulo": "Como desarrollador quiero abrir el proyecto listo en VS Code",
+          "criterios": "`.vscode/`: depuración con F5 (SIGOT completo, API Django, pytest, frontend en Chrome, depurar todo), tareas (preparar, iniciar, migrar, probar, compilar), intérprete `backend/.venv` y extensiones recomendadas",
+          "prioridad": "prioridad: media",
+          "puntos": 1,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-00.7",
+          "titulo": "Como equipo quiero imágenes persistentes",
+          "criterios": "Almacenamiento Cloudinary activado por `CLOUDINARY_URL`. **Falta:** crear la cuenta y poner la variable en Render",
+          "prioridad": "prioridad: alta",
+          "puntos": 2,
+          "estado": "pendiente"
+        }
+      ],
+      "sprint": 0,
+      "etiquetas": [
+        "area: devops",
+        "area: base de datos"
+      ]
+    },
+    {
+      "numero": 1,
+      "titulo": "Usuarios y roles (Módulo 1)",
+      "historias": [
+        {
+          "codigo": "HU-01.1",
+          "titulo": "Como visitante quiero registrarme como cliente",
+          "criterios": "Correo y documento únicos, contraseña validada, aceptación de tratamiento de datos, correo de bienvenida (`/registro`)",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-01.2",
+          "titulo": "Como usuario quiero iniciar y cerrar sesión",
+          "criterios": "JWT (acceso 30 min, refresco 1 día con rotación); logout invalida el refresh (blacklist); redirección al panel",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-01.3",
+          "titulo": "Como usuario quiero editar mi perfil y cambiar mi contraseña",
+          "criterios": "`/panel/perfil`: foto de perfil (JPG/PNG/WEBP de hasta 5 MB, se puede cambiar o quitar), datos personales y cambio de contraseña con validación de la actual",
+          "prioridad": "prioridad: alta",
+          "puntos": 2,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-01.4",
+          "titulo": "Como usuario quiero recuperar mi contraseña",
+          "criterios": "Correo con enlace de un solo uso que vence en 1 hora; respuesta igual si el correo no existe",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-01.5",
+          "titulo": "Como admin quiero administrar usuarios",
+          "criterios": "Tabla con búsqueda y filtros, crear, editar, activar/desactivar (sin borrado físico)",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-01.6",
+          "titulo": "Como admin quiero asignar roles y permisos",
+          "criterios": "Cambio de rol en el formulario de usuario y pantalla **Roles y permisos** (`/panel/roles`): casillas por permiso para cada rol, guardado en `/api/v1/roles/`; el Administrador conserva todos",
+          "prioridad": "prioridad: alta",
+          "puntos": 2,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-01.7",
+          "titulo": "Como operador quiero registrar los datos de mi empresa",
+          "criterios": "Registro con razón social, NIT, RNT, ciudad y WhatsApp; queda pendiente; el admin aprueba/revoca y se notifica por correo; \"Mi empresa\" en el perfil",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-01.8",
+          "titulo": "Como sistema quiero controlar el acceso por rol",
+          "criterios": "401/403 en la API, `RutaProtegida` en el frontend, menú según permisos, límite de intentos en login (10/min)",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "hecho"
+        }
+      ],
+      "sprint": 1,
+      "etiquetas": [
+        "area: backend"
+      ]
+    },
+    {
+      "numero": 2,
+      "titulo": "Destinos turísticos (Módulo 2)",
+      "historias": [
+        {
+          "codigo": "HU-02.1",
+          "titulo": "Como admin quiero gestionar categorías",
+          "criterios": "CRUD; una categoría con destinos no se puede borrar (PROTECT con mensaje)",
+          "prioridad": "prioridad: alta",
+          "puntos": 1,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-02.2",
+          "titulo": "Como admin quiero registrar, editar y eliminar destinos",
+          "criterios": "Nombre, categoría, descripción, ubicación (lat/lng), destacado, activo; confirmación al eliminar",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-02.3",
+          "titulo": "Como admin quiero subir varias imágenes por destino",
+          "criterios": "Galería: JPG/PNG/WEBP, máx. 5 MB, imagen principal (validado en frontend y backend)",
+          "prioridad": "prioridad: alta",
+          "puntos": 2,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-02.4",
+          "titulo": "Como visitante quiero explorar destinos",
+          "criterios": "Tarjetas, filtro por categoría, búsqueda sin tildes, paginación (`/destinos`)",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-02.5",
+          "titulo": "Como visitante quiero ver el detalle de un destino",
+          "criterios": "Galería, descripción, clima, mejor época, mapa embebido (OpenStreetMap), enlace a Google Maps y paquetes que lo incluyen",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "hecho"
+        }
+      ],
+      "sprint": 1,
+      "etiquetas": [
+        "area: backend"
+      ]
+    },
+    {
+      "numero": 3,
+      "titulo": "Hoteles y actividades (Módulo 6)",
+      "historias": [
+        {
+          "codigo": "HU-06.1",
+          "titulo": "Como operador/admin quiero registrar hoteles",
+          "criterios": "CRUD, destino, estrellas 1–5 (restricción en BD), precio desde",
+          "prioridad": "prioridad: alta",
+          "puntos": 2,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-06.2",
+          "titulo": "Como operador quiero administrar tarifas y disponibilidad",
+          "criterios": "Habitación, temporada, capacidad, precio por noche, habitaciones disponibles; tarifa única por hotel/habitación/temporada",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-06.3",
+          "titulo": "Como operador quiero registrar actividades",
+          "criterios": "Destino, tipo, precio, horario, duración, cupo",
+          "prioridad": "prioridad: alta",
+          "puntos": 2,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-06.4",
+          "titulo": "Como operador quiero asociar hoteles y actividades a paquetes",
+          "criterios": "Desde el formulario del paquete (hoteles con noches)",
+          "prioridad": "prioridad: alta",
+          "puntos": 0,
+          "estado": "hecho"
+        }
+      ],
+      "sprint": 1,
+      "etiquetas": [
+        "area: backend"
+      ]
+    },
+    {
+      "numero": 4,
+      "titulo": "Paquetes turísticos (Módulo 3)",
+      "historias": [
+        {
+          "codigo": "HU-03.1",
+          "titulo": "Como operador quiero crear paquetes",
+          "criterios": "Precio/persona, días/noches (noches ≤ días), cupos, estado BORRADOR/PUBLICADO/INACTIVO",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-03.2",
+          "titulo": "Como operador quiero asociar destinos, hoteles y actividades",
+          "criterios": "Selectores múltiples; hoteles con noches; seguros ofrecidos",
+          "prioridad": "prioridad: alta",
+          "puntos": 5,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-03.3",
+          "titulo": "Como operador quiero configurar la disponibilidad",
+          "criterios": "\"Salidas y cupos\": fecha única por paquete, cupos disponibles ≤ totales, sin fechas pasadas",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-03.4",
+          "titulo": "Como operador quiero subir imágenes del paquete",
+          "criterios": "Galería con imagen principal",
+          "prioridad": "prioridad: alta",
+          "puntos": 2,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-03.5",
+          "titulo": "Como operador quiero publicar, editar y eliminar",
+          "criterios": "Un paquete con reservas no se elimina (mensaje); se puede inactivar",
+          "prioridad": "prioridad: alta",
+          "puntos": 2,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-03.6",
+          "titulo": "Como visitante quiero buscar y filtrar paquetes",
+          "criterios": "Texto, destino, categoría, precio mín/máx, duración, fecha, con oferta; orden por precio o nombre",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-03.7",
+          "titulo": "Como visitante quiero ver el detalle del paquete",
+          "criterios": "Itinerario, hoteles, actividades, seguros, precio con oferta, próximas salidas, botón Reservar y contacto por WhatsApp",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "hecho"
+        }
+      ],
+      "sprint": 2,
+      "etiquetas": [
+        "area: backend"
+      ]
+    },
+    {
+      "numero": 5,
+      "titulo": "Ofertas y promociones (Módulo 4)",
+      "historias": [
+        {
+          "codigo": "HU-04.1",
+          "titulo": "Como operador/admin quiero crear ofertas",
+          "criterios": "Porcentaje (≤ 100) o valor fijo, fechas válidas, paquetes asociados",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-04.2",
+          "titulo": "Como sistema quiero aplicar el descuento automáticamente",
+          "criterios": "Solo ofertas vigentes; si hay varias, la mejor; calculado en el backend",
+          "prioridad": "prioridad: alta",
+          "puntos": 2,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-04.3",
+          "titulo": "Como visitante quiero ver ofertas y destacados en el inicio",
+          "criterios": "Secciones \"Ofertas vigentes\" y \"Paquetes destacados\", precio tachado y cuenta regresiva (\"Quedan N días\") en el inicio y en Ofertas",
+          "prioridad": "prioridad: alta",
+          "puntos": 2,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-04.4",
+          "titulo": "Como admin quiero administrar promociones",
+          "criterios": "Activar/desactivar, estado vigente/vencida/futura, destacar",
+          "prioridad": "prioridad: media",
+          "puntos": 1,
+          "estado": "hecho"
+        }
+      ],
+      "sprint": 2,
+      "etiquetas": [
+        "area: backend"
+      ]
+    },
+    {
+      "numero": 6,
+      "titulo": "Itinerarios (Módulo 5)",
+      "historias": [
+        {
+          "codigo": "HU-05.1",
+          "titulo": "Como operador quiero crear el itinerario de un paquete",
+          "criterios": "El editor genera los días según la duración (`/panel/paquetes/:id/itinerario`)",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-05.2",
+          "titulo": "Como operador quiero organizar actividades por día y horario",
+          "criterios": "Ítems con hora y duración; sin cruces de horario (validado en frontend y backend)",
+          "prioridad": "prioridad: alta",
+          "puntos": 5,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-05.3",
+          "titulo": "Como operador quiero asociar el hotel de cada noche",
+          "criterios": "Solo hoteles, actividades y destinos del paquete",
+          "prioridad": "prioridad: alta",
+          "puntos": 1,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-05.4",
+          "titulo": "Como usuario quiero consultar el itinerario",
+          "criterios": "Línea de tiempo por día en el detalle del paquete y botón **Imprimir** (la impresión oculta el menú, el pie y el chatbot)",
+          "prioridad": "prioridad: alta",
+          "puntos": 2,
+          "estado": "hecho"
+        }
+      ],
+      "sprint": 2,
+      "etiquetas": [
+        "area: backend"
+      ]
+    },
+    {
+      "numero": 7,
+      "titulo": "Reservas, cotizaciones y pagos (Módulo 7)",
+      "historias": [
+        {
+          "codigo": "HU-07.1",
+          "titulo": "Como cliente quiero consultar disponibilidad",
+          "criterios": "Solo salidas con cupo; cupos visibles",
+          "prioridad": "prioridad: alta",
+          "puntos": 2,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-07.2",
+          "titulo": "Como cliente quiero solicitar una reserva individual",
+          "criterios": "Formulario de una página: viajeros, seguros y resumen de precio en vivo (`/reservar/:salidaId`)",
+          "prioridad": "prioridad: alta",
+          "puntos": 5,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-07.3",
+          "titulo": "Como cliente/operador quiero una reserva grupal",
+          "criterios": "Nombre del grupo y 6 personas o más",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-07.4",
+          "titulo": "Como sistema quiero calcular los valores automáticamente",
+          "criterios": "Subtotal, descuento, seguros y total en el backend; cupos apartados en transacción (sin sobreventa)",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-07.5",
+          "titulo": "Como operador quiero gestionar el estado",
+          "criterios": "PENDIENTE → CONFIRMADA → PAGADA → COMPLETADA, CANCELADA; historial; al cancelar se devuelven cupos",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-07.6",
+          "titulo": "Como cliente quiero consultar mis reservas",
+          "criterios": "\"Mis reservas\", detalle, cancelar cuando aplica",
+          "prioridad": "prioridad: alta",
+          "puntos": 2,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-07.7",
+          "titulo": "Como operador/admin quiero el historial de reservas",
+          "criterios": "Filtros por estado, fecha, paquete y búsqueda",
+          "prioridad": "prioridad: alta",
+          "puntos": 2,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-07.8",
+          "titulo": "Como operador quiero generar cotizaciones",
+          "criterios": "CRUD con vigencia, PDF, envío por correo, aceptada/rechazada y **conversión en reserva** (`/panel/cotizaciones/:id/convertir`); bloqueada si fue convertida, rechazada, vencida o el cliente no tiene cuenta",
+          "prioridad": "prioridad: media",
+          "puntos": 5,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-07.9",
+          "titulo": "Como cliente quiero un comprobante de reserva",
+          "criterios": "PDF descargable con código",
+          "prioridad": "prioridad: baja",
+          "puntos": 2,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-07.10",
+          "titulo": "*(nueva)* Como operador quiero registrar una reserva a nombre de un cliente",
+          "criterios": "Búsqueda de cliente por nombre, correo o documento; primer viajero prellenado; cupos apartados y correo al cliente (`/panel/reservas/nueva`)",
+          "prioridad": "prioridad: alta",
+          "puntos": 5,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-07.11",
+          "titulo": "*(nueva)* Como cliente quiero pagar en línea",
+          "criterios": "Wompi sandbox: checkout firmado, webhook con verificación de firma y monto, página de resultado; sin llaves responde 503 con mensaje",
+          "prioridad": "prioridad: alta",
+          "puntos": 5,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-07.12",
+          "titulo": "*(nueva)* Como operador quiero registrar un pago recibido",
+          "criterios": "\"Marcar como pagada\" registra un pago manual",
+          "prioridad": "prioridad: media",
+          "puntos": 1,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-07.13",
+          "titulo": "*(nueva)* Como cliente quiero recibir notificaciones por correo",
+          "criterios": "Correos de reserva creada y cambios de estado vía API de Brevo",
+          "prioridad": "prioridad: media",
+          "puntos": 2,
+          "estado": "hecho"
+        }
+      ],
+      "sprint": 3,
+      "etiquetas": [
+        "area: backend"
+      ]
+    },
+    {
+      "numero": 8,
+      "titulo": "Seguros de viajeros (Módulo 8)",
+      "historias": [
+        {
+          "codigo": "HU-08.1",
+          "titulo": "Como admin quiero registrar seguros",
+          "criterios": "Nombre, aseguradora, cobertura, costo, cobro por persona o por día",
+          "prioridad": "prioridad: alta",
+          "puntos": 2,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-08.2",
+          "titulo": "Como operador quiero asociar seguros a mis paquetes",
+          "criterios": "\"Seguros ofrecidos\" en el paquete",
+          "prioridad": "prioridad: alta",
+          "puntos": 1,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-08.3",
+          "titulo": "Como cliente quiero elegir seguro por viajero",
+          "criterios": "Se suma al total automáticamente",
+          "prioridad": "prioridad: alta",
+          "puntos": 2,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-08.4",
+          "titulo": "Como operador quiero ver los seguros de cada reserva",
+          "criterios": "En el detalle de la reserva, por viajero",
+          "prioridad": "prioridad: alta",
+          "puntos": 1,
+          "estado": "hecho"
+        }
+      ],
+      "sprint": 3,
+      "etiquetas": [
+        "area: backend"
+      ]
+    },
+    {
+      "numero": 9,
+      "titulo": "Capacitaciones (Módulo 9)",
+      "historias": [
+        {
+          "codigo": "HU-09.1",
+          "titulo": "Como admin quiero registrar capacitaciones",
+          "criterios": "Público (operadores, clientes o ambos), modalidad, lugar/enlace, fecha, horario válido, cupo",
+          "prioridad": "prioridad: alta",
+          "puntos": 2,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-09.2",
+          "titulo": "Como admin quiero registrar participantes",
+          "criterios": "\"Agregar participante\": solo usuarios del público, sin duplicados, respeta cupo",
+          "prioridad": "prioridad: alta",
+          "puntos": 2,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-09.3",
+          "titulo": "Como admin quiero gestionar la asistencia",
+          "criterios": "Marcar asistencia y ver el % (desde el día de la capacitación)",
+          "prioridad": "prioridad: alta",
+          "puntos": 2,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-09.4",
+          "titulo": "Como operador/cliente quiero inscribirme y ver mi historial",
+          "criterios": "Próximas y pasadas, inscribirse/cancelar, asistió sí/no",
+          "prioridad": "prioridad: media",
+          "puntos": 2,
+          "estado": "hecho"
+        }
+      ],
+      "sprint": 4,
+      "etiquetas": [
+        "area: backend"
+      ]
+    },
+    {
+      "numero": 10,
+      "titulo": "Reportes administrativos (Módulo 10)",
+      "historias": [
+        {
+          "codigo": "HU-10.1",
+          "titulo": "Como admin quiero un dashboard con KPIs",
+          "criterios": "Reservas, ingresos del mes, clientes nuevos, ocupación de próximas salidas; gráficas de barras y torta",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-10.2",
+          "titulo": "Como admin quiero el reporte de reservas",
+          "criterios": "Rango de fechas y estado",
+          "prioridad": "prioridad: alta",
+          "puntos": 2,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-10.3",
+          "titulo": "Como admin quiero consultar ingresos",
+          "criterios": "Solo reservas pagadas/completadas",
+          "prioridad": "prioridad: alta",
+          "puntos": 2,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-10.4",
+          "titulo": "Como admin quiero los paquetes más vendidos",
+          "criterios": "Ranking con gráfica",
+          "prioridad": "prioridad: alta",
+          "puntos": 2,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-10.5",
+          "titulo": "Como admin quiero el reporte de clientes",
+          "criterios": "Reservas y gasto por cliente",
+          "prioridad": "prioridad: alta",
+          "puntos": 2,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-10.6",
+          "titulo": "Como admin quiero estadísticas de actividades",
+          "criterios": "Actividades más incluidas (además: reporte de capacitaciones)",
+          "prioridad": "prioridad: media",
+          "puntos": 2,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-10.7",
+          "titulo": "Como admin quiero exportar a PDF y Excel",
+          "criterios": "Botones PDF y XLSX funcionales; cada exportación queda en el historial",
+          "prioridad": "prioridad: alta",
+          "puntos": 5,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-10.8",
+          "titulo": "Como operador quiero los reportes de mis paquetes",
+          "criterios": "Mismos reportes limitados a su empresa",
+          "prioridad": "prioridad: media",
+          "puntos": 2,
+          "estado": "hecho"
+        }
+      ],
+      "sprint": 4,
+      "etiquetas": [
+        "area: backend"
+      ]
+    },
+    {
+      "numero": 11,
+      "titulo": "Chatbot (Módulo 11)",
+      "historias": [
+        {
+          "codigo": "HU-11.1",
+          "titulo": "Como admin quiero administrar preguntas frecuentes",
+          "criterios": "\"Chatbot: preguntas\" con palabras clave, categoría y orden",
+          "prioridad": "prioridad: alta",
+          "puntos": 2,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-11.2",
+          "titulo": "Como visitante quiero preguntar al chatbot",
+          "criterios": "Burbuja en todas las páginas; responde por intenciones y FAQ; conversaciones guardadas",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-11.3",
+          "titulo": "Como visitante quiero información de destinos, paquetes y precios",
+          "criterios": "Consulta la BD en vivo y responde con tarjetas y enlaces",
+          "prioridad": "prioridad: alta",
+          "puntos": 5,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-11.4",
+          "titulo": "Como visitante quiero contactar por WhatsApp",
+          "criterios": "Enlace `wa.me` con mensaje prellenado",
+          "prioridad": "prioridad: alta",
+          "puntos": 1,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-11.5",
+          "titulo": "Como visitante quiero respuestas rápidas",
+          "criterios": "Sugerencias en botones",
+          "prioridad": "prioridad: media",
+          "puntos": 1,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-11.6",
+          "titulo": "Como admin quiero lenguaje natural con un LLM",
+          "criterios": "Decisión del equipo: chatbot por reglas + BD",
+          "prioridad": "prioridad: baja",
+          "puntos": 5,
+          "estado": "descartado"
+        }
+      ],
+      "sprint": 4,
+      "etiquetas": [
+        "area: backend"
+      ]
+    },
+    {
+      "numero": 12,
+      "titulo": "Interfaz y experiencia",
+      "historias": [
+        {
+          "codigo": "HU-12.1",
+          "titulo": "Página de inicio pública",
+          "criterios": "Buscador, ofertas vigentes con cuenta regresiva, paquetes destacados, destinos y llamado a operadores. Los testimonios no se incluyen porque el enunciado no define un módulo de reseñas y no se muestran opiniones inventadas",
+          "prioridad": "prioridad: alta",
+          "puntos": 5,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-12.2",
+          "titulo": "Layout de panel con menú según rol",
+          "criterios": "Menú lateral por permisos; menú móvil",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-12.3",
+          "titulo": "Componentes reutilizables",
+          "criterios": "Tabla con paginación y búsqueda, campos con validación, modal de confirmación, alertas, tarjetas, indicador de carga (`frontend/src/components/ui.jsx`)",
+          "prioridad": "prioridad: alta",
+          "puntos": 5,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-12.4",
+          "titulo": "Panel del cliente",
+          "criterios": "Resumen, mis reservas, capacitaciones, perfil",
+          "prioridad": "prioridad: alta",
+          "puntos": 2,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-12.5",
+          "titulo": "Panel del operador",
+          "criterios": "KPIs propios, paquetes, salidas, hoteles, actividades, ofertas, reservas, cotizaciones, reportes",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-12.6",
+          "titulo": "Panel del administrador",
+          "criterios": "KPIs globales y acceso a todos los módulos",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-12.7",
+          "titulo": "Responsive y accesibilidad básica",
+          "criterios": "Probado en móvil y escritorio; etiquetas y mensajes de error accesibles (`role=\"alert\"`)",
+          "prioridad": "prioridad: alta",
+          "puntos": 2,
+          "estado": "hecho"
+        }
+      ],
+      "sprint": 5,
+      "etiquetas": [
+        "area: frontend"
+      ]
+    },
+    {
+      "numero": 13,
+      "titulo": "Calidad y documentación",
+      "historias": [
+        {
+          "codigo": "HU-13.1",
+          "titulo": "Pruebas funcionales del backend",
+          "criterios": "**110 pruebas pytest pasan sobre PostgreSQL (cobertura 91 %) + 15 pruebas Vitest del frontend** (usuarios 9, catálogo 8, reservas 12, pagos 6, capacitaciones 5, reportes 10, chatbot 12, turismo 48)",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-13.2",
+          "titulo": "Pruebas de seguridad",
+          "criterios": "Acceso entre roles y entre operadores, privacidad de reservas, firma de Wompi; HTTPS, HSTS y cookies seguras en producción",
+          "prioridad": "prioridad: alta",
+          "puntos": 2,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-13.3",
+          "titulo": "Documentación",
+          "criterios": "README (arquitectura, instalación, despliegue, variables), Swagger, [diagrama ER de SIGOT](MODELO_DATOS_SIGOT.md), [diagrama ER de turismo](diagrama_er_turismo.png), [casos de uso](CASOS_DE_USO.md), [manual de usuario](MANUAL_USUARIO.md) y [API de turismo](API_TURISMO.md)",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "hecho"
+        }
+      ],
+      "sprint": 0,
+      "etiquetas": [
+        "area: calidad"
+      ]
+    },
+    {
+      "numero": 14,
+      "titulo": "Turismo de naturaleza Madrevieja Videles (modelo de BD v2)",
+      "historias": [
+        {
+          "codigo": "HU-14.1",
+          "titulo": "Como equipo quiero la base de datos del modelo v2 en Supabase",
+          "criterios": "`backend/scripts/supabase_turismo_madrevieja.sql`: esquema `turismo` con 58 tablas, llaves compuestas, CHECK, 2 vistas, 8 triggers, RLS con 107 políticas y datos de prueba; se carga solo con `cargar_esquema`",
+          "prioridad": "prioridad: alta",
+          "puntos": 5,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-14.2",
+          "titulo": "Como admin quiero administrar los catálogos y la división territorial",
+          "criterios": "24 catálogos, departamentos, municipios, corregimientos y veredas (API y panel; permiso `turismo.catalogos`)",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-14.3",
+          "titulo": "Como operador quiero registrar prestadores turísticos",
+          "criterios": "Personas, prestadores (con validación de municipio, corregimiento y vereda), canales de contacto, respaldos legales, oferta complementaria y banco fotográfico",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-14.4",
+          "titulo": "Como operador quiero diligenciar la ficha técnica del recorrido",
+          "criterios": "Pestañas: ubicación, caracterización y condición comercial (1:1); estaciones, tarifas, momentos y articulaciones; 13 relaciones (aliados, ejes, accesos, temporadas, públicos, servicios, talento, equipamiento, sostenibilidad, emergencias, riesgos, requisitos legales y alistamiento)",
+          "prioridad": "prioridad: alta",
+          "puntos": 8,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-14.5",
+          "titulo": "Como operador quiero publicar un recorrido solo cuando esté completo",
+          "criterios": "Nace en BORRADOR; **Publicar** exige las 3 fichas, ≥1 tarifa y ≥1 estación; avance de alistamiento en %",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-14.6",
+          "titulo": "Como visitante quiero conocer y cotizar recorridos",
+          "criterios": "Sitio **Naturaleza**: portafolio con búsqueda y orden, ficha pública (sin secciones privadas), cotizador que valida el tamaño del grupo y muestra total y anticipo",
+          "prioridad": "prioridad: alta",
+          "puntos": 5,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-14.7",
+          "titulo": "Como operador quiero validar los instrumentos diligenciados",
+          "criterios": "Diligenciamientos con declaración de veracidad; **Validar** exige una persona distinta de quien elaboró",
+          "prioridad": "prioridad: alta",
+          "puntos": 2,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-14.8",
+          "titulo": "Como equipo quiero los mismos permisos en la API y en Supabase",
+          "criterios": "Permisos `turismo.gestionar` (operador y admin) y `turismo.catalogos` (admin), equivalentes a las políticas RLS; errores de la BD traducidos al formato SIGOT",
+          "prioridad": "prioridad: alta",
+          "puntos": 2,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-14.9",
+          "titulo": "Como equipo quiero pruebas del módulo",
+          "criterios": "48 pruebas: seguridad, CRUD, reglas, panel y formularios oficiales (`backend/tests/turismo/`)",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-14.10",
+          "titulo": "Como PST quiero diligenciar en la web el **Formulario de Portafolio FRM-POR-MV-02** igual al de Word",
+          "criterios": "Encabezado con código y versión, bloques A–D y preguntas 1–20 con sus casillas; se guarda en una sola transacción en prestador, respaldos, canales, recorrido, momentos, servicios, tarifas, ofertas, fotos y diligenciamiento; borrador o «diligenciado» según la declaración de veracidad; validación en frontend y API; imprimible/PDF (`/panel/turismo/formularios/portafolio`)",
+          "prioridad": "prioridad: alta",
+          "puntos": 5,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-14.11",
+          "titulo": "Como PST quiero diligenciar en la web la **Ficha Técnica FT-TN-MV-01** igual a la de Word",
+          "criterios": "Secciones 1–6: identificación y aliados, caracterización y capacidad de carga, tabla de estaciones del guion, logística y talento, matriz de riesgos A/M/B con medidas sugeridas, requisitos legales, directorio de emergencia, sostenibilidad, tarifas por grupo, políticas y alistamiento; deja el recorrido listo para publicar (`/panel/turismo/formularios/ficha-tecnica`)",
+          "prioridad": "prioridad: alta",
+          "puntos": 5,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-14.12",
+          "titulo": "Como equipo quiero el proyecto enfocado en el **Valle del Cauca**",
+          "criterios": "Datos demo regionales (Cali, Juanchaco y Ladrilleros, San Cipriano, Ginebra, Buga, Lago Calima, El Cerrito, Roldanillo, Farallones, Madrevieja Videles), textos del sitio y los 42 municipios del Valle con código DANE (`backend/scripts/valle_del_cauca_territorio.sql`, idempotente)",
+          "prioridad": "prioridad: media",
+          "puntos": 4,
+          "estado": "hecho"
+        }
+      ],
+      "sprint": 5,
+      "etiquetas": [
+        "area: turismo",
+        "area: base de datos"
+      ]
+    },
+    {
+      "numero": 15,
+      "titulo": "DevOps: contenedores, integración y despliegue continuos, gestión Scrum",
+      "historias": [
+        {
+          "codigo": "HU-15.1",
+          "titulo": "Como desarrollador quiero levantar todo el entorno con Docker Compose",
+          "criterios": "`docker-compose.yml` (desarrollo: PostgreSQL 16 + API con recarga + Vite) y `docker-compose.prod.yml` (imágenes finales: Gunicorn y Nginx); `backend/Dockerfile` y `frontend/Dockerfile` multi-etapa; la BD se prepara sola (`docker/entrypoint.sh`). **Falta:** verlo correr en GitHub Actions o en WSL",
+          "prioridad": "prioridad: alta",
+          "puntos": 5,
+          "estado": "en-progreso"
+        },
+        {
+          "codigo": "HU-15.2",
+          "titulo": "Como equipo quiero validar el código con linters",
+          "criterios": "Ruff (`backend/ruff.toml`: errores, estilo, imports, bugbear, Django) y ESLint 9 (`frontend/eslint.config.js`: React y hooks); 0 hallazgos",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-15.3",
+          "titulo": "Como equipo quiero pruebas automáticas con reportes",
+          "criterios": "pytest + pytest-cov (110 pruebas, 91 % de cobertura, reporte JUnit y XML) y Vitest en el frontend (15 pruebas)",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "hecho"
+        },
+        {
+          "codigo": "HU-15.4",
+          "titulo": "Como equipo quiero un pipeline CI/CD",
+          "criterios": "`.github/workflows/ci-cd.yml`: linter → pruebas → Docker Compose → GHCR → Render → verificación de salud; artefactos con reportes y resumen en cada ejecución. **Falta:** primer push a GitHub",
+          "prioridad": "prioridad: alta",
+          "puntos": 5,
+          "estado": "en-progreso"
+        },
+        {
+          "codigo": "HU-15.5",
+          "titulo": "Como equipo quiero publicar las imágenes en GHCR",
+          "criterios": "`ghcr.io/<usuario>/sigot-api` y `sigot-web` con etiquetas `latest` y `sha-<commit>` desde el pipeline. **Falta:** primer push a `main`",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "pendiente"
+        },
+        {
+          "codigo": "HU-15.6",
+          "titulo": "Como evaluador quiero el entorno de producción en Render",
+          "criterios": "`render.yaml`: `sigot-api` (imagen de GHCR) y `sigot-web` (sitio estático); despliegue por deploy hooks solo si pasan las pruebas. **Falta:** crear el Blueprint y los secretos",
+          "prioridad": "prioridad: alta",
+          "puntos": 5,
+          "estado": "pendiente"
+        },
+        {
+          "codigo": "HU-15.7",
+          "titulo": "Como Scrum Master quiero gestionar el proyecto en GitHub Projects",
+          "criterios": "Workflow `gestion-proyecto.yml` crea etiquetas, sprints (milestones), épicas e historias como issues con sub-issues; plantillas de issues y PR; guía del tablero en `docs/scrum/GITHUB_PROJECTS.md`",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "en-progreso"
+        },
+        {
+          "codigo": "HU-15.8",
+          "titulo": "Como Product Owner quiero la documentación Scrum",
+          "criterios": "`docs/scrum/`: roles, plan de sprints, actas de planeación, revisión y retrospectiva por sprint, registro de reuniones y acuerdos",
+          "prioridad": "prioridad: alta",
+          "puntos": 3,
+          "estado": "hecho"
+        }
+      ],
+      "sprint": 6,
+      "etiquetas": [
+        "area: devops",
+        "scrum"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# Dependencias para pruebas y linter (CI de GitHub Actions y contenedor de desarrollo)
+-r requirements.txt
+pytest==9.2.0
+pytest-django==4.14.0
+pytest-cov==7.0.0
+ruff==0.14.0
