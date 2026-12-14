@@ -20,7 +20,6 @@ PERMISOS = {
     "capacitaciones.gestionar": "Administrar capacitaciones, participantes y asistencia",
     "capacitaciones.inscribirse": "Inscribirse en capacitaciones",
     "reportes.ver": "Consultar reportes y estadísticas",
-    "chatbot.gestionar": "Administrar las preguntas frecuentes del chatbot",
     "turismo.gestionar": "Gestionar prestadores y recorridos de turismo de naturaleza (Madrevieja Videles)",
     "turismo.catalogos": "Administrar los catálogos y la división territorial del módulo de turismo",
 }

@@ -1,6 +1,6 @@
 # Modelo de datos de SIGOT (esquema `public`)
 
-Diagrama entidad-relación de las 28 tablas de SIGOT, generado a partir de los modelos de Django (`backend/apps/*/models.py`). GitHub y VS Code (con la extensión *Markdown Preview Mermaid Support*) lo muestran como imagen.
+Diagrama entidad-relación de las 26 tablas de SIGOT, generado a partir de los modelos de Django (`backend/apps/*/models.py`). GitHub y VS Code (con la extensión *Markdown Preview Mermaid Support*) lo muestran como imagen.
 
 El modelo del módulo de turismo de naturaleza (esquema `turismo`, 58 tablas) está en [`diagrama_er_turismo.png`](diagrama_er_turismo.png).
 
@@ -346,26 +346,6 @@ erDiagram
         boolean asistio
         varchar observaciones
     }
-    CHATBOT_PREGUNTAFRECUENTE {
-        bigint id PK
-        timestamp creado
-        timestamp actualizado
-        varchar pregunta
-        text respuesta
-        varchar palabras_clave
-        varchar categoria
-        boolean activa
-        smallint orden
-    }
-    CHATBOT_CONVERSACIONCHATBOT {
-        bigint id PK
-        varchar sesion
-        int usuario_id FK
-        varchar mensaje
-        varchar intencion
-        text respuesta
-        timestamp fecha
-    }
     USUARIOS_ROL }o--o| USUARIOS_USUARIO : "rol"
     USUARIOS_USUARIO ||--|| USUARIOS_OPERADORTURISTICO : "usuario"
     DESTINOS_CATEGORIA }o--|| DESTINOS_DESTINO : "categoria"
@@ -412,5 +392,4 @@ erDiagram
     USUARIOS_USUARIO }o--o| CAPACITACIONES_CAPACITACION : "creada_por"
     CAPACITACIONES_CAPACITACION }o--|| CAPACITACIONES_PARTICIPANTE : "capacitacion"
     USUARIOS_USUARIO }o--|| CAPACITACIONES_PARTICIPANTE : "usuario"
-    USUARIOS_USUARIO }o--o| CHATBOT_CONVERSACIONCHATBOT : "usuario"
 ```

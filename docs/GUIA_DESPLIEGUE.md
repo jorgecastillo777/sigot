@@ -93,7 +93,7 @@ El job **Publicar imágenes en GHCR** crea dos paquetes: `ghcr.io/jorgecastillo7
 |---|---|
 | `DATABASE_URL` | URI del paso 1.3 |
 | `DEMO_PASSWORD` | Contraseña de los usuarios demo (mín. 8 caracteres, letras y números) |
-| `WHATSAPP_CONTACTO` | WhatsApp del chatbot, con indicativo y sin `+` |
+| `WHATSAPP_CONTACTO` | WhatsApp general de atención (respaldo si el operador no tiene uno), con indicativo y sin `+` |
 
 Las de Cloudinary, Brevo y Wompi pueden quedar vacías.
 

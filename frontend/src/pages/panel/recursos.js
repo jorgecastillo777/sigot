@@ -3,7 +3,7 @@
  * Cada recurso define su endpoint, permiso requerido, columnas de la tabla, campos del formulario con
  * sus validaciones y acciones adicionales. La página Gestion.jsx construye la interfaz a partir de esto.
  */
-import { BedDouble, CalendarRange, FileText, FolderTree, Hotel, Luggage, MapPin, MessageSquareText, Mountain, Percent, ShieldCheck, UserCog, Users } from "lucide-react";
+import { BedDouble, CalendarRange, FileText, FolderTree, Hotel, Luggage, MapPin, Mountain, Percent, ShieldCheck, UserCog, Users } from "lucide-react";
 
 import api, { descargarArchivo } from "../../api/cliente";
 import { hoyISO } from "../../utils/formato";
@@ -283,18 +283,6 @@ export const RECURSOS = {
       { nombre: "descripcion", etiqueta: "Descripción", tipo: "textarea", requerido: true, ancho: "completo" },
     ],
     acciones: [{ texto: "Asistencia", icono: Users, ruta: (f) => `/panel/capacitaciones/${f.id}` }],
-  },
-  preguntas: {
-    clave: "preguntas", titulo: "Chatbot: preguntas", singular: "pregunta frecuente", femenino: true, endpoint: "/chatbot/preguntas/", permiso: "chatbot.gestionar", icono: MessageSquareText,
-    columnas: [{ campo: "pregunta", titulo: "Pregunta" }, { campo: "categoria", titulo: "Categoría" }, { campo: "activa", titulo: "Activa", ...SI_NO }],
-    campos: [
-      { nombre: "pregunta", etiqueta: "Pregunta", requerido: true, max: 200, ancho: "completo" },
-      { nombre: "respuesta", etiqueta: "Respuesta del chatbot", tipo: "textarea", requerido: true, ancho: "completo" },
-      { nombre: "palabras_clave", etiqueta: "Palabras clave (separadas por coma)", requerido: true, max: 300, ancho: "completo", ayuda: "Ej: cancelar, cancelación, reembolso" },
-      { nombre: "categoria", etiqueta: "Categoría", max: 60 },
-      { nombre: "orden", etiqueta: "Orden", tipo: "number", min: 0, inicial: 0 },
-      { nombre: "activa", etiqueta: "Activa", tipo: "checkbox", inicial: true },
-    ],
   },
   usuarios: {
     clave: "usuarios", titulo: "Usuarios", singular: "usuario", endpoint: "/usuarios/", permiso: "usuarios.gestionar", icono: UserCog, sinEliminar: true,

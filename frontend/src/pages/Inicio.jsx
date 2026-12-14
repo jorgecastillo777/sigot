@@ -113,7 +113,7 @@ export default function Inicio() {
             [MapPinned, "Itinerarios claros", "Cada paquete muestra hoteles, actividades y horarios día a día."],
             [CreditCard, "Pago en línea", "Tarjeta, PSE o Nequi a través de una pasarela segura."],
             [ShieldCheck, "Viaja asegurado", "Agrega un seguro de viaje a cada viajero al reservar."],
-            [Headset, "Asesoría por WhatsApp", "Nuestro asistente virtual te conecta con un asesor."],
+            [Headset, "Asesoría por WhatsApp", "Escribe al operador directamente desde cada paquete o reserva."],
           ].map(([Icono, titulo, texto]) => (
             <div key={titulo} className="rounded-2xl bg-slate-50 p-6">
               <Icono className="mb-3 size-8 text-teal-700" />

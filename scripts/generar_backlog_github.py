@@ -41,9 +41,9 @@ SPRINTS = [
     },
     {
         "numero": 4,
-        "titulo": "Sprint 4 - Capacitaciones, reportes y chatbot",
+        "titulo": "Sprint 4 - Capacitaciones y reportes",
         "epicas": [9, 10, 11],
-        "objetivo": "Capacitaciones con asistencia, reportes PDF/Excel y asistente virtual.",
+        "objetivo": "Capacitaciones con asistencia y reportes PDF/Excel (el chatbot se retiró del alcance).",
     },
     {
         "numero": 5,

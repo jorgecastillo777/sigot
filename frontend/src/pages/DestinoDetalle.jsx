@@ -83,7 +83,7 @@ export default function DestinoDetalle() {
                 ))}
               </div>
             ) : (
-              !paquetes.cargando && <Vacio titulo="Aún no hay paquetes para este destino" texto="Pregúntale a nuestro asistente virtual por opciones similares." />
+              !paquetes.cargando && <Vacio titulo="Aún no hay paquetes para este destino" texto="Explora otros destinos del Valle del Cauca mientras los operadores publican nuevas salidas." />
             )}
           </>
         )}

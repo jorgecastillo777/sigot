@@ -115,14 +115,17 @@ jobs:
                   await github.request("POST /repos/{owner}/{repo}/issues/{issue_number}/sub_issues",
                     { owner, repo, issue_number: padre.number, sub_issue_id: issue.id });
                 }
-                if (process.env.CERRAR === "true" && h.estado === "hecho" && issue.state === "open") {
-                  await github.rest.issues.update({ owner, repo, issue_number: issue.number, state: "closed", state_reason: "completed" });
+                if (process.env.CERRAR === "true" && issue.state === "open" && ["hecho", "descartado"].includes(h.estado)) {
+                  const razon = h.estado === "hecho" ? "completed" : "not_planned"; // descartado = retirado por el PO
+                  await github.rest.issues.update({ owner, repo, issue_number: issue.number, state: "closed", state_reason: razon });
                   resumen.cerradas++;
                 }
               }
               const abiertas = epica.historias.some((h) => h.estado !== "hecho" && h.estado !== "descartado");
               if (process.env.CERRAR === "true" && !abiertas && padre.state === "open") {
-                await github.rest.issues.update({ owner, repo, issue_number: padre.number, state: "closed", state_reason: "completed" });
+                const retirada = epica.historias.every((h) => h.estado === "descartado");
+                await github.rest.issues.update({ owner, repo, issue_number: padre.number, state: "closed",
+                  state_reason: retirada ? "not_planned" : "completed" });
               }
             }
 

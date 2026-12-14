@@ -1,11 +1,11 @@
-# Sprint 4 - Capacitaciones, reportes y chatbot
+# Sprint 4 - Capacitaciones y reportes
 
 > Complete los campos entre corchetes `[ ]` con los datos reales del equipo. El backlog del sprint, los puntos
 > y el estado del incremento ya salen del backlog del proyecto.
 
 | Dato | Valor |
 |---|---|
-| Milestone en GitHub | Sprint 4 - Capacitaciones, reportes y chatbot |
+| Milestone en GitHub | Sprint 4 - Capacitaciones y reportes |
 | Fechas | [inicio] a [fin] (2 semanas) |
 | Product Owner | [nombre] |
 | Scrum Master | [nombre] |
@@ -17,7 +17,7 @@
 
 - **Fecha y duración:** [fecha] · [duración]
 - **Asistentes:** [nombres]
-- **Objetivo del sprint:** Capacitaciones con asistencia, reportes PDF/Excel y asistente virtual.
+- **Objetivo del sprint:** Capacitaciones con asistencia y reportes PDF/Excel (el chatbot se retiró del alcance).
 - **Capacidad del equipo:** [horas o puntos disponibles]
 - **Puntos comprometidos:** 45
 
@@ -37,11 +37,11 @@
 | HU-10.6 | Como admin quiero estadísticas de actividades | 2 | | ✅ Hecho |
 | HU-10.7 | Como admin quiero exportar a PDF y Excel | 5 | | ✅ Hecho |
 | HU-10.8 | Como operador quiero los reportes de mis paquetes | 2 | | ✅ Hecho |
-| HU-11.1 | Como admin quiero administrar preguntas frecuentes | 2 | | ✅ Hecho |
-| HU-11.2 | Como visitante quiero preguntar al chatbot | 3 | | ✅ Hecho |
-| HU-11.3 | Como visitante quiero información de destinos, paquetes y precios | 5 | | ✅ Hecho |
-| HU-11.4 | Como visitante quiero contactar por WhatsApp | 1 | | ✅ Hecho |
-| HU-11.5 | Como visitante quiero respuestas rápidas | 1 | | ✅ Hecho |
+| HU-11.1 | Como admin quiero administrar preguntas frecuentes | 2 | | ⛔ Descartado |
+| HU-11.2 | Como visitante quiero preguntar al chatbot | 3 | | ⛔ Descartado |
+| HU-11.3 | Como visitante quiero información de destinos, paquetes y precios | 5 | | ⛔ Descartado |
+| HU-11.4 | Como visitante quiero contactar por WhatsApp | 1 | | ⛔ Descartado |
+| HU-11.5 | Como visitante quiero respuestas rápidas | 1 | | ⛔ Descartado |
 | HU-11.6 | Como admin quiero lenguaje natural con un LLM | 5 | | ⛔ Descartado |
 
 ### Riesgos e impedimentos identificados
@@ -79,6 +79,8 @@
 ---
 
 ## 5. Acuerdos del equipo
+
+> **Cambio de alcance (14/12/2026):** el Product Owner retiró la ÉPICA 11 (chatbot) porque ya no es requisito para la continuación del proyecto. Sus historias pasan a ⛔ y se cierran en GitHub como *not planned*.
 
 | # | Acuerdo | Responsable | Fecha límite |
 |---|---|---|---|

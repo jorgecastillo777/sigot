@@ -12,7 +12,6 @@ Guía corta para usar la plataforma según su rol. Los usuarios de prueba y su c
 | Ver promociones | **Ofertas** | Muestra el descuento, la vigencia y los días que quedan. |
 | Conocer recorridos de naturaleza | **Naturaleza** | Busque y ordene los recorridos de la Madrevieja Videles y abra uno para ver su guion, sus momentos destacados y sus condiciones. |
 | Cotizar un recorrido | Detalle del recorrido → **Cotiza tu grupo** | Escriba el número de visitantes. Verá el valor por persona, el total y el anticipo. |
-| Resolver dudas | Botón **Asistente** (abajo a la derecha) | Responde preguntas frecuentes y ofrece contacto por WhatsApp. |
 | Crear una cuenta | **Registrarse** | Elija **Cliente** u **Operador turístico**. El operador debe esperar la aprobación del administrador. |
 
 ## 2. Cliente
@@ -55,7 +54,6 @@ Tiene todo lo del operador, para todas las empresas, y además:
 | Definir qué puede hacer cada rol | **Panel → Roles y permisos**: marque los permisos y pulse **Guardar permisos** |
 | Destinos, categorías y seguros | **Gestión** |
 | Capacitaciones y asistencia | **Gestión → Gestionar capacitaciones** para crearlas; en **Panel → Capacitaciones** inscriba participantes y marque la asistencia |
-| Preguntas del chatbot | **Gestión → Chatbot: preguntas** |
 | Catálogos de turismo (24), división territorial e instrumentos | **Panel → Turismo de naturaleza** → tarjeta **Catálogos** |
 
 ## Mensajes frecuentes

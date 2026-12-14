@@ -82,7 +82,6 @@ INSTALLED_APPS = [
     "apps.capacitaciones",
     "apps.reportes",
     "apps.turismo",
-    "apps.chatbot",
 ]
 
 MIDDLEWARE = [
@@ -191,7 +190,7 @@ REST_FRAMEWORK = {
     "DEFAULT_SCHEMA_CLASS": "drf_spectacular.openapi.AutoSchema",
     "EXCEPTION_HANDLER": "apps.comun.exceptions.manejador_excepciones",
     "COERCE_DECIMAL_TO_STRING": False,
-    "DEFAULT_THROTTLE_RATES": {"auth": "10/min", "chatbot": "30/min"},
+    "DEFAULT_THROTTLE_RATES": {"auth": "10/min"},
 }
 
 SIMPLE_JWT = {

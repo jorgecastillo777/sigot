@@ -1,7 +1,6 @@
 import { lazy, Suspense, useEffect } from "react";
 import { Route, Routes, useLocation } from "react-router";
 
-import Chatbot from "./components/Chatbot";
 import RutaProtegida from "./components/RutaProtegida";
 import { Cargando } from "./components/ui";
 import LayoutPublico from "./layouts/LayoutPublico";
@@ -108,7 +107,6 @@ export default function App() {
           </Route>
         </Routes>
       </Suspense>
-      <Chatbot />
     </>
   );
 }

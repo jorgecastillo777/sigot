@@ -4,7 +4,7 @@
 
 [![CI/CD](https://github.com/jorgecastillo777/sigot/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/jorgecastillo777/sigot/actions/workflows/ci-cd.yml)
 
-Plataforma web con enfoque regional en el **Valle del Cauca** para que operadores turísticos publiquen destinos, paquetes, ofertas e itinerarios, y para que los viajeros reserven (individual o en grupo), contraten seguros y paguen en línea. Incluye reportes exportables a PDF/Excel, capacitaciones con control de asistencia, un asistente virtual (chatbot) con contacto por WhatsApp y el módulo de **turismo de naturaleza Madrevieja Videles** (portafolio de prestadores y fichas técnicas de recorridos) sobre el modelo de base de datos v2 en Supabase.
+Plataforma web con enfoque regional en el **Valle del Cauca** para que operadores turísticos publiquen destinos, paquetes, ofertas e itinerarios, y para que los viajeros reserven (individual o en grupo), contraten seguros y paguen en línea. Incluye reportes exportables a PDF/Excel, capacitaciones con control de asistencia, contacto directo por WhatsApp con cada operador y el módulo de **turismo de naturaleza Madrevieja Videles** (portafolio de prestadores y fichas técnicas de recorridos) sobre el modelo de base de datos v2 en Supabase.
 
 ## Arquitectura
 
@@ -29,7 +29,7 @@ Plataforma web con enfoque regional en el **Valle del Cauca** para que operadore
 | Reportes | ReportLab (PDF) y openpyxl (Excel) |
 | Contenedores | Docker multi-etapa (`backend/Dockerfile`, `frontend/Dockerfile`) y Docker Compose (`docker-compose.yml` desarrollo, `docker-compose.prod.yml` producción) |
 | Despliegue | Imágenes en GHCR · API y frontend en Render (`render.yaml`) · Base de datos en Supabase |
-| Calidad | Linters Ruff y ESLint · 110 pruebas pytest sobre PostgreSQL (91 % de cobertura) y 15 pruebas Vitest · CI/CD con GitHub Actions |
+| Calidad | Linters Ruff y ESLint · 98 pruebas pytest sobre PostgreSQL (90 % de cobertura) y 15 pruebas Vitest · CI/CD con GitHub Actions |
 | Gestión | Scrum en GitHub Projects: sprints (milestones), épicas e historias (issues y sub-issues), etiquetas y actas (`docs/scrum/`) |
 
 ## Estructura del repositorio
@@ -38,7 +38,7 @@ Plataforma web con enfoque regional en el **Valle del Cauca** para que operadore
 sigot/
 ├─ backend/                # API Django
 │  ├─ apps/                # dominios: usuarios, destinos, paquetes, servicios, ofertas, itinerarios,
-│  │                       # reservas, seguros, pagos, capacitaciones, reportes, chatbot, turismo
+│  │                       # reservas, seguros, pagos, capacitaciones, reportes, turismo
 │  │                       # y comun (utilidades compartidas, permisos, PDF, correo, seed_demo)
 │  ├─ core/                # settings, urls, wsgi (+ PostgreSQL local para desarrollo)
 │  ├─ scripts/             # tareas/ops: build.sh (Render), script SQL del esquema turismo (Supabase) y territorio del Valle del Cauca
@@ -79,17 +79,17 @@ sigot/
 | 8 | Seguros | `apps/seguros` | Selección por viajero al reservar, Gestión de seguros |
 | 9 | Capacitaciones | `apps/capacitaciones` | Capacitaciones (inscripción e historial), Asistencia e inscripción de participantes por el administrador |
 | 10 | Reportes | `apps/reportes` | Resumen con gráficas, Reportes con exportación a PDF y Excel |
-| 11 | Chatbot | `apps/chatbot` | Asistente flotante en todas las páginas, Gestión de preguntas frecuentes |
+| 11 | ~~Chatbot~~ | — | **Retirado** por decisión del Product Owner (ya no es requisito). El contacto es por WhatsApp con cada operador. Ver ÉPICA 11 del backlog |
 | 12 | Turismo de naturaleza (modelo BD v2) | `apps/turismo` · `/api/v1/turismo/` ([`docs/API_TURISMO.md`](docs/API_TURISMO.md)) | Sitio: Naturaleza (portafolio con búsqueda y orden), ficha del recorrido con cotizador. Panel: Turismo de naturaleza (indicadores), prestadores con respaldos/oferta/fotos, personas, canales, recorridos con ficha técnica por pestañas (ubicación, caracterización, condición comercial, guion, tarifas, relaciones, riesgos y alistamiento), publicar/cambiar estado, diligenciamientos y su validación, entidades de emergencia, instrumentos, división territorial (los 42 municipios del Valle del Cauca) y 24 catálogos. **Formularios oficiales** con el formato de Word: Portafolio FRM-POR-MV-02 (bloques A–D) y Ficha técnica FT-TN-MV-01 (secciones 1–6), diligenciables, validados e imprimibles |
 
 ## Roles
 
 | Rol | Puede |
 |---|---|
-| Visitante (sin sesión) | Ver destinos, paquetes, ofertas, itinerarios y recorridos de naturaleza publicados (con cotizador); usar el chatbot; registrarse |
+| Visitante (sin sesión) | Ver destinos, paquetes, ofertas, itinerarios y recorridos de naturaleza publicados (con cotizador); registrarse |
 | Cliente | Todo lo anterior + reservar, pagar en línea, ver su historial, inscribirse en capacitaciones |
 | Operador turístico | Gestionar sus paquetes, salidas, hoteles, actividades, ofertas e itinerarios; administrar sus reservas y registrarlas a nombre de un cliente; generar cotizaciones y convertirlas en reservas; ver sus reportes; gestionar prestadores, recorridos y fichas técnicas de turismo de naturaleza (permiso `turismo.gestionar`). Requiere aprobación del administrador |
-| Administrador | Todo el sistema: usuarios, aprobación de operadores, destinos, categorías, seguros, capacitaciones (incluida la inscripción de participantes), chatbot, reportes globales y los catálogos y la división territorial de turismo (`turismo.catalogos`) |
+| Administrador | Todo el sistema: usuarios, aprobación de operadores, destinos, categorías, seguros, capacitaciones (incluida la inscripción de participantes), reportes globales y los catálogos y la división territorial de turismo (`turismo.catalogos`) |
 
 ## Ejecución local (Windows · PowerShell)
 
@@ -138,7 +138,7 @@ La aplicación queda en http://localhost:5173.
 
 ### Usuarios de demostración
 
-`seed_demo` crea datos de prueba del **Valle del Cauca**: 10 destinos (Cali, Juanchaco y Ladrilleros, San Cipriano, Ginebra, Buga, Lago Calima, El Cerrito, Roldanillo, Farallones de Cali y Madrevieja Videles), 10 paquetes con salidas e itinerarios, hoteles, actividades, ofertas, seguros, reservas, cotizaciones, capacitaciones y preguntas del chatbot. En local, con `DEBUG=True` y `DEMO_PASSWORD` vacío, la contraseña de todos es `Sigot2026*`. En Render es el valor que usted ponga en `DEMO_PASSWORD`.
+`seed_demo` crea datos de prueba del **Valle del Cauca**: 10 destinos (Cali, Juanchaco y Ladrilleros, San Cipriano, Ginebra, Buga, Lago Calima, El Cerrito, Roldanillo, Farallones de Cali y Madrevieja Videles), 10 paquetes con salidas e itinerarios, hoteles, actividades, ofertas, seguros, reservas, cotizaciones y capacitaciones. En local, con `DEBUG=True` y `DEMO_PASSWORD` vacío, la contraseña de todos es `Sigot2026*`. En Render es el valor que usted ponga en `DEMO_PASSWORD`.
 
 | Rol | Correo |
 |---|---|
@@ -225,7 +225,7 @@ Mientras no configure Wompi, el botón "Pagar en línea" muestra el aviso "La pa
 | `FRONTEND_URL` | URL del sitio (enlaces de correos y retorno de Wompi) |
 | `CORS_ALLOWED_ORIGINS` / `CORS_ALLOWED_ORIGIN_REGEXES` | Orígenes que pueden llamar a la API |
 | `DEMO_PASSWORD` | Contraseña de los usuarios de demostración |
-| `WHATSAPP_CONTACTO` | WhatsApp general del chatbot, con indicativo y sin `+` (ej. 573001234567) |
+| `WHATSAPP_CONTACTO` | WhatsApp general de atención (se usa si el operador no tiene uno), con indicativo y sin `+` (ej. 573001234567) |
 | `CLOUDINARY_URL` | Almacenamiento de imágenes |
 | `BREVO_API_KEY`, `DEFAULT_FROM_EMAIL` | Envío de correos |
 | `WOMPI_*` | Llaves de la pasarela (ambiente de pruebas) |
@@ -252,7 +252,7 @@ Mientras no configure Wompi, el botón "Pagar en línea" muestra el aviso "La pa
 | `BACKLOG_SIGOT.md` | Análisis inicial, arquitectura y backlog de planeación |
 | `API_TURISMO.md` | Endpoints, permisos y reglas del módulo de turismo |
 | `diagrama_er_turismo.png` / `.svg` | Diagrama entidad-relación del esquema `turismo` (58 tablas) |
-| `MODELO_DATOS_SIGOT.md` | Diagrama entidad-relación de las 28 tablas de SIGOT (Mermaid) |
+| `MODELO_DATOS_SIGOT.md` | Diagrama entidad-relación de las 26 tablas de SIGOT (Mermaid) |
 | `CASOS_DE_USO.md` | Actores, diagrama y especificación de los casos de uso |
 | `MANUAL_USUARIO.md` | Guía de uso por rol: visitante, cliente, operador y administrador |
 | `GUIA_DESPLIEGUE.md` | Paso a paso GitHub → GHCR → Render + Supabase, con verificación y solución de problemas |

@@ -122,13 +122,13 @@
     },
     {
       "numero": 4,
-      "titulo": "Sprint 4 - Capacitaciones, reportes y chatbot",
+      "titulo": "Sprint 4 - Capacitaciones y reportes",
       "epicas": [
         9,
         10,
         11
       ],
-      "objetivo": "Capacitaciones con asistencia, reportes PDF/Excel y asistente virtual."
+      "objetivo": "Capacitaciones con asistencia y reportes PDF/Excel (el chatbot se retiró del alcance)."
     },
     {
       "numero": 5,
@@ -529,7 +529,7 @@
         {
           "codigo": "HU-05.4",
           "titulo": "Como usuario quiero consultar el itinerario",
-          "criterios": "Línea de tiempo por día en el detalle del paquete y botón **Imprimir** (la impresión oculta el menú, el pie y el chatbot)",
+          "criterios": "Línea de tiempo por día en el detalle del paquete y botón **Imprimir** (la impresión oculta el menú y el pie)",
           "prioridad": "prioridad: alta",
           "puntos": 2,
           "estado": "hecho"
@@ -814,7 +814,7 @@
     },
     {
       "numero": 11,
-      "titulo": "Chatbot (Módulo 11)",
+      "titulo": "Chatbot (Módulo 11) · ⛔ RETIRADA",
       "historias": [
         {
           "codigo": "HU-11.1",
@@ -822,7 +822,7 @@
           "criterios": "\"Chatbot: preguntas\" con palabras clave, categoría y orden",
           "prioridad": "prioridad: alta",
           "puntos": 2,
-          "estado": "hecho"
+          "estado": "descartado"
         },
         {
           "codigo": "HU-11.2",
@@ -830,7 +830,7 @@
           "criterios": "Burbuja en todas las páginas; responde por intenciones y FAQ; conversaciones guardadas",
           "prioridad": "prioridad: alta",
           "puntos": 3,
-          "estado": "hecho"
+          "estado": "descartado"
         },
         {
           "codigo": "HU-11.3",
@@ -838,7 +838,7 @@
           "criterios": "Consulta la BD en vivo y responde con tarjetas y enlaces",
           "prioridad": "prioridad: alta",
           "puntos": 5,
-          "estado": "hecho"
+          "estado": "descartado"
         },
         {
           "codigo": "HU-11.4",
@@ -846,7 +846,7 @@
           "criterios": "Enlace `wa.me` con mensaje prellenado",
           "prioridad": "prioridad: alta",
           "puntos": 1,
-          "estado": "hecho"
+          "estado": "descartado"
         },
         {
           "codigo": "HU-11.5",
@@ -854,7 +854,7 @@
           "criterios": "Sugerencias en botones",
           "prioridad": "prioridad: media",
           "puntos": 1,
-          "estado": "hecho"
+          "estado": "descartado"
         },
         {
           "codigo": "HU-11.6",
@@ -943,7 +943,7 @@
         {
           "codigo": "HU-13.1",
           "titulo": "Pruebas funcionales del backend",
-          "criterios": "**110 pruebas pytest pasan sobre PostgreSQL (cobertura 91 %) + 15 pruebas Vitest del frontend** (usuarios 9, catálogo 8, reservas 12, pagos 6, capacitaciones 5, reportes 10, chatbot 12, turismo 48)",
+          "criterios": "**98 pruebas pytest pasan sobre PostgreSQL (cobertura 90 %) + 15 pruebas Vitest del frontend** (usuarios 9, catálogo 8, reservas 12, pagos 6, capacitaciones 5, reportes 10, turismo 48)",
           "prioridad": "prioridad: alta",
           "puntos": 3,
           "estado": "hecho"
@@ -1100,7 +1100,7 @@
         {
           "codigo": "HU-15.3",
           "titulo": "Como equipo quiero pruebas automáticas con reportes",
-          "criterios": "pytest + pytest-cov (110 pruebas, 91 % de cobertura, reporte JUnit y XML) y Vitest en el frontend (15 pruebas)",
+          "criterios": "pytest + pytest-cov (98 pruebas, 90 % de cobertura, reporte JUnit y XML) y Vitest en el frontend (15 pruebas)",
           "prioridad": "prioridad: alta",
           "puntos": 3,
           "estado": "hecho"
@@ -1116,7 +1116,7 @@
         {
           "codigo": "HU-15.5",
           "titulo": "Como equipo quiero publicar las imágenes en GHCR",
-          "criterios": "`ghcr.io/<usuario>/sigot-api` y `sigot-web` con etiquetas `latest` y `sha-<commit>` desde el pipeline. **Falta:** primer push a `main`",
+          "criterios": "`ghcr.io/jorgecastillo777/sigot-api` y `sigot-web` con etiquetas `latest` y `sha-<commit>` desde el pipeline. **Falta:** primer push a `main`",
           "prioridad": "prioridad: alta",
           "puntos": 3,
           "estado": "pendiente"

@@ -9,7 +9,7 @@
 
 ```mermaid
 flowchart LR
-  V([Visitante]) --- CU01 & CU02 & CU03 & CU04 & CU05 & CU06
+  V([Visitante]) --- CU01 & CU02 & CU03 & CU04 & CU06
   C([Cliente]) --- CU07 & CU08 & CU09 & CU10 & CU11
   O([Operador]) --- CU12 & CU13 & CU14 & CU15 & CU16 & CU17a & CU17 & CU18
   A([Administrador]) --- CU19 & CU20 & CU21 & CU22 & CU23 & CU24
@@ -18,7 +18,6 @@ flowchart LR
   CU02[Ver ofertas vigentes]
   CU03[Consultar recorridos de naturaleza]
   CU04[Cotizar un recorrido]
-  CU05[Usar el chatbot]
   CU06[Registrarse]
   CU07[Reservar un paquete con viajeros]
   CU08[Agregar seguros de viaje]
@@ -62,4 +61,4 @@ flowchart LR
 | CU-23 | Administrar catálogos de turismo | Administrador | 1. Elige uno de los 24 catálogos o la división territorial. 2. Crea, edita o desactiva registros. | El código va en MAYÚSCULAS y es único. No se borra un registro en uso (la BD responde 409). | `/panel/turismo` |
 | CU-24 | Reportes | Administrador, Operador | 1. Filtra por fechas. 2. Ve las gráficas. 3. Exporta a PDF o Excel. | El operador solo ve los datos de su empresa. | `/panel/reportes` |
 
-Los demás casos (CU-02, 05, 08, 10, 11, 13, 14, 18, 21 y 22) siguen el mismo patrón: listar, crear, editar y eliminar con validación en el frontend y en la API. Su detalle está en el [backlog final](BACKLOG_FINAL_SIGOT.md).
+El CU-05 (usar el chatbot) se retiró por decisión del Product Owner. Los demás casos (CU-02, 08, 10, 11, 13, 14, 18, 21 y 22) siguen el mismo patrón: listar, crear, editar y eliminar con validación en el frontend y en la API. Su detalle está en el [backlog final](BACKLOG_FINAL_SIGOT.md).

@@ -20,12 +20,12 @@
 | 8 Seguros | 8 | 4 | 4 | 0 | 0 | 0 |
 | 9 Capacitaciones | 9 | 4 | 4 | 0 | 0 | 0 |
 | 10 Reportes | 10 | 8 | 8 | 0 | 0 | 0 |
-| 11 Chatbot | 11 | 6 | 5 | 0 | 0 | 1 |
+| 11 Chatbot (retirado) | 11 | 6 | 0 | 0 | 0 | 6 |
 | 12 Interfaz y experiencia | — | 7 | 7 | 0 | 0 | 0 |
 | 13 Calidad y documentación | — | 3 | 3 | 0 | 0 | 0 |
 | 14 Turismo de naturaleza (BD v2) | 12 | 12 | 12 | 0 | 0 | 0 |
 | 15 DevOps (Docker, CI/CD, GHCR, Render, Scrum) | — | 8 | 3 | 3 | 2 | 0 |
-| **Total** (301 pts) | | **105** | **96** | **4** | **4** | **1** |
+| **Total** (284 pts vigentes) | | **105** | **91** | **4** | **4** | **6** |
 
 Todo el código está terminado. Lo abierto (🟡 y ⏳) son acciones del equipo con sus propias cuentas: subir a GitHub (activa el pipeline, GHCR y la creación del tablero), desplegar en Render y crear las cuentas externas.
 
@@ -35,14 +35,14 @@ Los permisos se guardan por rol en la base de datos (`backend/apps/usuarios/perm
 
 | Permiso | Admin | Operador | Cliente | Visitante |
 |---|---|---|---|---|
-| Ver destinos, paquetes, ofertas y usar el chatbot | ✅ | ✅ | ✅ | ✅ |
+| Ver destinos, paquetes y ofertas | ✅ | ✅ | ✅ | ✅ |
 | `usuarios.gestionar` (usuarios, roles, aprobar operadores) | ✅ | — | — | — |
 | `destinos.gestionar` (destinos y categorías) | ✅ | — | — | — |
 | `servicios.gestionar` (hoteles, tarifas, actividades) | ✅ | ✅ propios | — | — |
 | `paquetes.gestionar`, `ofertas.gestionar`, `itinerarios.gestionar` | ✅ | ✅ propios | — | — |
 | `reservas.gestionar`, `cotizaciones.gestionar` | ✅ | ✅ de sus paquetes | — | — |
 | `reservas.crear` (reservar y pagar en línea) | ✅ | — | ✅ | — |
-| `seguros.gestionar`, `capacitaciones.gestionar`, `chatbot.gestionar` | ✅ | — | — | — |
+| `seguros.gestionar`, `capacitaciones.gestionar` | ✅ | — | — | — |
 | `capacitaciones.inscribirse` | ✅ | ✅ | ✅ | — |
 | `reportes.ver` | ✅ globales | ✅ de su empresa | — | — |
 | `turismo.gestionar` (prestadores, recorridos, ficha técnica, diligenciamientos) | ✅ | ✅ | — | — |
@@ -124,7 +124,7 @@ Los permisos se guardan por rol en la base de datos (`backend/apps/usuarios/perm
 | HU-05.1 | Como operador quiero crear el itinerario de un paquete | El editor genera los días según la duración (`/panel/paquetes/:id/itinerario`) | M | 3 | ✅ |
 | HU-05.2 | Como operador quiero organizar actividades por día y horario | Ítems con hora y duración; sin cruces de horario (validado en frontend y backend) | M | 5 | ✅ |
 | HU-05.3 | Como operador quiero asociar el hotel de cada noche | Solo hoteles, actividades y destinos del paquete | M | 1 | ✅ |
-| HU-05.4 | Como usuario quiero consultar el itinerario | Línea de tiempo por día en el detalle del paquete y botón **Imprimir** (la impresión oculta el menú, el pie y el chatbot) | M | 2 | ✅ |
+| HU-05.4 | Como usuario quiero consultar el itinerario | Línea de tiempo por día en el detalle del paquete y botón **Imprimir** (la impresión oculta el menú y el pie) | M | 2 | ✅ |
 
 ## ÉPICA 7 — Reservas, cotizaciones y pagos (Módulo 7)
 
@@ -175,15 +175,17 @@ Los permisos se guardan por rol en la base de datos (`backend/apps/usuarios/perm
 | HU-10.7 | Como admin quiero exportar a PDF y Excel | Botones PDF y XLSX funcionales; cada exportación queda en el historial | M | 5 | ✅ |
 | HU-10.8 | Como operador quiero los reportes de mis paquetes | Mismos reportes limitados a su empresa | S | 2 | ✅ |
 
-## ÉPICA 11 — Chatbot (Módulo 11)
+## ÉPICA 11 — Chatbot (Módulo 11) · ⛔ RETIRADA
+
+> **Retirado del alcance por decisión del Product Owner (14/12/2026):** el chatbot ya no hace parte de los requisitos para la continuación del proyecto. Se eliminó del código (app, widget, panel, permiso `chatbot.gestionar` y datos demo) y la migración `usuarios/0004_retirar_chatbot` borra sus tablas. El contacto con los viajeros queda por WhatsApp directo con cada operador. Las historias se conservan como registro de la decisión.
 
 | ID | Historia | Criterios cumplidos / evidencia | Prio | Pts | Estado |
 |---|---|---|---|---|---|
-| HU-11.1 | Como admin quiero administrar preguntas frecuentes | "Chatbot: preguntas" con palabras clave, categoría y orden | M | 2 | ✅ |
-| HU-11.2 | Como visitante quiero preguntar al chatbot | Burbuja en todas las páginas; responde por intenciones y FAQ; conversaciones guardadas | M | 3 | ✅ |
-| HU-11.3 | Como visitante quiero información de destinos, paquetes y precios | Consulta la BD en vivo y responde con tarjetas y enlaces | M | 5 | ✅ |
-| HU-11.4 | Como visitante quiero contactar por WhatsApp | Enlace `wa.me` con mensaje prellenado | M | 1 | ✅ |
-| HU-11.5 | Como visitante quiero respuestas rápidas | Sugerencias en botones | S | 1 | ✅ |
+| HU-11.1 | Como admin quiero administrar preguntas frecuentes | "Chatbot: preguntas" con palabras clave, categoría y orden | M | 2 | ⛔ |
+| HU-11.2 | Como visitante quiero preguntar al chatbot | Burbuja en todas las páginas; responde por intenciones y FAQ; conversaciones guardadas | M | 3 | ⛔ |
+| HU-11.3 | Como visitante quiero información de destinos, paquetes y precios | Consulta la BD en vivo y responde con tarjetas y enlaces | M | 5 | ⛔ |
+| HU-11.4 | Como visitante quiero contactar por WhatsApp | Enlace `wa.me` con mensaje prellenado | M | 1 | ⛔ |
+| HU-11.5 | Como visitante quiero respuestas rápidas | Sugerencias en botones | S | 1 | ⛔ |
 | HU-11.6 | Como admin quiero lenguaje natural con un LLM | Decisión del equipo: chatbot por reglas + BD | C | 5 | ⛔ |
 
 ## ÉPICA 12 — Interfaz y experiencia
@@ -202,7 +204,7 @@ Los permisos se guardan por rol en la base de datos (`backend/apps/usuarios/perm
 
 | ID | Historia | Criterios cumplidos / evidencia | Prio | Pts | Estado |
 |---|---|---|---|---|---|
-| HU-13.1 | Pruebas funcionales del backend | **110 pruebas pytest pasan sobre PostgreSQL (cobertura 91 %) + 15 pruebas Vitest del frontend** (usuarios 9, catálogo 8, reservas 12, pagos 6, capacitaciones 5, reportes 10, chatbot 12, turismo 48) | M | 3 | ✅ |
+| HU-13.1 | Pruebas funcionales del backend | **98 pruebas pytest pasan sobre PostgreSQL (cobertura 90 %) + 15 pruebas Vitest del frontend** (usuarios 9, catálogo 8, reservas 12, pagos 6, capacitaciones 5, reportes 10, turismo 48) | M | 3 | ✅ |
 | HU-13.2 | Pruebas de seguridad | Acceso entre roles y entre operadores, privacidad de reservas, firma de Wompi; HTTPS, HSTS y cookies seguras en producción | M | 2 | ✅ |
 | HU-13.3 | Documentación | README (arquitectura, instalación, despliegue, variables), Swagger, [diagrama ER de SIGOT](MODELO_DATOS_SIGOT.md), [diagrama ER de turismo](diagrama_er_turismo.png), [casos de uso](CASOS_DE_USO.md), [manual de usuario](MANUAL_USUARIO.md) y [API de turismo](API_TURISMO.md) | M | 3 | ✅ |
 
@@ -229,7 +231,7 @@ Los permisos se guardan por rol en la base de datos (`backend/apps/usuarios/perm
 |---|---|---|---|---|---|
 | HU-15.1 | Como desarrollador quiero levantar todo el entorno con Docker Compose | `docker-compose.yml` (desarrollo: PostgreSQL 16 + API con recarga + Vite) y `docker-compose.prod.yml` (imágenes finales: Gunicorn y Nginx); `backend/Dockerfile` y `frontend/Dockerfile` multi-etapa; la BD se prepara sola (`docker/entrypoint.sh`). **Falta:** verlo correr en GitHub Actions o en WSL | M | 5 | 🟡 |
 | HU-15.2 | Como equipo quiero validar el código con linters | Ruff (`backend/ruff.toml`: errores, estilo, imports, bugbear, Django) y ESLint 9 (`frontend/eslint.config.js`: React y hooks); 0 hallazgos | M | 3 | ✅ |
-| HU-15.3 | Como equipo quiero pruebas automáticas con reportes | pytest + pytest-cov (110 pruebas, 91 % de cobertura, reporte JUnit y XML) y Vitest en el frontend (15 pruebas) | M | 3 | ✅ |
+| HU-15.3 | Como equipo quiero pruebas automáticas con reportes | pytest + pytest-cov (98 pruebas, 90 % de cobertura, reporte JUnit y XML) y Vitest en el frontend (15 pruebas) | M | 3 | ✅ |
 | HU-15.4 | Como equipo quiero un pipeline CI/CD | `.github/workflows/ci-cd.yml`: linter → pruebas → Docker Compose → GHCR → Render → verificación de salud; artefactos con reportes y resumen en cada ejecución. **Falta:** primer push a GitHub | M | 5 | 🟡 |
 | HU-15.5 | Como equipo quiero publicar las imágenes en GHCR | `ghcr.io/jorgecastillo777/sigot-api` y `sigot-web` con etiquetas `latest` y `sha-<commit>` desde el pipeline. **Falta:** primer push a `main` | M | 3 | ⏳ |
 | HU-15.6 | Como evaluador quiero el entorno de producción en Render | `render.yaml`: `sigot-api` (imagen de GHCR) y `sigot-web` (sitio estático); despliegue por deploy hooks solo si pasan las pruebas. **Falta:** crear el Blueprint y los secretos | M | 5 | ⏳ |

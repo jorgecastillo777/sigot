@@ -10,7 +10,7 @@ Sprints de 2 semanas (las fechas las fija el workflow **Gestión del proyecto** 
 | 1 | Usuarios, destinos y servicios | 1, 2, 3 | 17 | 41 | 41 |
 | 2 | Paquetes, ofertas e itinerarios | 4, 5, 6 | 15 | 40 | 40 |
 | 3 | Reservas, pagos y seguros | 7, 8 | 17 | 46 | 46 |
-| 4 | Capacitaciones, reportes y chatbot | 9, 10, 11 | 18 | 45 | 40 |
+| 4 | Capacitaciones y reportes (chatbot retirado) | 9, 10, 11 | 18 | 45 | 28 |
 | 5 | Turismo de naturaleza e interfaz | 12, 14 | 19 | 71 | 71 |
 | 6 | DevOps y despliegue | 15 | 8 | 30 | 9 |
 | **Total** | | | **105** | **301** | |
@@ -101,9 +101,9 @@ Velocidad de referencia: puntos hechos ÷ sprints cerrados. Use el gráfico **In
 | HU-08.2 | Como operador quiero asociar seguros a mis paquetes | 1 | ✅ Hecho |
 | HU-08.3 | Como cliente quiero elegir seguro por viajero | 2 | ✅ Hecho |
 | HU-08.4 | Como operador quiero ver los seguros de cada reserva | 1 | ✅ Hecho |
-### Sprint 4 - Capacitaciones, reportes y chatbot
+### Sprint 4 - Capacitaciones y reportes
 
-**Objetivo:** Capacitaciones con asistencia, reportes PDF/Excel y asistente virtual.
+**Objetivo:** Capacitaciones con asistencia y reportes PDF/Excel (el chatbot se retiró del alcance).
 
 | Historia | Descripción | Pts | Estado |
 |---|---|---|---|
@@ -119,11 +119,11 @@ Velocidad de referencia: puntos hechos ÷ sprints cerrados. Use el gráfico **In
 | HU-10.6 | Como admin quiero estadísticas de actividades | 2 | ✅ Hecho |
 | HU-10.7 | Como admin quiero exportar a PDF y Excel | 5 | ✅ Hecho |
 | HU-10.8 | Como operador quiero los reportes de mis paquetes | 2 | ✅ Hecho |
-| HU-11.1 | Como admin quiero administrar preguntas frecuentes | 2 | ✅ Hecho |
-| HU-11.2 | Como visitante quiero preguntar al chatbot | 3 | ✅ Hecho |
-| HU-11.3 | Como visitante quiero información de destinos, paquetes y precios | 5 | ✅ Hecho |
-| HU-11.4 | Como visitante quiero contactar por WhatsApp | 1 | ✅ Hecho |
-| HU-11.5 | Como visitante quiero respuestas rápidas | 1 | ✅ Hecho |
+| HU-11.1 | Como admin quiero administrar preguntas frecuentes | 2 | ⛔ Descartado |
+| HU-11.2 | Como visitante quiero preguntar al chatbot | 3 | ⛔ Descartado |
+| HU-11.3 | Como visitante quiero información de destinos, paquetes y precios | 5 | ⛔ Descartado |
+| HU-11.4 | Como visitante quiero contactar por WhatsApp | 1 | ⛔ Descartado |
+| HU-11.5 | Como visitante quiero respuestas rápidas | 1 | ⛔ Descartado |
 | HU-11.6 | Como admin quiero lenguaje natural con un LLM | 5 | ⛔ Descartado |
 ### Sprint 5 - Turismo de naturaleza e interfaz
 

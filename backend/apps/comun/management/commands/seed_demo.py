@@ -20,7 +20,6 @@ from django.utils import timezone
 from django.utils.text import slugify
 
 from apps.capacitaciones.models import Capacitacion, Participante
-from apps.chatbot.models import PreguntaFrecuente
 from apps.comun.utils import generar_codigo
 from apps.destinos.models import Categoria, Destino, ImagenDestino
 from apps.itinerarios.models import Itinerario, ItinerarioDia, ItinerarioItem
@@ -325,69 +324,6 @@ PAQUETES = [
     ),
 ]
 
-FAQS = [
-    (
-        "¿Cuáles son las formas de pago?",
-        "Puedes pagar en línea con tarjeta de crédito o débito, PSE o Nequi a través de nuestra pasarela segura Wompi. También puedes coordinar el pago directamente con el operador.",
-        "pago, pagar, formas de pago, tarjeta, pse, nequi",
-        "Pagos",
-    ),
-    (
-        "¿Puedo cancelar mi reserva?",
-        "Sí. Mientras la reserva esté pendiente o confirmada puedes cancelarla desde tu panel. Si ya está pagada, comunícate con el operador para gestionar el reembolso según sus políticas.",
-        "cancelar, cancelacion, reembolso, devolucion",
-        "Reservas",
-    ),
-    (
-        "¿Qué documentos necesito para viajar?",
-        "Para viajes nacionales necesitas tu documento de identidad. Para Juanchaco y Ladrilleros se llega en lancha desde Buenaventura: lleva tu documento a mano. Los menores deben viajar con registro civil.",
-        "documentos, cedula, pasaporte, requisitos, tarjeta de turismo",
-        "Viaje",
-    ),
-    (
-        "¿Qué incluye un paquete?",
-        "Cada paquete detalla lo que incluye: alojamiento, actividades, traslados y alimentación según el plan. Revisa las secciones 'Incluye' y 'No incluye' en el detalle del paquete.",
-        "incluye, incluido, que trae, alimentacion",
-        "Paquetes",
-    ),
-    (
-        "¿Cuál es la diferencia entre reserva individual y grupal?",
-        "Las reservas de 1 a 5 personas son individuales. Desde 6 personas la reserva es grupal y debes indicar el nombre del grupo.",
-        "grupal, grupo, individual, personas",
-        "Reservas",
-    ),
-    (
-        "¿Los niños pagan?",
-        "Los niños pagan la tarifa del paquete como cualquier viajero, salvo que el operador indique una tarifa especial. Consulta con el operador por WhatsApp.",
-        "ninos, nino, menores, bebes",
-        "Reservas",
-    ),
-    (
-        "¿Para qué sirve el seguro de viaje?",
-        "El seguro de viajero cubre asistencia médica, accidentes y otros imprevistos durante el viaje. Puedes agregarlo a cada viajero al reservar.",
-        "seguro, asistencia medica, cobertura, accidente",
-        "Seguros",
-    ),
-    (
-        "¿Puedo viajar con mi mascota?",
-        "Depende del paquete y del alojamiento. Escríbele al operador por WhatsApp antes de reservar para confirmar si admiten mascotas.",
-        "mascota, perro, gato, mascotas",
-        "Viaje",
-    ),
-    (
-        "¿Cómo recupero mi contraseña?",
-        "En la página de inicio de sesión pulsa '¿Olvidaste tu contraseña?' e ingresa tu correo. Te enviaremos un enlace válido por una hora.",
-        "contrasena, clave, olvide, recuperar",
-        "Cuenta",
-    ),
-    (
-        "¿Cómo me registro como operador turístico?",
-        "En el registro elige 'Operador turístico' e ingresa los datos de tu empresa (NIT y RNT). Un administrador revisará y aprobará tu cuenta.",
-        "operador, empresa, agencia, registrar empresa, rnt",
-        "Cuenta",
-    ),
-]
-
 NOMBRES = [
     "Laura",
     "Andrés",
@@ -447,10 +383,9 @@ class Command(BaseCommand):
             self.crear_reservas()
             self.crear_cotizaciones()
             self.crear_capacitaciones()
-            self.crear_faqs()
         self.stdout.write(self.style.SUCCESS("Datos de demostración cargados."))
         self.stdout.write(
-            f"Usuarios demo (contraseña: {self.password}):\n"
+            f"Usuarios demo (contraseña: {self.password if settings.DEBUG else 'la definida en DEMO_PASSWORD'}):\n"
             "  admin@example.com (Administrador)\n"
             "  pacifico@example.com y cordillera@example.com (Operadores aprobados)\n"
             "  nuevo.operador@example.com (Operador pendiente de aprobación)\n"
@@ -966,7 +901,7 @@ class Command(BaseCommand):
                 creada_por=self.operadores[operador].usuario,
             )
 
-    # --- Capacitaciones y chatbot -------------------------------------------
+    # --- Capacitaciones ---------------------------------------------------
     def crear_capacitaciones(self):
         if Capacitacion.objects.exists():
             return
@@ -1029,10 +964,3 @@ class Command(BaseCommand):
                 Participante.objects.create(
                     capacitacion=capacitacion, usuario=usuario, asistio=asistencia[indice] if asistencia else None
                 )
-
-    def crear_faqs(self):
-        for orden, (pregunta, respuesta, claves, categoria) in enumerate(FAQS):
-            PreguntaFrecuente.objects.get_or_create(
-                pregunta=pregunta,
-                defaults={"respuesta": respuesta, "palabras_clave": claves, "categoria": categoria, "orden": orden},
-            )

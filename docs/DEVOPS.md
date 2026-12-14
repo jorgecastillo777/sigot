@@ -7,7 +7,7 @@
 | **GitHub Projects** (5 %) | `.github/workflows/gestion-proyecto.yml`, `.github/proyecto/backlog.json`, `.github/ISSUE_TEMPLATE/`, `docs/scrum/` | Tablero con sprints (milestones), épicas, historias como sub-issues, etiquetas y responsables ([guía](scrum/GITHUB_PROJECTS.md)) |
 | **CI/CD con GitHub Actions** (15 %) | `.github/workflows/ci-cd.yml` | Cada push/PR: linter → pruebas → Docker; en `main`: GHCR → Render → verificación de salud. Reportes como artefactos y resumen en la ejecución |
 | **Linter** (10 %) | `backend/ruff.toml` (Ruff) y `frontend/eslint.config.js` (ESLint 9) | Jobs *Linter backend* y *Linter frontend*; los errores se anotan en el PR |
-| **Pruebas automáticas** (15 %) | `backend/tests/` (pytest + pytest-django + pytest-cov) y `frontend/src/__tests__/` (Vitest) | 110 pruebas del backend sobre PostgreSQL real (91 % de cobertura) y 15 del frontend; reportes JUnit y de cobertura descargables |
+| **Pruebas automáticas** (15 %) | `backend/tests/` (pytest + pytest-django + pytest-cov) y `frontend/src/__tests__/` (Vitest) | 98 pruebas del backend sobre PostgreSQL real (90 % de cobertura) y 15 del frontend; reportes JUnit y de cobertura descargables |
 | **Despliegue en GHCR** (10 %) | Job *Publicar imágenes en GHCR* | Paquetes `ghcr.io/jorgecastillo777/sigot-api` y `sigot-web` con etiquetas `latest` y `sha-<commit>` (pestaña **Packages** del repositorio) |
 | **Producción en Render** (20 %) | `render.yaml` y job *Desplegar en Render* | `sigot-api` corre la imagen de GHCR; `sigot-web` es el sitio estático; el pipeline dispara los deploy hooks y verifica `/api/health/` |
 
