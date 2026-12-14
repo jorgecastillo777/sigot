@@ -39,6 +39,6 @@ ENV DEBUG=False \
     PORT=8000
 EXPOSE 8000
 HEALTHCHECK --interval=30s --timeout=5s --start-period=60s --retries=3 \
-    CMD curl -fsS "http://localhost:${PORT}/api/health/" || exit 1
+    CMD curl -fsS "http://127.0.0.1:${PORT}/api/health/" || exit 1
 ENTRYPOINT ["sh", "docker/entrypoint.sh"]
 CMD ["sh", "-c", "gunicorn core.wsgi:application --bind 0.0.0.0:${PORT} --workers 2 --threads 2 --timeout 120"]
