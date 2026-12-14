@@ -14,6 +14,10 @@ on:
         description: "Duración de cada sprint en días"
         required: true
         default: "14"
+      fecha_entrega:
+        description: "Fecha de entrega final (AAAA-MM-DD, opcional): ningún sprint termina después"
+        required: false
+        default: ""
       responsable:
         description: "Usuario de GitHub a asignar en las historias (opcional)"
         required: false
@@ -36,6 +40,7 @@ jobs:
         env:
           FECHA_INICIO: ${{ inputs.fecha_inicio }}
           DIAS_SPRINT: ${{ inputs.dias_sprint }}
+          FECHA_ENTREGA: ${{ inputs.fecha_entrega }}
           RESPONSABLE: ${{ inputs.responsable }}
           CERRAR: ${{ inputs.cerrar_terminadas }}
         with:
@@ -62,12 +67,24 @@ jobs:
             const sprintId = {};
             for (const s of datos.sprints) {
               const existente = hitos.find((h) => h.title === s.titulo);
-              const fin = new Date(inicio.getTime() + ((s.numero + 1) * dias - 1) * 86400000);
+              let fin = new Date(inicio.getTime() + ((s.numero + 1) * dias - 1) * 86400000);
+              if (process.env.FECHA_ENTREGA) {
+                const entrega = new Date(`${process.env.FECHA_ENTREGA}T00:00:00Z`);
+                if (fin > entrega) fin = entrega; // el último sprint se recorta hasta la entrega
+              }
               const desde = new Date(inicio.getTime() + s.numero * dias * 86400000).toISOString().slice(0, 10);
-              if (existente) { sprintId[s.numero] = existente.number; continue; }
+              const descripcion = `Objetivo: ${s.objetivo}\nInicio: ${desde} · Fin: ${fin.toISOString().slice(0, 10)}`;
+              if (existente) {
+                // Si cambió la fecha de inicio, se actualizan las fechas del sprint existente
+                if (existente.due_on?.slice(0, 10) !== fin.toISOString().slice(0, 10) || existente.description !== descripcion) {
+                  await github.rest.issues.updateMilestone({ owner, repo, milestone_number: existente.number,
+                    due_on: fin.toISOString(), description: descripcion });
+                }
+                sprintId[s.numero] = existente.number;
+                continue;
+              }
               const { data } = await github.rest.issues.createMilestone({
-                owner, repo, title: s.titulo, due_on: fin.toISOString(),
-                description: `Objetivo: ${s.objetivo}\nInicio: ${desde} · Fin: ${fin.toISOString().slice(0, 10)}`,
+                owner, repo, title: s.titulo, due_on: fin.toISOString(), description: descripcion,
               });
               sprintId[s.numero] = data.number;
               resumen.sprints++;

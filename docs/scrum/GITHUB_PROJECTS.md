@@ -6,7 +6,7 @@ Todo el backlog se carga en GitHub con un clic y luego se organiza en un tablero
 
 1. Suba el proyecto a GitHub (ver [`GUIA_DESPLIEGUE.md`](../GUIA_DESPLIEGUE.md), paso 0).
 2. En el repositorio: **Actions → Gestión del proyecto → Run workflow**.
-3. Escriba la **fecha de inicio** del Sprint 0, la **duración** de los sprints (14 días) y, si quiere, el **usuario** a asignar.
+3. Escriba la **fecha de inicio** del Sprint 0, la **duración** de los sprints, la **fecha de entrega** (ningún sprint la supera) y, si quiere, el **usuario** a asignar. En SIGOT: inicio `2026-12-05`, 2 días, entrega `2026-12-17`.
 4. Al terminar, el resumen de la ejecución muestra lo creado:
 
 | Elemento en GitHub | Qué se crea |
