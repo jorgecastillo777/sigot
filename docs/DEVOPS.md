@@ -40,7 +40,7 @@ push / pull request
 |---|---|---|
 | `RENDER_DEPLOY_HOOK_API` | Secret | Render → `sigot-api` → Settings → Deploy Hook |
 | `RENDER_DEPLOY_HOOK_WEB` | Secret | Render → `sigot-web` → Settings → Deploy Hook |
-| `API_URL` | Variable | `https://sigot-api.onrender.com` (o la URL real) |
+| `API_URL` | Variable | `https://sigot-api-llw9.onrender.com` (o la URL real) |
 | `WEB_URL` | Variable | `https://sigot-web.onrender.com` (o la URL real) |
 
 `GITHUB_TOKEN` (automático) publica en GHCR; no hay que crear otra clave.

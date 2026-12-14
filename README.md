@@ -188,7 +188,7 @@ Detalle de cada criterio de evaluación y su evidencia: [`docs/DEVOPS.md`](docs/
 |---|---|---|---|
 | Base de datos | Supabase (PostgreSQL) | `backend/scripts/supabase_turismo_madrevieja.sql` | (Session pooler) |
 | Imágenes | GHCR | `.github/workflows/ci-cd.yml` | `ghcr.io/jorgecastillo777/sigot-api`, `sigot-web` |
-| `sigot-api` | Render (Web Service desde la imagen de GHCR) | `render.yaml`, `backend/Dockerfile` | https://sigot-api.onrender.com |
+| `sigot-api` | Render (Web Service desde la imagen de GHCR) | `render.yaml`, `backend/Dockerfile` | https://sigot-api-llw9.onrender.com |
 | `sigot-web` | Render (Static Site) | `render.yaml` | https://sigot-web.onrender.com |
 
 Resumen: subir a GitHub → el pipeline publica las imágenes en GHCR → **Render → New → Blueprint** con `render.yaml`
@@ -202,7 +202,7 @@ Alternativas: frontend en Vercel (`frontend/vercel.json`) o API sin Docker (`bac
 |---|---|---|---|
 | Cloudinary | Guardar las imágenes subidas (el disco de Render se borra en cada despliegue) | Crear cuenta y copiar del Dashboard la "API environment variable" | `CLOUDINARY_URL` |
 | Brevo | Correos reales (recuperar contraseña, notificaciones de reservas, cotizaciones). Render gratis bloquea SMTP, por eso se usa su API HTTP | Crear cuenta, verificar un remitente (Senders) y crear una API key | `BREVO_API_KEY`, `DEFAULT_FROM_EMAIL` (ej. `SIGOT <su-remitente-verificado@dominio.com>`) |
-| Wompi (sandbox) | Pagos en línea de prueba | Crear cuenta de comercio, en Desarrolladores copiar las llaves de **pruebas** y configurar la URL de eventos `https://sigot-api.onrender.com/api/v1/pagos/webhook/wompi/` | `WOMPI_PUBLIC_KEY`, `WOMPI_PRIVATE_KEY`, `WOMPI_INTEGRITY_SECRET`, `WOMPI_EVENTS_SECRET` |
+| Wompi (sandbox) | Pagos en línea de prueba | Crear cuenta de comercio, en Desarrolladores copiar las llaves de **pruebas** y configurar la URL de eventos `https://sigot-api-llw9.onrender.com/api/v1/pagos/webhook/wompi/` | `WOMPI_PUBLIC_KEY`, `WOMPI_PRIVATE_KEY`, `WOMPI_INTEGRITY_SECRET`, `WOMPI_EVENTS_SECRET` |
 
 Mientras no configure Wompi, el botón "Pagar en línea" muestra el aviso "La pasarela de pagos aún no está configurada" y el operador puede marcar la reserva como pagada manualmente.
 

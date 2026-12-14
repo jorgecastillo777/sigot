@@ -177,7 +177,7 @@ jobs:
           push: true
           tags: ${{ steps.meta.outputs.tags }}
           labels: ${{ steps.meta.outputs.labels }}
-          build-args: VITE_API_URL=${{ vars.API_URL || 'https://sigot-api.onrender.com' }}/api/v1
+          build-args: VITE_API_URL=${{ vars.API_URL || 'https://sigot-api-llw9.onrender.com' }}/api/v1
           cache-from: type=gha,scope=${{ matrix.nombre }}
           cache-to: type=gha,mode=max,scope=${{ matrix.nombre }}
 
@@ -204,7 +204,7 @@ jobs:
           curl -fsS -X POST "$HOOK"
       - name: Verificar salud de producción
         env:
-          API_URL: ${{ vars.API_URL || 'https://sigot-api.onrender.com' }}
+          API_URL: ${{ vars.API_URL || 'https://sigot-api-llw9.onrender.com' }}
         run: |
           for intento in $(seq 1 30); do
             if curl -fsS "$API_URL/api/health/" | grep -q '"database": "ok"'; then echo "API saludable"; exit 0; fi

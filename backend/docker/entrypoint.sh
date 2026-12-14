@@ -5,19 +5,32 @@ set -e
 echo "==> Esperando a PostgreSQL..."
 python - <<'PY'
 import os, sys, time
+from urllib.parse import urlsplit
+
 import psycopg
+
 url = os.environ.get("DATABASE_URL", "")
 if not url:
     sys.exit("Falta la variable DATABASE_URL")
-for intento in range(30):
+partes = urlsplit(url)
+print(f"    Servidor: {partes.hostname}:{partes.port} · usuario: {partes.username} · base: {partes.path.lstrip('/')}")
+
+motivo = "sin respuesta"
+for intento in range(1, 31):
     try:
-        psycopg.connect(url, connect_timeout=3).close()
+        psycopg.connect(url, connect_timeout=5).close()
         print("    PostgreSQL listo")
-        break
-    except psycopg.OperationalError:
-        time.sleep(2)
-else:
-    sys.exit("No fue posible conectarse a PostgreSQL")
+        sys.exit(0)
+    except psycopg.OperationalError as error:
+        texto = str(error).strip()
+        motivo = " | ".join(linea.strip() for linea in texto.splitlines() if linea.strip()) or repr(error)
+    except Exception as error:  # cadena de conexión mal escrita
+        sys.exit(f"DATABASE_URL no es válida ({type(error).__name__}): revise el formato postgresql://usuario:clave@host:5432/postgres")
+    print(f"    Intento {intento}/30: {motivo}", flush=True)
+    if "password authentication failed" in motivo or "Tenant or user not found" in motivo:
+        break  # reintentar no sirve: el usuario o la contraseña están mal
+    time.sleep(2)
+sys.exit(f"No fue posible conectarse a PostgreSQL: {motivo}")
 PY
 
 if [ "${PREPARAR_BD:-1}" = "1" ]; then

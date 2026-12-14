@@ -101,8 +101,8 @@ Las de Cloudinary, Brevo y Wompi pueden quedar vacías.
    del Valle y los datos demo (solo si la BD está vacía), y levanta Gunicorn.
 
 ✅ Verificación:
-- `https://sigot-api.onrender.com/api/health/` → `{"status": "ok", "database": "ok", ...}`
-- `https://sigot-api.onrender.com/api/docs/` → Swagger
+- `https://sigot-api-llw9.onrender.com/api/health/` → `{"status": "ok", "database": "ok", ...}`
+- `https://sigot-api-llw9.onrender.com/api/docs/` → Swagger
 - `https://sigot-web.onrender.com` → «Descubre el Valle del Cauca»
 
 Si Render asignó otros nombres, ajuste `VITE_API_URL` (en `sigot-web`) y `FRONTEND_URL` / `CORS_ALLOWED_ORIGINS`
@@ -115,7 +115,7 @@ Si Render asignó otros nombres, ajuste `VITE_API_URL` (en `sigot-web`) y `FRONT
 1. Render → `sigot-api` → **Settings → Deploy Hook** → copie la URL. Igual en `sigot-web`.
 2. GitHub → repositorio → **Settings → Secrets and variables → Actions**:
    - *Secrets*: `RENDER_DEPLOY_HOOK_API` y `RENDER_DEPLOY_HOOK_WEB` con esas URL;
-   - *Variables*: `API_URL` = `https://sigot-api.onrender.com` y `WEB_URL` = `https://sigot-web.onrender.com`.
+   - *Variables*: `API_URL` = `https://sigot-api-llw9.onrender.com` y `WEB_URL` = `https://sigot-web.onrender.com`.
 3. Opcional: **Settings → Environments → produccion** → *Required reviewers* para aprobar cada despliegue.
 
 ✅ El siguiente push a `main` ejecuta el ciclo completo: linter → pruebas → Docker → GHCR → Render → `/api/health/` = ok.
@@ -159,5 +159,5 @@ Si Render asignó otros nombres, ajuste `VITE_API_URL` (en `sigot-web`) y `FRONT
 
 ## Alternativa: frontend en Vercel
 
-**Add New → Project** → Root Directory `frontend` → variable `VITE_API_URL=https://sigot-api.onrender.com/api/v1`
+**Add New → Project** → Root Directory `frontend` → variable `VITE_API_URL=https://sigot-api-llw9.onrender.com/api/v1`
 (ya existe `frontend/vercel.json`). Agregue la URL de Vercel a `CORS_ALLOWED_ORIGINS` de `sigot-api`.
