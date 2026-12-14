@@ -6,13 +6,13 @@ Sprints de 2 semanas (las fechas las fija el workflow **Gestión del proyecto** 
 
 | Sprint | Objetivo | Épicas | Historias | Puntos | Puntos hechos |
 |---|---|---|---|---|---|
-| 0 | Análisis, diseño e infraestructura | 0, 13 | 11 | 28 | 18 |
+| 0 | Análisis, diseño e infraestructura | 0, 13 | 11 | 28 | 26 |
 | 1 | Usuarios, destinos y servicios | 1, 2, 3 | 17 | 41 | 41 |
 | 2 | Paquetes, ofertas e itinerarios | 4, 5, 6 | 15 | 40 | 40 |
 | 3 | Reservas, pagos y seguros | 7, 8 | 17 | 46 | 46 |
 | 4 | Capacitaciones y reportes (chatbot retirado) | 9, 10, 11 | 18 | 45 | 28 |
 | 5 | Turismo de naturaleza e interfaz | 12, 14 | 19 | 71 | 71 |
-| 6 | DevOps y despliegue | 15 | 8 | 30 | 9 |
+| 6 | DevOps y despliegue | 15 | 8 | 30 | 27 |
 | **Total** | | | **105** | **301** | |
 
 Velocidad de referencia: puntos hechos ÷ sprints cerrados. Use el gráfico **Insights → Burn up** del tablero de GitHub Projects.
@@ -25,8 +25,8 @@ Velocidad de referencia: puntos hechos ÷ sprints cerrados. Use el gráfico **In
 |---|---|---|---|
 | HU-00.1 | Como equipo quiero un repositorio con backend y frontend separados | 2 | ✅ Hecho |
 | HU-00.2 | Como equipo quiero el proyecto configurado por entornos | 3 | ✅ Hecho |
-| HU-00.3 | Como evaluador quiero ver la app desplegada | 5 | ⏳ Pendiente |
-| HU-00.4 | Como equipo quiero despliegue continuo | 3 | 🟡 En progreso |
+| HU-00.3 | Como evaluador quiero ver la app desplegada | 5 | ✅ Hecho |
+| HU-00.4 | Como equipo quiero despliegue continuo | 3 | ✅ Hecho |
 | HU-00.5 | Como desarrollador quiero documentación interactiva de la API | 1 | ✅ Hecho |
 | HU-00.6 | Como evaluador quiero datos de prueba | 3 | ✅ Hecho |
 | HU-00.8 | Como desarrollador quiero abrir el proyecto listo en VS Code | 1 | ✅ Hecho |
@@ -156,11 +156,11 @@ Velocidad de referencia: puntos hechos ÷ sprints cerrados. Use el gráfico **In
 
 | Historia | Descripción | Pts | Estado |
 |---|---|---|---|
-| HU-15.1 | Como desarrollador quiero levantar todo el entorno con Docker Compose | 5 | 🟡 En progreso |
+| HU-15.1 | Como desarrollador quiero levantar todo el entorno con Docker Compose | 5 | ✅ Hecho |
 | HU-15.2 | Como equipo quiero validar el código con linters | 3 | ✅ Hecho |
 | HU-15.3 | Como equipo quiero pruebas automáticas con reportes | 3 | ✅ Hecho |
-| HU-15.4 | Como equipo quiero un pipeline CI/CD | 5 | 🟡 En progreso |
-| HU-15.5 | Como equipo quiero publicar las imágenes en GHCR | 3 | ⏳ Pendiente |
-| HU-15.6 | Como evaluador quiero el entorno de producción en Render | 5 | ⏳ Pendiente |
+| HU-15.4 | Como equipo quiero un pipeline CI/CD | 5 | ✅ Hecho |
+| HU-15.5 | Como equipo quiero publicar las imágenes en GHCR | 3 | ✅ Hecho |
+| HU-15.6 | Como evaluador quiero el entorno de producción en Render | 5 | ✅ Hecho |
 | HU-15.7 | Como Scrum Master quiero gestionar el proyecto en GitHub Projects | 3 | 🟡 En progreso |
 | HU-15.8 | Como Product Owner quiero la documentación Scrum | 3 | ✅ Hecho |

@@ -25,12 +25,12 @@
 
 | Historia | Descripción | Pts | Responsable | Estado al cierre |
 |---|---|---|---|---|
-| HU-15.1 | Como desarrollador quiero levantar todo el entorno con Docker Compose | 5 | | 🟡 En progreso |
+| HU-15.1 | Como desarrollador quiero levantar todo el entorno con Docker Compose | 5 | | ✅ Hecho |
 | HU-15.2 | Como equipo quiero validar el código con linters | 3 | | ✅ Hecho |
 | HU-15.3 | Como equipo quiero pruebas automáticas con reportes | 3 | | ✅ Hecho |
-| HU-15.4 | Como equipo quiero un pipeline CI/CD | 5 | | 🟡 En progreso |
-| HU-15.5 | Como equipo quiero publicar las imágenes en GHCR | 3 | | ⏳ Pendiente |
-| HU-15.6 | Como evaluador quiero el entorno de producción en Render | 5 | | ⏳ Pendiente |
+| HU-15.4 | Como equipo quiero un pipeline CI/CD | 5 | | ✅ Hecho |
+| HU-15.5 | Como equipo quiero publicar las imágenes en GHCR | 3 | | ✅ Hecho |
+| HU-15.6 | Como evaluador quiero el entorno de producción en Render | 5 | | ✅ Hecho |
 | HU-15.7 | Como Scrum Master quiero gestionar el proyecto en GitHub Projects | 3 | | 🟡 En progreso |
 | HU-15.8 | Como Product Owner quiero la documentación Scrum | 3 | | ✅ Hecho |
 

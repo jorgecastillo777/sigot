@@ -27,8 +27,8 @@
 |---|---|---|---|---|
 | HU-00.1 | Como equipo quiero un repositorio con backend y frontend separados | 2 | | ✅ Hecho |
 | HU-00.2 | Como equipo quiero el proyecto configurado por entornos | 3 | | ✅ Hecho |
-| HU-00.3 | Como evaluador quiero ver la app desplegada | 5 | | ⏳ Pendiente |
-| HU-00.4 | Como equipo quiero despliegue continuo | 3 | | 🟡 En progreso |
+| HU-00.3 | Como evaluador quiero ver la app desplegada | 5 | | ✅ Hecho |
+| HU-00.4 | Como equipo quiero despliegue continuo | 3 | | ✅ Hecho |
 | HU-00.5 | Como desarrollador quiero documentación interactiva de la API | 1 | | ✅ Hecho |
 | HU-00.6 | Como evaluador quiero datos de prueba | 3 | | ✅ Hecho |
 | HU-00.8 | Como desarrollador quiero abrir el proyecto listo en VS Code | 1 | | ✅ Hecho |

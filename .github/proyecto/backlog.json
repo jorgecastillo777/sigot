@@ -172,18 +172,18 @@
         {
           "codigo": "HU-00.3",
           "titulo": "Como evaluador quiero ver la app desplegada",
-          "criterios": "API en Render desde la imagen de GHCR y frontend como sitio estático de Render (`render.yaml`, health check `/api/health/`); base de datos PostgreSQL en Supabase (`DATABASE_URL`). Vercel queda como alternativa (`frontend/vercel.json`). **Falta (acción del equipo):** crear el Blueprint en Render. Ver HU-15.6",
+          "criterios": "API en Render desde la imagen de GHCR y frontend como sitio estático de Render (`render.yaml`, health check `/api/health/`); base de datos PostgreSQL en Supabase (`DATABASE_URL`). Vercel queda como alternativa (`frontend/vercel.json`). **En producción:** https://sigot-web.onrender.com y https://sigot-api-llw9.onrender.com (14/12/2026)",
           "prioridad": "prioridad: alta",
           "puntos": 5,
-          "estado": "pendiente"
+          "estado": "hecho"
         },
         {
           "codigo": "HU-00.4",
           "titulo": "Como equipo quiero despliegue continuo",
-          "criterios": "`.github/workflows/ci-cd.yml`: linter, pruebas, Docker, GHCR y despliegue en Render. **Falta:** subir el repositorio a GitHub para que se active. Ver HU-15.4",
+          "criterios": "`.github/workflows/ci-cd.yml`: linter, pruebas, Docker, GHCR y despliegue en Render. Activo: cada push a `main` despliega solo con los deploy hooks. Ver HU-15.4",
           "prioridad": "prioridad: alta",
           "puntos": 3,
-          "estado": "en-progreso"
+          "estado": "hecho"
         },
         {
           "codigo": "HU-00.5",
@@ -1084,10 +1084,10 @@
         {
           "codigo": "HU-15.1",
           "titulo": "Como desarrollador quiero levantar todo el entorno con Docker Compose",
-          "criterios": "`docker-compose.yml` (desarrollo: PostgreSQL 16 + API con recarga + Vite) y `docker-compose.prod.yml` (imágenes finales: Gunicorn y Nginx); `backend/Dockerfile` y `frontend/Dockerfile` multi-etapa; la BD se prepara sola (`docker/entrypoint.sh`). **Falta:** verlo correr en GitHub Actions o en WSL",
+          "criterios": "`docker-compose.yml` (desarrollo: PostgreSQL 16 + API con recarga + Vite) y `docker-compose.prod.yml` (imágenes finales: Gunicorn y Nginx); `backend/Dockerfile` y `frontend/Dockerfile` multi-etapa; la BD se prepara sola (`docker/entrypoint.sh`). Verificado en GitHub Actions (job *Docker Compose*)",
           "prioridad": "prioridad: alta",
           "puntos": 5,
-          "estado": "en-progreso"
+          "estado": "hecho"
         },
         {
           "codigo": "HU-15.2",
@@ -1108,26 +1108,26 @@
         {
           "codigo": "HU-15.4",
           "titulo": "Como equipo quiero un pipeline CI/CD",
-          "criterios": "`.github/workflows/ci-cd.yml`: linter → pruebas → Docker Compose → GHCR → Render → verificación de salud; artefactos con reportes y resumen en cada ejecución. **Falta:** primer push a GitHub",
+          "criterios": "`.github/workflows/ci-cd.yml`: linter → pruebas → Docker Compose → GHCR → Render → verificación de salud; artefactos con reportes y resumen en cada ejecución. 8 etapas en verde en GitHub Actions",
           "prioridad": "prioridad: alta",
           "puntos": 5,
-          "estado": "en-progreso"
+          "estado": "hecho"
         },
         {
           "codigo": "HU-15.5",
           "titulo": "Como equipo quiero publicar las imágenes en GHCR",
-          "criterios": "`ghcr.io/jorgecastillo777/sigot-api` y `sigot-web` con etiquetas `latest` y `sha-<commit>` desde el pipeline. **Falta:** primer push a `main`",
+          "criterios": "`ghcr.io/jorgecastillo777/sigot-api` y `sigot-web` con etiquetas `latest` y `sha-<commit>` desde el pipeline. Publicadas y públicas en GHCR",
           "prioridad": "prioridad: alta",
           "puntos": 3,
-          "estado": "pendiente"
+          "estado": "hecho"
         },
         {
           "codigo": "HU-15.6",
           "titulo": "Como evaluador quiero el entorno de producción en Render",
-          "criterios": "`render.yaml`: `sigot-api` (imagen de GHCR) y `sigot-web` (sitio estático); despliegue por deploy hooks solo si pasan las pruebas. **Falta:** crear el Blueprint y los secretos",
+          "criterios": "`render.yaml`: `sigot-api` (imagen de GHCR) y `sigot-web` (sitio estático); despliegue por deploy hooks solo si pasan las pruebas. Blueprint creado; secretos `RENDER_DEPLOY_HOOK_*` y variables `API_URL`/`WEB_URL` en GitHub; health check OK",
           "prioridad": "prioridad: alta",
           "puntos": 5,
-          "estado": "pendiente"
+          "estado": "hecho"
         },
         {
           "codigo": "HU-15.7",

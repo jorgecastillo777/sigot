@@ -9,7 +9,7 @@
 
 | Épica | Módulo | Historias | ✅ | 🟡 | ⏳ | ⛔ |
 |---|---|---|---|---|---|---|
-| 0 Infraestructura y despliegue | — | 8 | 5 | 1 | 2 | 0 |
+| 0 Infraestructura y despliegue | — | 8 | 7 | 0 | 1 | 0 |
 | 1 Usuarios y roles | 1 | 8 | 8 | 0 | 0 | 0 |
 | 2 Destinos | 2 | 5 | 5 | 0 | 0 | 0 |
 | 3 Hoteles y actividades | 6 | 4 | 4 | 0 | 0 | 0 |
@@ -24,10 +24,10 @@
 | 12 Interfaz y experiencia | — | 7 | 7 | 0 | 0 | 0 |
 | 13 Calidad y documentación | — | 3 | 3 | 0 | 0 | 0 |
 | 14 Turismo de naturaleza (BD v2) | 12 | 12 | 12 | 0 | 0 | 0 |
-| 15 DevOps (Docker, CI/CD, GHCR, Render, Scrum) | — | 8 | 3 | 3 | 2 | 0 |
-| **Total** (284 pts vigentes) | | **105** | **91** | **4** | **4** | **6** |
+| 15 DevOps (Docker, CI/CD, GHCR, Render, Scrum) | — | 8 | 7 | 1 | 0 | 0 |
+| **Total** (284 pts vigentes) | | **105** | **97** | **1** | **1** | **6** |
 
-Todo el código está terminado. Lo abierto (🟡 y ⏳) son acciones del equipo con sus propias cuentas: subir a GitHub (activa el pipeline, GHCR y la creación del tablero), desplegar en Render y crear las cuentas externas.
+Todo el código está terminado y en producción desde el 14/12/2026 (GitHub → GHCR → Render + Supabase). Queda abierto: HU-15.7 (el equipo termina de organizar el tablero de GitHub Projects) y HU-00.7 (cuenta de Cloudinary para imágenes persistentes, opcional).
 
 ## Roles y permisos (implementados)
 
@@ -57,8 +57,8 @@ Los permisos se guardan por rol en la base de datos (`backend/apps/usuarios/perm
 |---|---|---|---|---|---|
 | HU-00.1 | Como equipo quiero un repositorio con backend y frontend separados | `backend/` + `frontend/`, `.gitignore`, `README.md`, arranque local en un paso con `scripts/iniciar.py` | M | 2 | ✅ |
 | HU-00.2 | Como equipo quiero el proyecto configurado por entornos | `python-decouple`; PostgreSQL en todos los entornos: Supabase por `DATABASE_URL` y `pgserver` en local | M | 3 | ✅ |
-| HU-00.3 | Como evaluador quiero ver la app desplegada | API en Render desde la imagen de GHCR y frontend como sitio estático de Render (`render.yaml`, health check `/api/health/`); base de datos PostgreSQL en Supabase (`DATABASE_URL`). Vercel queda como alternativa (`frontend/vercel.json`). **Falta (acción del equipo):** crear el Blueprint en Render. Ver HU-15.6 | M | 5 | ⏳ |
-| HU-00.4 | Como equipo quiero despliegue continuo | `.github/workflows/ci-cd.yml`: linter, pruebas, Docker, GHCR y despliegue en Render. **Falta:** subir el repositorio a GitHub para que se active. Ver HU-15.4 | M | 3 | 🟡 |
+| HU-00.3 | Como evaluador quiero ver la app desplegada | API en Render desde la imagen de GHCR y frontend como sitio estático de Render (`render.yaml`, health check `/api/health/`); base de datos PostgreSQL en Supabase (`DATABASE_URL`). Vercel queda como alternativa (`frontend/vercel.json`). **En producción:** https://sigot-web.onrender.com y https://sigot-api-llw9.onrender.com (14/12/2026) | M | 5 | ✅ |
+| HU-00.4 | Como equipo quiero despliegue continuo | `.github/workflows/ci-cd.yml`: linter, pruebas, Docker, GHCR y despliegue en Render. Activo: cada push a `main` despliega solo con los deploy hooks. Ver HU-15.4 | M | 3 | ✅ |
 | HU-00.5 | Como desarrollador quiero documentación interactiva de la API | Swagger `/api/docs/`, ReDoc `/api/redoc/`, esquema `/api/schema/` | M | 1 | ✅ |
 | HU-00.6 | Como evaluador quiero datos de prueba | `seed_demo` (se ejecuta solo con BD vacía en `backend/scripts/build.sh`): admin, 2 operadores + 1 pendiente, 5 clientes, 10 destinos, 10 paquetes con salidas e itinerarios, hoteles, actividades, ofertas, seguros, reservas, cotizaciones, capacitaciones y FAQ | M | 3 | ✅ |
 | HU-00.8 | Como desarrollador quiero abrir el proyecto listo en VS Code | `.vscode/`: depuración con F5 (SIGOT completo, API Django, pytest, frontend en Chrome, depurar todo), tareas (preparar, iniciar, migrar, probar, compilar), intérprete `backend/.venv` y extensiones recomendadas | S | 1 | ✅ |
@@ -229,12 +229,12 @@ Los permisos se guardan por rol en la base de datos (`backend/apps/usuarios/perm
 
 | ID | Historia | Criterios cumplidos / evidencia | Prio | Pts | Estado |
 |---|---|---|---|---|---|
-| HU-15.1 | Como desarrollador quiero levantar todo el entorno con Docker Compose | `docker-compose.yml` (desarrollo: PostgreSQL 16 + API con recarga + Vite) y `docker-compose.prod.yml` (imágenes finales: Gunicorn y Nginx); `backend/Dockerfile` y `frontend/Dockerfile` multi-etapa; la BD se prepara sola (`docker/entrypoint.sh`). **Falta:** verlo correr en GitHub Actions o en WSL | M | 5 | 🟡 |
+| HU-15.1 | Como desarrollador quiero levantar todo el entorno con Docker Compose | `docker-compose.yml` (desarrollo: PostgreSQL 16 + API con recarga + Vite) y `docker-compose.prod.yml` (imágenes finales: Gunicorn y Nginx); `backend/Dockerfile` y `frontend/Dockerfile` multi-etapa; la BD se prepara sola (`docker/entrypoint.sh`). Verificado en GitHub Actions (job *Docker Compose*) | M | 5 | ✅ |
 | HU-15.2 | Como equipo quiero validar el código con linters | Ruff (`backend/ruff.toml`: errores, estilo, imports, bugbear, Django) y ESLint 9 (`frontend/eslint.config.js`: React y hooks); 0 hallazgos | M | 3 | ✅ |
 | HU-15.3 | Como equipo quiero pruebas automáticas con reportes | pytest + pytest-cov (98 pruebas, 90 % de cobertura, reporte JUnit y XML) y Vitest en el frontend (15 pruebas) | M | 3 | ✅ |
-| HU-15.4 | Como equipo quiero un pipeline CI/CD | `.github/workflows/ci-cd.yml`: linter → pruebas → Docker Compose → GHCR → Render → verificación de salud; artefactos con reportes y resumen en cada ejecución. **Falta:** primer push a GitHub | M | 5 | 🟡 |
-| HU-15.5 | Como equipo quiero publicar las imágenes en GHCR | `ghcr.io/jorgecastillo777/sigot-api` y `sigot-web` con etiquetas `latest` y `sha-<commit>` desde el pipeline. **Falta:** primer push a `main` | M | 3 | ⏳ |
-| HU-15.6 | Como evaluador quiero el entorno de producción en Render | `render.yaml`: `sigot-api` (imagen de GHCR) y `sigot-web` (sitio estático); despliegue por deploy hooks solo si pasan las pruebas. **Falta:** crear el Blueprint y los secretos | M | 5 | ⏳ |
+| HU-15.4 | Como equipo quiero un pipeline CI/CD | `.github/workflows/ci-cd.yml`: linter → pruebas → Docker Compose → GHCR → Render → verificación de salud; artefactos con reportes y resumen en cada ejecución. 8 etapas en verde en GitHub Actions | M | 5 | ✅ |
+| HU-15.5 | Como equipo quiero publicar las imágenes en GHCR | `ghcr.io/jorgecastillo777/sigot-api` y `sigot-web` con etiquetas `latest` y `sha-<commit>` desde el pipeline. Publicadas y públicas en GHCR | M | 3 | ✅ |
+| HU-15.6 | Como evaluador quiero el entorno de producción en Render | `render.yaml`: `sigot-api` (imagen de GHCR) y `sigot-web` (sitio estático); despliegue por deploy hooks solo si pasan las pruebas. Blueprint creado; secretos `RENDER_DEPLOY_HOOK_*` y variables `API_URL`/`WEB_URL` en GitHub; health check OK | M | 5 | ✅ |
 | HU-15.7 | Como Scrum Master quiero gestionar el proyecto en GitHub Projects | Workflow `gestion-proyecto.yml` crea etiquetas, sprints (milestones), épicas e historias como issues con sub-issues; plantillas de issues y PR; guía del tablero en `docs/scrum/GITHUB_PROJECTS.md` | M | 3 | 🟡 |
 | HU-15.8 | Como Product Owner quiero la documentación Scrum | `docs/scrum/`: roles, plan de sprints, actas de planeación, revisión y retrospectiva por sprint, registro de reuniones y acuerdos | M | 3 | ✅ |
 
