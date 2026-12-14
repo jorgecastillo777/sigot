@@ -32,11 +32,12 @@ Thumbs.db
 .claude/
 
 # Reportes de pruebas, cobertura y linters (los publica GitHub Actions como artefactos)
-reportes/
-backend/reportes/
-frontend/reportes/
-coverage/
-htmlcov/
+# (rutas exactas: un patrón suelto como reportes/ ocultaría la app backend/apps/reportes)
+/reportes/
+/backend/reportes/
+/frontend/reportes/
+/frontend/coverage/
+/backend/htmlcov/
 .coverage
 coverage.xml
 .ruff_cache/
