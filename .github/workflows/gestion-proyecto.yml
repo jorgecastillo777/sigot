@@ -73,18 +73,20 @@ jobs:
                 if (fin > entrega) fin = entrega; // el último sprint se recorta hasta la entrega
               }
               const desde = new Date(inicio.getTime() + s.numero * dias * 86400000).toISOString().slice(0, 10);
+              // Mediodía UTC: así la fecha se ve igual en Colombia (UTC-5) y no se corre al día anterior
+              const vence = `${fin.toISOString().slice(0, 10)}T12:00:00Z`;
               const descripcion = `Objetivo: ${s.objetivo}\nInicio: ${desde} · Fin: ${fin.toISOString().slice(0, 10)}`;
               if (existente) {
                 // Si cambió la fecha de inicio, se actualizan las fechas del sprint existente
-                if (existente.due_on?.slice(0, 10) !== fin.toISOString().slice(0, 10) || existente.description !== descripcion) {
+                if (existente.due_on?.slice(0, 10) !== vence.slice(0, 10) || existente.due_on?.includes("T00:00") || existente.description !== descripcion) {
                   await github.rest.issues.updateMilestone({ owner, repo, milestone_number: existente.number,
-                    due_on: fin.toISOString(), description: descripcion });
+                    due_on: vence, description: descripcion });
                 }
                 sprintId[s.numero] = existente.number;
                 continue;
               }
               const { data } = await github.rest.issues.createMilestone({
-                owner, repo, title: s.titulo, due_on: fin.toISOString(), description: descripcion,
+                owner, repo, title: s.titulo, due_on: vence, description: descripcion,
               });
               sprintId[s.numero] = data.number;
               resumen.sprints++;
