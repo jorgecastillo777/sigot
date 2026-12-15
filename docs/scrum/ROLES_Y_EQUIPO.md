@@ -1,13 +1,14 @@
 # Roles y equipo
 
-> Complete los nombres y usuarios de GitHub. Las responsabilidades y evidencias ya están definidas.
+> Complete la columna *Nombre* con el nombre completo de cada integrante. Las tareas de cada uno hasta la entrega
+> están en [`TAREAS_ENTREGA.md`](TAREAS_ENTREGA.md).
 
-| Rol | Nombre | Usuario de GitHub |
-|---|---|---|
-| Product Owner | [nombre] | [@usuario] |
-| Scrum Master | [nombre] | [@usuario] |
-| Desarrollador(a) | [nombre] | [@usuario] |
-| Desarrollador(a) | [nombre] | [@usuario] |
+| Rol | Nombre | Usuario de GitHub | Enfoque |
+|---|---|---|---|
+| Product Owner y desarrollador líder (dueño del repositorio) | [nombre completo] | `jorgecastillo777` | Backlog y prioridades, aceptación de historias, revisión y aprobación de PR, arquitectura, DevOps y despliegue |
+| Scrum Master | [nombre completo] | `montanovalentina-cyber` | Ceremonias, tablero de GitHub Projects, actas y registro de reuniones, impedimentos |
+| Desarrollador / QA backend | [nombre completo] | `ivanandresruiz-ui` | Pruebas de la API en producción, reporte y corrección de bugs, Docker y CI/CD |
+| Desarrolladora / QA frontend | [nombre completo] | `valCodeX-404` | Pruebas de la interfaz por rol, manual de usuario, reporte y corrección de bugs |
 
 ## Product Owner (PO)
 **Responsabilidad:** maximizar el valor del producto para los operadores turísticos del Valle del Cauca.
