@@ -73,12 +73,13 @@ jobs:
                 if (fin > entrega) fin = entrega; // el último sprint se recorta hasta la entrega
               }
               const desde = new Date(inicio.getTime() + s.numero * dias * 86400000).toISOString().slice(0, 10);
-              // Mediodía UTC: así la fecha se ve igual en Colombia (UTC-5) y no se corre al día anterior
-              const vence = `${fin.toISOString().slice(0, 10)}T12:00:00Z`;
+              // GitHub guarda la fecha límite a medianoche UTC y la muestra en la hora local; en Colombia (UTC-5)
+              // se vería un día antes. Por eso se envía el día siguiente: así se muestra la fecha real de fin.
+              const vence = `${new Date(fin.getTime() + 86400000).toISOString().slice(0, 10)}T00:00:00Z`;
               const descripcion = `Objetivo: ${s.objetivo}\nInicio: ${desde} · Fin: ${fin.toISOString().slice(0, 10)}`;
               if (existente) {
                 // Si cambió la fecha de inicio, se actualizan las fechas del sprint existente
-                if (existente.due_on?.slice(0, 10) !== vence.slice(0, 10) || existente.due_on?.includes("T00:00") || existente.description !== descripcion) {
+                if (existente.due_on?.slice(0, 10) !== vence.slice(0, 10) || existente.description !== descripcion) {
                   await github.rest.issues.updateMilestone({ owner, repo, milestone_number: existente.number,
                     due_on: vence, description: descripcion });
                 }
