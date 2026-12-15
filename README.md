@@ -6,6 +6,17 @@
 
 Plataforma web con enfoque regional en el **Valle del Cauca** para que operadores turísticos publiquen destinos, paquetes, ofertas e itinerarios, y para que los viajeros reserven (individual o en grupo), contraten seguros y paguen en línea. Incluye reportes exportables a PDF/Excel, capacitaciones con control de asistencia, contacto directo por WhatsApp con cada operador y el módulo de **turismo de naturaleza Madrevieja Videles** (portafolio de prestadores y fichas técnicas de recorridos) sobre el modelo de base de datos v2 en Supabase.
 
+## Equipo
+
+| | Integrante | Rol Scrum | Tarea en el Sprint 6 |
+|---|---|---|---|
+| <img src="https://github.com/jorgecastillo777.png" width="40"> | [@jorgecastillo777](https://github.com/jorgecastillo777) | Product Owner y desarrollador líder | Backlog, revisión de PR, despliegue y release |
+| <img src="https://github.com/montanovalentina-cyber.png" width="40"> | [@montanovalentina-cyber](https://github.com/montanovalentina-cyber) | Scrum Master | [#124](https://github.com/jorgecastillo777/sigot/issues/124) Ceremonias y acta del Sprint 6 |
+| <img src="https://github.com/ivanandresruiz-ui.png" width="40"> | [@ivanandresruiz-ui](https://github.com/ivanandresruiz-ui) | Desarrollador / QA backend | [#122](https://github.com/jorgecastillo777/sigot/issues/122) Pruebas de la API en producción |
+| <img src="https://github.com/valCodeX-404.png" width="40"> | [@valCodeX-404](https://github.com/valCodeX-404) | Desarrolladora / QA frontend | [#123](https://github.com/jorgecastillo777/sigot/issues/123) Pruebas del sitio con cada rol |
+
+Roles y responsabilidades: [docs/scrum/ROLES_Y_EQUIPO.md](docs/scrum/ROLES_Y_EQUIPO.md) · Tablero: pestaña **Projects → SIGOT - Scrum**.
+
 ## Arquitectura
 
 ```
