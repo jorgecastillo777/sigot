@@ -46,7 +46,7 @@ export default function Inicio() {
         <div className="mx-auto max-w-7xl px-4 py-24 sm:py-32">
           <p className="mb-3 inline-block rounded-full bg-white/15 px-3 py-1 text-sm font-medium text-white backdrop-blur">Operadores turísticos verificados del Valle del Cauca</p>
           <h1 className="max-w-2xl text-4xl font-extrabold leading-tight text-white sm:text-6xl">
-            Descubre el Valle del Cauca <span className="text-orange-400">a tu manera</span>
+            Descubre la Belleza del  <span className="text-orange-400">Valle del Cauca</span>
           </h1>
           <p className="mt-4 max-w-xl text-lg text-white/85">Paquetes con hoteles, actividades e itinerario día a día. Reserva en minutos y paga en línea de forma segura.</p>
           <form onSubmit={buscar} className="mt-8 flex max-w-xl flex-col gap-2 rounded-2xl bg-white p-2 shadow-xl sm:flex-row">
